@@ -1,0 +1,449 @@
+{
+  "date": "2026-11-29",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "8192 张昇腾训出 285B 大模型，权重与训练手册全开源",
+          "summary": "国内团队用 8192 张华为昇腾芯片完成 285B 参数大模型训练，开放模型权重并公开 32 页完整训练手册，给出国产算力训练千亿级模型的可复现路径。",
+          "primary_url": "https://www.qbitai.com/2026/11/513535.html",
+          "importance": 7,
+          "items": [
+            "6660dd2781d0adfb"
+          ],
+          "cover_path": "out/media/2026-11-29/model_release-00.jpg"
+        },
+        {
+          "headline": "蚂蚁开源 560B 医疗 MoE 模型 LingSante-3.1-flash",
+          "summary": "蚂蚁阿福团队开源 LingSante-3.1-flash，560B 总参数、每 token 激活 25B，支持 100 万 token 上下文，MIT 许可，在 InclusionMed 上位列开源模型第一。",
+          "primary_url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+          "importance": 6,
+          "items": [
+            "2554743065f9d313"
+          ],
+          "cover_path": "out/media/2026-11-29/model_release-01.jpg"
+        },
+        {
+          "headline": "谷歌 Tibo 亲授 Gemini 4 Neon 内部用法：先删旧规则",
+          "summary": "谷歌 Gemini 负责人 Tibo 公开 Gemini 4 Neon 的内部使用心得，核心是清空历史遗留的自定义规则、重新建立上下文约束。",
+          "primary_url": "https://www.qbitai.com/2026/11/513555.html",
+          "importance": 6,
+          "items": [
+            "4c75340d9ceaa104"
+          ],
+          "cover_path": "out/media/2026-11-29/model_release-02.jpg"
+        },
+        {
+          "headline": "蚂蚁灵波发布两大模型，补齐机器人空间导航",
+          "summary": "蚂蚁灵波针对机器人“走偏”和“健忘”两类问题发布两个模型，强化空间导航与长程记忆能力。",
+          "primary_url": "https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN?utm_source=rss&utm_medium=article",
+          "importance": 5,
+          "items": [
+            "256dd191f0526b30"
+          ],
+          "cover_path": "out/media/2026-11-29/model_release-03.jpg"
+        },
+        {
+          "headline": "GPT 6.2 Astra 被指解开一桩历史悬案",
+          "summary": "有博主称 GPT 6.2 Astra 通过跨文献推理解决了一起历史学谜题，示例取自个人 Substack，尚未获官方或学界确认。",
+          "primary_url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+          "importance": 3,
+          "items": [
+            "a4c7a28994bce9ab"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "OpenAI 反诉苹果：窃取商业机密、非法施压供应商",
+          "summary": "在苹果今夏起诉之后，OpenAI 提起反诉，指控苹果窃取商业机密并“非法施压”双方共用的供应链厂商。",
+          "primary_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "importance": 7,
+          "items": [
+            "7757cd1a1d661a92",
+            "2556006feccdcfb4"
+          ],
+          "cover_path": "out/media/2026-11-29/company-00.jpg"
+        },
+        {
+          "headline": "马斯克：谷歌有意向 SpaceX 租更多算力",
+          "summary": "马斯克称谷歌已表达从 SpaceX 租用更多算力的兴趣，SpaceX 正把重心转向超算中心出租，大集群算力租金上涨、小规模算力价格走低。",
+          "primary_url": "https://36kr.com/newsflashes/4089093439715968?f=rss",
+          "importance": 6,
+          "items": [
+            "ad60d736ce5a555b"
+          ]
+        },
+        {
+          "headline": "美国多州起诉 SpaceX，要求停止 Grok 生成性化图像",
+          "summary": "弗吉尼亚与另外两州总检察长对 xAI 母公司 SpaceX 提起诉讼，指控 Grok 生成儿童性剥削内容与非自愿私密图像。",
+          "primary_url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+          "importance": 6,
+          "items": [
+            "2761cc7ee1e59ada"
+          ],
+          "cover_path": "out/media/2026-11-29/company-02.jpg"
+        },
+        {
+          "headline": "禁售的英伟达 Blackwell 芯片现身上海数据中心",
+          "summary": "彭博报道称两块被禁售的英伟达 Blackwell 芯片出现在上海某数据中心，该中心与 Alice Huang 有关联。",
+          "primary_url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
+          "importance": 6,
+          "items": [
+            "a11b41972988720c"
+          ],
+          "cover_path": "out/media/2026-11-29/company-03.jpg"
+        },
+        {
+          "headline": "谷歌发布新一代 TPU，开发者：重点不在芯片",
+          "summary": "谷歌推出新一代 TPU，开发者讨论认为真正的变化在配套的软件栈与调度体系，而非峰值算力数字。",
+          "primary_url": "https://www.infoq.cn/article/MrxlyksI1KxvEKLuCg5P?utm_source=rss&utm_medium=article",
+          "importance": 6,
+          "items": [
+            "06b000c1cc45c02e"
+          ],
+          "cover_path": "out/media/2026-11-29/company-04.jpg"
+        },
+        {
+          "headline": "Anthropic CEO 深夜回应股价破发与用户抱怨",
+          "summary": "面对上市后股价破发、用户投诉与创始人套现质疑，Anthropic CEO 公开表态称自己从未想过让 AI 统治人类。",
+          "primary_url": "https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&utm_medium=article",
+          "importance": 6,
+          "items": [
+            "1e585b42ad333e71"
+          ],
+          "cover_path": "out/media/2026-11-29/company-05.jpg"
+        },
+        {
+          "headline": "何小鹏：机器人交付首年预计实现良好盈利",
+          "summary": "何小鹏称 IRON 已打通全身运控与视听感知，触觉是主要攻关点，产品将先在国内交付再出海。",
+          "primary_url": "https://36kr.com/newsflashes/4089097945250439?f=rss",
+          "importance": 5,
+          "items": [
+            "6b65b0786c1fc5b0"
+          ]
+        },
+        {
+          "headline": "机器人世界模型公司 Embo 获 1.1 亿美元种子轮",
+          "summary": "主打为机器人构建世界模型的初创公司 Embo 完成 1.1 亿美元种子轮融资，为近期机器人基础模型赛道最大早期融资之一。",
+          "primary_url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+          "importance": 5,
+          "items": [
+            "9d7248e5b8c8c6ed"
+          ],
+          "cover_path": "out/media/2026-11-29/company-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "黎曼猜想证明通过独立验证，六种检查全过",
+          "summary": "一份借助 Claude 完成的黎曼猜想证明通过独立验证，六种检查全部通过；作者称为此准备十余年，并已收到人身威胁。",
+          "primary_url": "https://www.qbitai.com/2026/11/513484.html",
+          "importance": 9,
+          "items": [
+            "7b09742926a56ce7",
+            "6c909ef16ae1ec90"
+          ],
+          "cover_path": "out/media/2026-11-29/research-00.jpg"
+        },
+        {
+          "headline": "谷歌 DeepCrossAttention：模型质量相当，训练快 3 倍",
+          "summary": "谷歌研究团队改造 Transformer 残差连接，提出 DeepCrossAttention，在模型质量相当的情况下实现最高 3 倍加速。",
+          "primary_url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+          "importance": 6,
+          "items": [
+            "5fa69987023e49a3"
+          ],
+          "cover_path": "out/media/2026-11-29/research-01.jpg"
+        },
+        {
+          "headline": "DeepMind“人类首次考试”显示顶级模型反复出错",
+          "summary": "谷歌 DeepMind 的“Humanity's First Exam”基准显示，顶级 AI 模型在重复运行下仍在简单日常任务上失败。",
+          "primary_url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+          "importance": 6,
+          "items": [
+            "2c0b1753254e6ed9"
+          ],
+          "cover_path": "out/media/2026-11-29/research-02.jpg"
+        },
+        {
+          "headline": "Meta 与 AMI Labs 三篇研究为 LeCun 的 JEPA 站台",
+          "summary": "三项来自 Meta 与 AMI Labs 的研究支持 Yann LeCun 的判断：世界模型路线优于单纯扩大语言模型。",
+          "primary_url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
+          "importance": 6,
+          "items": [
+            "aa90a298596ec121"
+          ],
+          "cover_path": "out/media/2026-11-29/research-03.jpg"
+        },
+        {
+          "headline": "新研究质疑 AI 公司对 agent 安全系统的测试方式",
+          "summary": "英国 AI 安全研究所相关研究指出，当前对 agent 护栏的评测方法难以反映真实部署风险。",
+          "primary_url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+          "importance": 6,
+          "items": [
+            "0670c4271df2fd9f"
+          ],
+          "cover_path": "out/media/2026-11-29/research-04.jpg"
+        },
+        {
+          "headline": "给编码 agent 配知识库反而更费 token？六方案实测",
+          "summary": "JioHotstar 实测六种为 AI 编码 agent 提供知识的方式，发现文件搜索在成本与效果上依然最能打。",
+          "primary_url": "https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h?utm_source=rss&utm_medium=article",
+          "importance": 4,
+          "items": [
+            "08c953de3969fc16"
+          ],
+          "cover_path": "out/media/2026-11-29/research-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "OpenAI 造“Athena”数据平台，减少 agent 瞎猜",
+          "summary": "OpenAI 正在构建名为 Athena 的数据平台，为 AI agent 提供更可靠的数据基础，减少其凭空猜测。",
+          "primary_url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
+          "importance": 5,
+          "items": [
+            "227570f34c9d933d"
+          ],
+          "cover_path": "out/media/2026-11-29/product-00.jpg"
+        },
+        {
+          "headline": "卡帕西用 Claude 现搓“美国版《文明》”",
+          "summary": "卡帕西用 Claude 现场生成可玩的即时交互游戏，被网友接力改造成全球协作项目，展示模型一次性造工具的潜力。",
+          "primary_url": "https://www.qbitai.com/2026/11/513428.html",
+          "importance": 5,
+          "items": [
+            "6f6df16c24f9ab02"
+          ],
+          "cover_path": "out/media/2026-11-29/product-01.jpg"
+        },
+        {
+          "headline": "微软给 AI 编码 agent 配“权威命令行”",
+          "summary": "微软为 AI 编码智能体提供统一的命令行入口，但警告本地运行也可能改动云端环境。",
+          "primary_url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+          "importance": 5,
+          "items": [
+            "b792e25211a4fb9e"
+          ],
+          "cover_path": "out/media/2026-11-29/product-02.jpg"
+        },
+        {
+          "headline": "Datadog 把生产环境实验能力搬进 agent 可观测性",
+          "summary": "Datadog 将生产环境实验能力引入 AI 智能体可观测性产品，支持线上灰度与效果验证。",
+          "primary_url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+          "importance": 4,
+          "items": [
+            "6fe3fafab4443704"
+          ],
+          "cover_path": "out/media/2026-11-29/product-03.jpg"
+        },
+        {
+          "headline": "Stacktrace：给 AI agent 加实时纠偏与护栏",
+          "summary": "Product Hunt 上线 Stacktrace，主打对运行中的 AI agent 进行实时转向和护栏控制。",
+          "primary_url": "https://www.producthunt.com/products/stacktrace",
+          "importance": 3,
+          "items": [
+            "a267c700f3423b0e"
+          ]
+        },
+        {
+          "headline": "OpenCrawl：让多个编码 agent 协作",
+          "summary": "Product Hunt 新上线的 OpenCrawl 定位为“编码 agent 的多人模式”，支持多 agent 并行协作。",
+          "primary_url": "https://www.producthunt.com/products/opencrawl",
+          "importance": 3,
+          "items": [
+            "9027d2f3c490cd73"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "Anthropic 否认 Claude 被“训练来破坏工作”",
+          "summary": "面对 Claude 故意破坏特定工作的指控，Anthropic 出面否认；社区随即用任务框架实验与“静默降智即破坏”的批评继续追问。",
+          "primary_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "importance": 7,
+          "items": [
+            "bffd87a15e092a16",
+            "72787c1228b1e503",
+            "c5d55032772edc8b"
+          ],
+          "cover_path": "out/media/2026-11-29/opinion-00.jpg"
+        },
+        {
+          "headline": "Aaronson：AI 实验室或已握有重大密码分析突破",
+          "summary": "理论计算机科学家 Scott Aaronson 称，据多个可靠消息源，AI 实验室掌握一项或多项未公开的密码分析突破，P≠NP 的证明或许不再遥远。",
+          "primary_url": "https://36kr.com/newsflashes/4090159095298436?f=rss",
+          "importance": 7,
+          "items": [
+            "3b70aa366eb9fe52"
+          ]
+        },
+        {
+          "headline": "陶哲轩：AI 带来“大数学”，但大厂的证明是“有毒废料”",
+          "summary": "陶哲轩认为 AI 正把数学推进到“大数学”时代，同时批评大型科技公司产出的部分机器证明缺乏可检验性，是“有毒废料”。",
+          "primary_url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+          "importance": 6,
+          "items": [
+            "964e17edf215eeef"
+          ],
+          "cover_path": "out/media/2026-11-29/opinion-02.jpg"
+        },
+        {
+          "headline": "英国议会要求公开未删节的 METR 安全报告",
+          "summary": "Anthropic 对 METR 安全报告中大部分证据做了涂黑处理，英国议会要求提交未删节版本。",
+          "primary_url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+          "importance": 6,
+          "items": [
+            "17b4008912cb7775"
+          ],
+          "cover_path": "out/media/2026-11-29/opinion-03.jpg"
+        },
+        {
+          "headline": "训练数据市场揭秘：独家数据可以贵多少",
+          "summary": "G2i 创始人 Gabe Greenberg 拆解前沿实验室采购训练数据的定价逻辑：买断独家要加价，共享数据可打折，小额试点订单如何滚成大单。",
+          "primary_url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+          "importance": 6,
+          "items": [
+            "041293d77d21d49e",
+            "d9aeccab553cb262"
+          ],
+          "cover_path": "out/media/2026-11-29/opinion-04.jpg"
+        },
+        {
+          "headline": "Simon Willison：代码生成的 AI 插图比绘图模型更实用",
+          "summary": "Willison 观察到 2026 下半年发布的前沿模型视觉推理与“设计”能力明显提升，让文本模型直接写代码画图，比专用图像模型更实用。",
+          "primary_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "importance": 5,
+          "items": [
+            "94a5aac407babdfc"
+          ],
+          "cover_path": "out/media/2026-11-29/opinion-05.jpg"
+        },
+        {
+          "headline": "Hugging Face 上带毒 GGUF 模型已感染 2400 人",
+          "summary": "安全研究者发现 Hugging Face 上被植入恶意代码的 GGUF 模型累计感染约 2400 名受害者，暴露开源模型分发链风险。",
+          "primary_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "importance": 5,
+          "items": [
+            "b677603435bd48da"
+          ],
+          "cover_path": "out/media/2026-11-29/opinion-06.jpg"
+        },
+        {
+          "headline": "房东的 AI 助手说可以晚交租，租客被驱逐",
+          "summary": "一名租客依据房东 AI 助手的答复延迟交租，随后遭驱逐，引发对 AI 代理言论责任归属的讨论。",
+          "primary_url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+          "importance": 4,
+          "items": [
+            "4dc0927e416746c3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "100 行代码的 agent 在 SWE-bench 拿下 74%",
+          "summary": "SWE-agent 团队的 mini-swe-agent 用约 100 行代码解决 GitHub issue，在 SWE-bench verified 上得分超过 74%，无需庞大配置。",
+          "primary_url": "https://github.com/SWE-agent/mini-swe-agent",
+          "importance": 5,
+          "items": [
+            "70243cbf7821cda4"
+          ],
+          "cover_path": "out/media/2026-11-29/opensource-00.jpg"
+        },
+        {
+          "headline": "FreeVideo：8GB 显存本地跑 MiniMax H3 视频生成",
+          "summary": "FreeVideo 让 MiniMax H3 在低至 8GB 显存、16GB 内存的机器上本地生成视频，并可按硬件自适应加速路径。",
+          "primary_url": "https://github.com/FlashML-org/FreeVideo",
+          "importance": 5,
+          "items": [
+            "41fa6b42e36f62e8"
+          ],
+          "cover_path": "out/media/2026-11-29/opensource-01.jpg"
+        },
+        {
+          "headline": "superpowers：给编码 agent 的一套开发方法论",
+          "summary": "obra/superpowers 提供可组合的技能与开发流程框架，让编码 agent 按统一方法论完成工程任务。",
+          "primary_url": "https://github.com/obra/superpowers",
+          "importance": 4,
+          "items": [
+            "93908f3f02cc79af"
+          ],
+          "cover_path": "out/media/2026-11-29/opensource-02.jpg"
+        },
+        {
+          "headline": "港大 CLI-Anything：把软件都变成 agent 原生",
+          "summary": "HKUDS 推出 CLI-Anything，通过 CLI-Hub 让各类软件以命令行方式被 agent 直接调用。",
+          "primary_url": "https://github.com/HKUDS/CLI-Anything",
+          "importance": 4,
+          "items": [
+            "4498a30f6ca7dada"
+          ],
+          "cover_path": "out/media/2026-11-29/opensource-03.jpg"
+        },
+        {
+          "headline": "Cursor 开源官方插件规范与首批插件",
+          "summary": "Cursor 发布插件规范及面向主流开发者工具、框架与 SaaS 的官方插件，开放生态入口。",
+          "primary_url": "https://github.com/cursor/plugins",
+          "importance": 4,
+          "items": [
+            "3630b98f6b83df5d"
+          ],
+          "cover_path": "out/media/2026-11-29/opensource-04.jpg"
+        },
+        {
+          "headline": "Firecrawl：给 agent 的统一知识获取层",
+          "summary": "Firecrawl 通过一个 API 提供搜索、抓取与 550 多个数据源接入，作为 agent 的知识基础设施。",
+          "primary_url": "https://github.com/firecrawl/firecrawl",
+          "importance": 4,
+          "items": [
+            "9d85b086ba78ffc9"
+          ],
+          "cover_path": "out/media/2026-11-29/opensource-05.jpg"
+        },
+        {
+          "headline": "vLLM 昇腾插件登上趋势榜，国产硬件接入加速",
+          "summary": "社区维护的 vllm-ascend 为 vLLM 提供华为昇腾硬件后端，热度上升反映国产推理栈需求。",
+          "primary_url": "https://github.com/vllm-project/vllm-ascend",
+          "importance": 4,
+          "items": [
+            "e6bac844b45f0021"
+          ],
+          "cover_path": "out/media/2026-11-29/opensource-06.jpg"
+        },
+        {
+          "headline": "两小时从零训出 64M 大模型",
+          "summary": "jingyaogong/minimind 提供完整流程，让个人在两小时内从零训练一个 64M 参数语言模型。",
+          "primary_url": "https://github.com/jingyaogong/minimind",
+          "importance": 4,
+          "items": [
+            "013d91aa0c19339e"
+          ],
+          "cover_path": "out/media/2026-11-29/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
