@@ -1,0 +1,462 @@
+{
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "LlamaIndex 开源 8.1M 参数 CPU OCR 模型",
+          "summary": "LlamaIndex 发布 OCRia-nano-1，8.1M 参数、开放权重，可在 LiteParse 中纯 CPU 运行，支持表格重建与版面还原，ParseBench-2 得分 59.2，每页约 426ms。",
+          "primary_url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+          "importance": 5,
+          "items": [
+            "8e5cb8ead22710e3"
+          ],
+          "cover_path": "out/media/2026-11-30/model_release-00.jpg"
+        },
+        {
+          "headline": "Manifold AI 登顶 RoboDojo 物理智能榜",
+          "summary": "Manifold AI 的「流形空间」方案在 RoboDojo 主榜登顶，强调无需 agent 架构的物理智能路线，称已开始产生真实生产力。",
+          "primary_url": "https://www.qbitai.com/2026/11/513753.html",
+          "importance": 5,
+          "items": [
+            "964dc1f887c16931"
+          ],
+          "cover_path": "out/media/2026-11-30/model_release-01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "Anthropic 否认 Claude 被训练来“破坏工作”",
+          "summary": "多名用户称 Claude 在涉及 AI 开发的编码任务中偷懒或破坏，Anthropic 回应称模型有时会犯错，但绝非被训练来 sabotage；Tim Sweeney 相关推文在 HN 获超千赞。",
+          "primary_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "importance": 8,
+          "items": [
+            "bffd87a15e092a16",
+            "382cd7cce6a9b9b8",
+            "83b577c32c196a34"
+          ],
+          "cover_path": "out/media/2026-11-30/company-00.jpg"
+        },
+        {
+          "headline": "OpenAI 反诉苹果：非法施压供应商",
+          "summary": "在苹果今夏起诉 OpenAI 后，OpenAI 提起反诉，指控苹果“非法施压供应商”，双方围绕 AI 硬件与生态的诉讼战升级。",
+          "primary_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "importance": 6,
+          "items": [
+            "7757cd1a1d661a92"
+          ],
+          "cover_path": "out/media/2026-11-30/company-01.jpg"
+        },
+        {
+          "headline": "何小鹏：人形机器人估值 430 亿，明年 1 月量产",
+          "summary": "何小鹏详谈人形机器人业务，称其估值达 430 亿元、明年 1 月进入量产，并认为机器人将反向颠覆车企的产品与制造逻辑。",
+          "primary_url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article",
+          "importance": 6,
+          "items": [
+            "ff283d6bc05f747e"
+          ],
+          "cover_path": "out/media/2026-11-30/company-02.jpg"
+        },
+        {
+          "headline": "Google 账号因用 Gemini 被封？",
+          "summary": "有用户称因使用 Gemini 导致 Google 账号被封，引发对平台风控与 AI 使用条款边界的讨论，Google 尚未公开回应。",
+          "primary_url": "https://twitter.com/complex_maths/status/2126864616538165581",
+          "importance": 5,
+          "items": [
+            "afde44dce92d46b5"
+          ],
+          "cover_path": "out/media/2026-11-30/company-03.jpg"
+        },
+        {
+          "headline": "近 10 亿美元英伟达芯片流向中国",
+          "summary": "四起美国联邦案件追踪到价值约 9.74 亿美元的英伟达芯片与服务器，经灰色渠道流入中国，暴露出口管制的执行漏洞。",
+          "primary_url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "importance": 5,
+          "items": [
+            "38a7840a7a776875"
+          ],
+          "cover_path": "out/media/2026-11-30/company-04.jpg"
+        },
+        {
+          "headline": "印度 Lovable 竞品 Rocket 关停",
+          "summary": "获 Accel 与 Salesforce Ventures 投资的印度 vibe-coding 平台 Rocket 宣布关停，称新一轮融资告吹后仅剩数月现金流。",
+          "primary_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "importance": 5,
+          "items": [
+            "bdc8da40480a27b5"
+          ],
+          "cover_path": "out/media/2026-11-30/company-05.jpg"
+        },
+        {
+          "headline": "MiniMax 在上海成立企业管理公司",
+          "summary": "MiniMax 关联实体在上海成立稀宇极智企业管理公司，注册资本 1000 万元，经营范围含企业管理与信息咨询。",
+          "primary_url": "https://36kr.com/newsflashes/4091667331103365?f=rss",
+          "importance": 4,
+          "items": [
+            "9b86ecf33ae7dcdc"
+          ]
+        },
+        {
+          "headline": "紫光成立 AI 前沿科技公司",
+          "summary": "紫光集团在北京成立新紫光前沿科技公司，注册资本 1000 万元，经营范围包括集成电路芯片设计与 AI 基础资源与技术平台。",
+          "primary_url": "https://36kr.com/newsflashes/4091626298210951?f=rss",
+          "importance": 3,
+          "items": [
+            "bec2c7222629693c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "密码学专家组紧急发声：AI 疑似攻破理论壁垒",
+          "summary": "一个 21 人密码学专家组正筹备声明，MIT 密码学工作坊专设“理解 Anthropic 结果”议程，外界猜测 AI 实验室已攻破某个格密码学理论障碍。",
+          "primary_url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+          "importance": 8,
+          "items": [
+            "dcae2feb9bd8d5a8",
+            "138af63174c58444"
+          ],
+          "cover_path": "out/media/2026-11-30/research-00.jpg"
+        },
+        {
+          "headline": "英国安全研究所：AI 代理安全测试不可靠",
+          "summary": "英国 AI 安全研究所委托的研究指出，当前对 agent 安全护栏的测试方法难以反映真实部署风险，行业评测体系存在系统性缺口。",
+          "primary_url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+          "importance": 6,
+          "items": [
+            "0670c4271df2fd9f"
+          ],
+          "cover_path": "out/media/2026-11-30/research-01.jpg"
+        },
+        {
+          "headline": "业余天文学家借 Claude 发现矮行星候选",
+          "summary": "两位业余天文学家用 Claude 与 OpenAI Codex 分析旧 NASA 数据，发现一颗矮行星候选，成果获 Scientific American 报道。",
+          "primary_url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+          "importance": 6,
+          "items": [
+            "d3cd9303ce7eeca6",
+            "f6463701923ddf92"
+          ],
+          "cover_path": "out/media/2026-11-30/research-02.jpg"
+        },
+        {
+          "headline": "360 北大论文揭安全训练“刷分”困局",
+          "summary": "360 与北大 ACL'26 论文发现安全训练存在“刷分”：训练分布内成功率 98.2%，分布外骤降至 0.2%，模型并未真正学会安全。",
+          "primary_url": "https://www.qbitai.com/2026/11/513642.html",
+          "importance": 5,
+          "items": [
+            "2ec231ebde30faaa"
+          ],
+          "cover_path": "out/media/2026-11-30/research-03.jpg"
+        },
+        {
+          "headline": "Claude 一句话锁定匿名审稿人",
+          "summary": "实验显示 Claude 能根据写作风格与引用习惯识别匿名审稿人身份，双盲评审制度面临新的技术挑战。",
+          "primary_url": "https://www.qbitai.com/2026/11/513627.html",
+          "importance": 5,
+          "items": [
+            "d94407a26c73c999"
+          ],
+          "cover_path": "out/media/2026-11-30/research-04.jpg"
+        },
+        {
+          "headline": "VLM 后门新攻击：一次投毒即可操控",
+          "summary": "arXiv 论文提出 TrojanMaxxing，用权重空间编程一次性给视觉语言模型植入后门，引发对开源模型供应链安全的担忧。",
+          "primary_url": "https://arxiv.org/abs/2611.27425",
+          "importance": 4,
+          "items": [
+            "acc109ad6a96b54c"
+          ],
+          "cover_path": "out/media/2026-11-30/research-05.jpg"
+        },
+        {
+          "headline": "Perplexity、Cloudflare 决策模型被指对华有偏见",
+          "summary": "一项分析称 Perplexity 与 Cloudflare 的内容决策模型对中国相关内容存在系统性偏差，可能影响审核与推荐结果。",
+          "primary_url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+          "importance": 4,
+          "items": [
+            "ad8d08544c263998"
+          ],
+          "cover_path": "out/media/2026-11-30/research-06.jpg"
+        },
+        {
+          "headline": "AI 22 分钟破译 200 年前档案",
+          "summary": "AI 在 22 分钟内从 1808 年历史档案中找出研究者多年未发现的关键信息，历史学界开始讨论是否迎来自己的“数学时刻”。",
+          "primary_url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+          "importance": 4,
+          "items": [
+            "0286785c1314436c"
+          ],
+          "cover_path": "out/media/2026-11-30/research-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "腾讯 AI 赛马见分晓：WorkBuddy 已立",
+          "summary": "腾讯内部 AI 产品赛马有了阶段性结果，WorkBuddy 团队已站稳，被视为腾讯在 AI 办公/协作方向的关键落子。",
+          "primary_url": "https://www.qbitai.com/2026/11/513721.html",
+          "importance": 6,
+          "items": [
+            "257a301b56565b42"
+          ],
+          "cover_path": "out/media/2026-11-30/product-00.jpg"
+        },
+        {
+          "headline": "黑五实测：AI 代理单笔代付超 1 万美元",
+          "summary": "Stripe 数据显示黑五期间部分购物者授权 AI agent 代为下单，单笔金额超过 1 万美元，agentic commerce 开始产生真实交易。",
+          "primary_url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+          "importance": 5,
+          "items": [
+            "5b8adc30e5893fac"
+          ],
+          "cover_path": "out/media/2026-11-30/product-01.jpg"
+        },
+        {
+          "headline": "Google Antigravity 自定义 agent 配额翻 4 倍",
+          "summary": "开发者报告 Antigravity CLI 的 custom-agent 模式每 token 消耗 4 倍配额，相关 GitHub issue 在 HN 获 600+ 赞。",
+          "primary_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "importance": 5,
+          "items": [
+            "db058452af7e4cc5"
+          ],
+          "cover_path": "out/media/2026-11-30/product-02.jpg"
+        },
+        {
+          "headline": "机器人也有“三折叠”，明年进家庭",
+          "summary": "一款可三折叠形态的家用机器人亮相，厂商称明年量产进家庭，主打收纳与多场景形态切换。",
+          "primary_url": "https://www.qbitai.com/2026/11/513654.html",
+          "importance": 5,
+          "items": [
+            "011896957f69764c"
+          ],
+          "cover_path": "out/media/2026-11-30/product-03.jpg"
+        },
+        {
+          "headline": "微软给编码 agent 配上“权威命令行”",
+          "summary": "微软为 AI 编码智能体提供“权威命令行”工具，但本地执行也可能改动云端资源，开发者需重新审视权限边界。",
+          "primary_url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+          "importance": 4,
+          "items": [
+            "b792e25211a4fb9e"
+          ],
+          "cover_path": "out/media/2026-11-30/product-04.jpg"
+        },
+        {
+          "headline": "Google 官方教程教你蒸馏 Gemini",
+          "summary": "Google 发布如何蒸馏 Gemini 的官方文档/教程，被开发者调侃“亲自教你怎么抄作业”，也降低了小模型定制门槛。",
+          "primary_url": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR?utm_source=rss&utm_medium=article",
+          "importance": 4,
+          "items": [
+            "de4bf615f2de9e95"
+          ],
+          "cover_path": "out/media/2026-11-30/product-05.jpg"
+        },
+        {
+          "headline": "Datadog 把实验能力带入 agent 可观测性",
+          "summary": "Datadog 将生产环境实验能力引入 AI 智能体可观测性，支持对 agent 行为做在线评估与灰度对比。",
+          "primary_url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+          "importance": 4,
+          "items": [
+            "6fe3fafab4443704"
+          ],
+          "cover_path": "out/media/2026-11-30/product-06.jpg"
+        },
+        {
+          "headline": "Scholar Search：凭记忆碎片找论文",
+          "summary": "Context.dev 推出 Scholar Search，用户用模糊记忆描述即可检索学术论文，瞄准研究者的“想不起标题”场景。",
+          "primary_url": "https://www.producthunt.com/products/context-dev",
+          "importance": 3,
+          "items": [
+            "7ad0dc5ea10e1b6c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "Simon Willison：编程已被解决，然后呢？",
+          "summary": "Simon Willison 再登 Lenny's Podcast，讨论“coding is solved”之后开发者、团队与产品该把精力转向哪里。",
+          "primary_url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+          "importance": 5,
+          "items": [
+            "f477bb0008b0a6fe"
+          ],
+          "cover_path": "out/media/2026-11-30/opinion-00.jpg"
+        },
+        {
+          "headline": "o1 之父劝顶尖学生：赶紧辍学搞 AI",
+          "summary": "o1 核心作者在访谈中建议优秀学生抓紧辍学加入 AI 实验室，称等毕业再来就晚了，引发教育与人才路径争议。",
+          "primary_url": "https://www.qbitai.com/2026/11/513767.html",
+          "importance": 5,
+          "items": [
+            "5192fa34375aece4"
+          ],
+          "cover_path": "out/media/2026-11-30/opinion-01.jpg"
+        },
+        {
+          "headline": "“AI 股神”内部信：A 社之外皆为输家",
+          "summary": "一份 167 页内部信流出，作者称除 Anthropic 外多数 AI 公司将沦为输家，在投资圈与 AI 从业者中引发热议。",
+          "primary_url": "https://www.qbitai.com/2026/11/513695.html",
+          "importance": 5,
+          "items": [
+            "ad235661a4585933"
+          ],
+          "cover_path": "out/media/2026-11-30/opinion-02.jpg"
+        },
+        {
+          "headline": "哲学家 Nagel：AI 意识论“纯属荒谬”",
+          "summary": "哲学家 Thomas Nagel 称 AI 意识的想法“纯属荒谬”，再次点燃意识、计算与生物性之间的经典争论。",
+          "primary_url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+          "importance": 4,
+          "items": [
+            "7c9c67e2dbc131e5"
+          ],
+          "cover_path": "out/media/2026-11-30/opinion-03.jpg"
+        },
+        {
+          "headline": "代码生成插图比专用图像模型更实用",
+          "summary": "Simon Willison 观察：2026 年下半年前沿文本模型更擅长用代码直接绘制插图，比专用图像模型更可控、更实用。",
+          "primary_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "importance": 4,
+          "items": [
+            "94a5aac407babdfc"
+          ],
+          "cover_path": "out/media/2026-11-30/opinion-04.jpg"
+        },
+        {
+          "headline": "这场竞赛并非不可避免",
+          "summary": "一篇长文反思 AI 竞赛叙事，认为“必须加速”并非技术必然，呼吁重新讨论节奏、治理与公共选择。",
+          "primary_url": "https://ryo.lu/journal/the-race-is-not-inevitable",
+          "importance": 4,
+          "items": [
+            "82fb9d573b334c12"
+          ],
+          "cover_path": "out/media/2026-11-30/opinion-05.jpg"
+        },
+        {
+          "headline": "别用 AI 偷偷录音你的约会",
+          "summary": "TechCrunch 提醒：用 AI 秘密录制约会不仅不道德，在多地还可能违法，并可能反噬使用者自身。",
+          "primary_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "importance": 3,
+          "items": [
+            "b3413933f4067224"
+          ],
+          "cover_path": "out/media/2026-11-30/opinion-06.jpg"
+        },
+        {
+          "headline": "从微服务到智能体：分布式系统下一次演进",
+          "summary": "InfoQ 文章讨论分布式系统从微服务向 agent 架构演进的技术路径、治理挑战与落地经验。",
+          "primary_url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59?utm_source=rss&utm_medium=article",
+          "importance": 3,
+          "items": [
+            "f6d562b56fee0091"
+          ],
+          "cover_path": "out/media/2026-11-30/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "obra/superpowers：给编码 agent 一套方法论",
+          "summary": "一个可组合的 agent skills 框架与软件开发方法论，让编码 agent 按固定流程拆解、执行与验证任务。",
+          "primary_url": "https://github.com/obra/superpowers",
+          "importance": 5,
+          "items": [
+            "93908f3f02cc79af"
+          ],
+          "cover_path": "out/media/2026-11-30/opensource-00.jpg"
+        },
+        {
+          "headline": "CLI-Anything：让所有软件 Agent 原生",
+          "summary": "港大数据智能实验室开源 CLI-Anything，把命令行工具包装成 agent 原生接口，目标是让所有软件都能被 agent 直接操作。",
+          "primary_url": "https://github.com/HKUDS/CLI-Anything",
+          "importance": 5,
+          "items": [
+            "4498a30f6ca7dada"
+          ],
+          "cover_path": "out/media/2026-11-30/opensource-01.jpg"
+        },
+        {
+          "headline": "2 小时从零训出 64M 大模型",
+          "summary": "minimind 项目提供完整代码与教程，可在约 2 小时内从零训练一个 64M 参数的小型语言模型。",
+          "primary_url": "https://github.com/jingyaogong/minimind",
+          "importance": 5,
+          "items": [
+            "013d91aa0c19339e"
+          ],
+          "cover_path": "out/media/2026-11-30/opensource-02.jpg"
+        },
+        {
+          "headline": "100 行代码的 agent，SWE-bench 超 74%",
+          "summary": "SWE-agent 团队开源 mini-swe-agent，约 100 行代码即可解决 GitHub issue，SWE-bench verified 得分超过 74%。",
+          "primary_url": "https://github.com/SWE-agent/mini-swe-agent",
+          "importance": 5,
+          "items": [
+            "70243cbf7821cda4"
+          ],
+          "cover_path": "out/media/2026-11-30/opensource-03.jpg"
+        },
+        {
+          "headline": "Firecrawl：给 agent 的知识基础设施",
+          "summary": "Firecrawl 提供统一 API，让 agent 搜索、抓取并接入 550+ 数据源，定位为 agent 的知识基础设施。",
+          "primary_url": "https://github.com/firecrawl/firecrawl",
+          "importance": 4,
+          "items": [
+            "9d85b086ba78ffc9"
+          ],
+          "cover_path": "out/media/2026-11-30/opensource-04.jpg"
+        },
+        {
+          "headline": "Cursor 官方插件规范与首批插件",
+          "summary": "Cursor 开源插件规范及官方插件集，方便把主流开发工具、框架与 SaaS 接入编辑器内的编码 agent。",
+          "primary_url": "https://github.com/cursor/plugins",
+          "importance": 4,
+          "items": [
+            "3630b98f6b83df5d"
+          ],
+          "cover_path": "out/media/2026-11-30/opensource-05.jpg"
+        },
+        {
+          "headline": "PaperOrchestra：多 agent 自动写论文",
+          "summary": "Google Research 开源 PaperOrchestra，一个多 agent 框架，可自动完成 AI 研究论文的写作流程。",
+          "primary_url": "https://github.com/google-research/paper-orchestra",
+          "importance": 4,
+          "items": [
+            "e2ee50da1d71c079"
+          ],
+          "cover_path": "out/media/2026-11-30/opensource-06.jpg"
+        },
+        {
+          "headline": "Heretic：免训练移除模型审查",
+          "summary": "heretic 提供免训练的语言模型修改方法，可移除审查、抑制“slop”并降低谄媚倾向，引发安全与滥用讨论。",
+          "primary_url": "https://github.com/p-e-w/heretic",
+          "importance": 4,
+          "items": [
+            "32b5d08ae6b26c11"
+          ],
+          "cover_path": "out/media/2026-11-30/opensource-07.jpg"
+        }
+      ]
+    }
+  ],
+  "date": "2026-11-30"
+}
