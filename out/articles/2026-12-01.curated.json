@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-01",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "阶跃发布 Step 5：600B 稀疏 MoE，主打极致性价比",
+          "summary": "阶跃星辰推出新一代旗舰 Step 5，采用稀疏 MoE 架构、总参约 600B，官方称其为 1T 参数以下全球第一，并演示 5 元成本生成宣传片级内容。",
+          "importance": 7,
+          "primary_url": "https://www.qbitai.com/2026/12/514193.html",
+          "items": [
+            "d5768eef685ad281",
+            "3ff98f1f88170472"
+          ],
+          "cover_path": "out/media/2026-12-01/model_release-00.jpg"
+        },
+        {
+          "headline": "字节一天发两个音频模型：Seed Audio 1.5 与 TTS 3.0",
+          "summary": "Seed Audio 1.5 面向影视级创作，新增视频参考与音轨分离，单次生成时长提升到 6 分钟；Seed TTS 3.0 强化情绪与方言，价格较上代大幅下调并通过火山引擎开放。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/industrynews/Xz3Mj9s06wsmwweM.html",
+          "items": [
+            "3fe2ed9520e061eb",
+            "2fc728ed53d1e043"
+          ]
+        },
+        {
+          "headline": "国产旗舰密集上新：GLM-5.4、Kimi K3.1、Qwen4-Max、混元 Hy4",
+          "summary": "智谱、月之暗面、阿里、腾讯在相近时间窗口更新旗舰模型，媒体实测普遍聚焦「泛 Coding」与长程任务能力，与 GPT-6.2 Astra 正面对比。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html",
+          "items": [
+            "5e0d8b38cbe1df09",
+            "f46b8bbd632b45f9",
+            "422d2ceb0b328cc9"
+          ]
+        },
+        {
+          "headline": "Canva 自研 Craft 与 Brush 模型，不再只做壳",
+          "summary": "Canva AI 研究负责人披露两款自研模型：Craft 负责规划与生成图像，Brush 负责设计稿编辑，同时介绍了其评测体系与 MCP 接入策略。",
+          "importance": 4,
+          "primary_url": "https://latent.space/p/canva/",
+          "items": [
+            "ada0d602d3037093"
+          ],
+          "cover_path": "out/media/2026-12-01/model_release-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "Anthropic 推迟前沿模型训练，Amodei 呼吁立法限速",
+          "summary": "Anthropic 将下一代模型预训练推迟六周，并把逾百名员工转向安全，同时设置 14 天「等待期」；Dario Amodei 公开呼吁立法为前沿 AI 设速限，批评者则指其游说与泄露草案自相矛盾。",
+          "importance": 9,
+          "primary_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "items": [
+            "4b1f120b085278d7",
+            "cc2a360fc4a1c420",
+            "b47983be9abe2869"
+          ],
+          "cover_path": "out/media/2026-12-01/company-00.jpg"
+        },
+        {
+          "headline": "SpaceXSI 吞下 Cursor，60 亿美元买来的品牌被雪藏",
+          "summary": "SpaceXSI 将 Cursor 整体并入 Grok Build，Cursor 品牌正式退役；该公司今年 8 月刚以 600 亿美元被收购。",
+          "importance": 7,
+          "primary_url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+          "items": [
+            "d072068b4eb04a9d"
+          ],
+          "cover_path": "out/media/2026-12-01/company-01.jpg"
+        },
+        {
+          "headline": "OpenAI 指控苹果打压其硬件野心，双方互撕",
+          "summary": "这对前 AI 合作伙伴在筹备硬件正面竞争之际互相指控，OpenAI 称苹果试图扼杀其硬件计划。",
+          "importance": 7,
+          "primary_url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+          "items": [
+            "2540e5af78016e9b"
+          ],
+          "cover_path": "out/media/2026-12-01/company-02.jpg"
+        },
+        {
+          "headline": "英伟达要在美国造 5000 亿美元 AI 基础设施",
+          "summary": "英伟达宣布联合供应链扩大在美计算系统与组件产能，计划在美生产价值最高 5000 亿美元的先进计算基础设施，并称 2026 年将带动 4850 亿美元 GDP、支撑超 10 万岗位。",
+          "importance": 7,
+          "primary_url": "https://36kr.com/newsflashes/4093510420988424?f=rss",
+          "items": [
+            "1c30a15fd5377d15",
+            "3e9e1d678de62785",
+            "5bcb71dcf2d864d1"
+          ]
+        },
+        {
+          "headline": "英伟达董事会传扩容换人，黄仁勋去留引猜测",
+          "summary": "有报道称英伟达董事会正考虑扩容甚至更换成员，随后又传出黄仁勋在外部干预下回归的消息，公司治理动向引发市场关注。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/zaobao/Cyp6n59gOJyaae2q.html",
+          "items": [
+            "f976c4dcb04cec04",
+            "8c003653c2d984c5"
+          ]
+        },
+        {
+          "headline": "苹果与新闻出版商签约，给 Siri 喂内容",
+          "summary": "在多家 AI 公司因使用新闻内容被起诉之际，苹果选择与主流媒体及地方媒体达成合作，为 Siri 的 AI 回答提供内容源。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+          "items": [
+            "8d707b5157057cb7"
+          ],
+          "cover_path": "out/media/2026-12-01/company-05.jpg"
+        },
+        {
+          "headline": "Google 撤回争议 AI 训练政策，监管压力见效",
+          "summary": "在消费者组织批评与律所调查之后，Google 撤回了此前引发争议的 AI 训练数据政策。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "items": [
+            "c5f6d1e30632a333"
+          ],
+          "cover_path": "out/media/2026-12-01/company-06.jpg"
+        },
+        {
+          "headline": "OceanBase 首轮融资超 40 亿，创国内数据库纪录",
+          "summary": "蚂蚁旗下 OceanBase 首轮融资目标超额完成、总额有望超 40 亿元，投后估值或超 240 亿元，由君联、鼎晖、深创投领投，蚂蚁继续参投。",
+          "importance": 6,
+          "primary_url": "https://36kr.com/newsflashes/4093480108540681?f=rss",
+          "items": [
+            "693a62a9c1a00a01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "Claude 连发 4 篇论文，撼动后量子密码根基",
+          "summary": "Anthropic 的内部模型产出 4 篇密码学论文、385 个定理全部通过 Lean 验证，指向后量子密码所依赖的格密码体系；外界一度误传为 RSA/ECC 被攻破，Wired 澄清影响面有限但值得警惕。",
+          "importance": 8,
+          "primary_url": "https://www.qbitai.com/2026/12/514115.html",
+          "items": [
+            "0a00660cbfa679e1",
+            "9ef2284b3ccb8503",
+            "d8f791f806d8dddb"
+          ],
+          "cover_path": "out/media/2026-12-01/research-00.jpg"
+        },
+        {
+          "headline": "AI 协助攻克数学第一大问题，验证反成新难题",
+          "summary": "MIT Tech Review 报道 AI 在数学重量级猜想上取得实质进展，但随之而来的是证明验证与可信度的混乱，数学界正被迫重建审稿流程。",
+          "importance": 7,
+          "primary_url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+          "items": [
+            "0f5b6c92a33510ca",
+            "8c003653c2d984c5"
+          ],
+          "cover_path": "out/media/2026-12-01/research-01.jpg"
+        },
+        {
+          "headline": "Google 与 Molecule.one 用 AI 发现全新化学反应",
+          "summary": "合作团队借助 AI 找到一条具备商业价值的新反应路径，被视为「异星科学」式自动化实验室的早期样本，可能影响药物与材料研发。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "items": [
+            "ba0403481c62e7fc"
+          ],
+          "cover_path": "out/media/2026-12-01/research-02.jpg"
+        },
+        {
+          "headline": "首个端到端加密大模型 Bel-0 问世，慢但方向新",
+          "summary": "Bel-0 用全同态加密实现真正意义上的全密文推理，速度慢得离谱、能力有限，但为完全私密 AI 提供了新范式。",
+          "importance": 5,
+          "primary_url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+          "items": [
+            "67eaff561c766821"
+          ],
+          "cover_path": "out/media/2026-12-01/research-03.jpg"
+        },
+        {
+          "headline": "后摩智能存算一体芯片论文入选 ISSCC 2027",
+          "summary": "后摩智能联合东南大学、北京大学完成的存算一体 AI 芯片成果入选 ISSCC 2027，为大陆企业级存算一体芯片首篇，基于完整芯片与真实大模型实测。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/industrynews/X3G25FrBHrzCAVI2.html",
+          "items": [
+            "70bf930cfa96bbbc"
+          ]
+        },
+        {
+          "headline": "Muon 为何胜过 SGD？新论文给出复杂度解释",
+          "summary": "arXiv 论文从复杂度理论角度给出矩阵符号类优化器 Muon 相对 SGD 的可证明分离，为 LLM 预训练中的经验增益补上理论注脚。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2611.41906v1",
+          "items": [
+            "4affd503fe459f36"
+          ],
+          "cover_path": "out/media/2026-12-01/research-05.jpg"
+        },
+        {
+          "headline": "英伟达量子纠错解码提速近 14 倍",
+          "summary": "英伟达用 Groq 3 LPX 系统跑量子纠错解码算法，号称精度提升至多 5 倍、性能提升近 14 倍。",
+          "importance": 4,
+          "primary_url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+          "items": [
+            "35b12301236cd608"
+          ],
+          "cover_path": "out/media/2026-12-01/research-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "亚马逊推出 AI 原生文档三件套，硬刚微软谷歌",
+          "summary": "AWS 发布 AI 原生的 Docs、Sheets、Slides，内嵌代号 Quick 的智能体可主动改稿、写批注，12 月起开始推送，AWS 判断 AI 将接手大部分文档工作。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "items": [
+            "b7c8ce7362cf760d",
+            "4ab4e235387800a0",
+            "3d8b29bcf6f983c6"
+          ],
+          "cover_path": "out/media/2026-12-01/product-00.jpg"
+        },
+        {
+          "headline": "DoorDash 用 MCP 网关把搜索成本砍掉 98%",
+          "summary": "DoorDash 将联网搜索从模型 API 中解耦，统一走共享 MCP 网关，在生产环境中精度对齐原生搜索，每千次查询成本从 7.9 美元降到 0.11 美元。",
+          "importance": 5,
+          "primary_url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
+          "items": [
+            "6e1085dc5bca7e30"
+          ],
+          "cover_path": "out/media/2026-12-01/product-01.jpg"
+        },
+        {
+          "headline": "TRAE 宝 2.0 把开发助理搬上云端，手机可派活",
+          "summary": "字节 TRAE 的个人开发助理升级到 2.0，任务执行从本地扩展到云端电脑，本地关机后仍可继续跑，用户在手机上即可查看产物并继续对话。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html",
+          "items": [
+            "c33fed0ffae896d9"
+          ]
+        },
+        {
+          "headline": "豆包工作接入即梦插件，文档里直接生成短剧",
+          "summary": "豆包工作独家接入即梦与即梦短剧创作插件，用户处理文档、剧本时可直接调用即梦 Web 端影视创作能力，团队版支持积分共享与项目互通。",
+          "importance": 4,
+          "primary_url": "https://www.leiphone.com/category/industrynews/b3kSubkM8CAMahIS.html",
+          "items": [
+            "3b089363789f0996"
+          ]
+        },
+        {
+          "headline": "Uber 用 AI 审合同准确率 91%，但仍不裁律师",
+          "summary": "Uber 在合同审查场景实测 AI 达 91% 准确率，但依旧保留律师团队，把 AI 定位为提效工具而非替代者。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/jPEVgYp84FdlYz3kpuTX?utm_source=rss&utm_medium=article",
+          "items": [
+            "2a7f56f343ffa211"
+          ],
+          "cover_path": "out/media/2026-12-01/product-04.jpg"
+        },
+        {
+          "headline": "英伟达推本地 AI 与 OpenShell，主打私有可控",
+          "summary": "英伟达发布本地 AI 方案，让用户在自有硬件上运行开源模型、智能体与操作系统级能力，强调数据不出设备的可控性。",
+          "importance": 4,
+          "primary_url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+          "items": [
+            "a101c0e4341ae2dd"
+          ],
+          "cover_path": "out/media/2026-12-01/product-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "OpenAI 提出 AI 安全共同标准：人类必须保有控制权",
+          "summary": "OpenAI 发文给出共享 AI 安全标准的起点，称宁可不要超级智能也不愿其夺取人类控制权；Sam Altman 与 Greg Brockman 同日呼应「给超级智能设限」，但未给出政府角色与执行机制。",
+          "importance": 7,
+          "primary_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "items": [
+            "7be56e9de02ec949",
+            "bee02a44be96a15e",
+            "86eadeff2a94db5d"
+          ],
+          "cover_path": "out/media/2026-12-01/opinion-00.jpg"
+        },
+        {
+          "headline": "中国新出口管制或卡住美国机器人硬件供应",
+          "summary": "中国新一轮出口规则可能限制机器人相关硬件对美供应，而特斯拉等美国企业仍高度依赖中国机器人供应链。",
+          "importance": 6,
+          "primary_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+          "items": [
+            "a645f6763696e8e8"
+          ],
+          "cover_path": "out/media/2026-12-01/opinion-01.jpg"
+        },
+        {
+          "headline": "AI 灌水太多，Valve 取消明年 2 月 Steam Next Fest",
+          "summary": "Valve 以审核跟不上近期游戏数量「大幅增长」为由取消明年 2 月的 Steam Next Fest，AI 生成 Demo 泛滥被认为是直接诱因。",
+          "importance": 5,
+          "primary_url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+          "items": [
+            "107530a41467a537"
+          ],
+          "cover_path": "out/media/2026-12-01/opinion-02.jpg"
+        },
+        {
+          "headline": "Simon Willison：编程问题已解决，接下来呢？",
+          "summary": "Simon Willison 再上 Lenny 播客，讨论「编码已被解决」之后的软件工程、责任归属与开发者角色变化。",
+          "importance": 5,
+          "primary_url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+          "items": [
+            "f477bb0008b0a6fe"
+          ],
+          "cover_path": "out/media/2026-12-01/opinion-03.jpg"
+        },
+        {
+          "headline": "年烧百万美元后，前谷歌架构师拆掉多 Agent 工厂",
+          "summary": "一位前谷歌架构师年初鼓吹 AI 可替代半数人力，年底却亲手拆解自建的多智能体系统，复盘成本、可靠性与组织摩擦。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/mlLu4wpVJpdb2YYXL84r?utm_source=rss&utm_medium=article",
+          "items": [
+            "7d96e15f6b7d746a"
+          ],
+          "cover_path": "out/media/2026-12-01/opinion-04.jpg"
+        },
+        {
+          "headline": "Shopify 创始人：一年内 AI 会把线上软件重写一遍",
+          "summary": "Shopify 创始人主张别再给老系统打补丁，认为未来一年 AI 将重写全球线上软件，企业应做好整体重构而非渐进修补。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&utm_medium=article",
+          "items": [
+            "46030645e4700508"
+          ],
+          "cover_path": "out/media/2026-12-01/opinion-05.jpg"
+        },
+        {
+          "headline": "封号、涨价，Google 把 AI 编程用户惹毛了",
+          "summary": "Google 在 AI 编程产品上的一轮封号与涨价操作引发开发者不满，用户靠大 V 捞人、抓包比价，社区情绪明显恶化。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&utm_medium=article",
+          "items": [
+            "94a7a79951ba67b1"
+          ],
+          "cover_path": "out/media/2026-12-01/opinion-06.jpg"
+        },
+        {
+          "headline": "Stratechery：Agentic 电商的重点不是下单，是拼购物车",
+          "summary": "Ben Thompson 认为 Agentic 电商被误解：真正的价值不在完成支付，而在有一个能解决问题、替你构建购物车的代理，这也是 Meta 的大机会。",
+          "importance": 4,
+          "primary_url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+          "items": [
+            "6fde69c6dead54a0"
+          ],
+          "cover_path": "out/media/2026-12-01/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "百度开源文心 Unlimited SVG，0.5B 就能复刻原图",
+          "summary": "该模型像人类画师一样逐笔复刻图像并输出可编辑 SVG，仅约 0.5B 激活参数即可实时生成上万 Token 的复杂矢量图，本地一键可跑。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html",
+          "items": [
+            "155cc1e976a4fc47",
+            "3ba5555bed8e1f80"
+          ]
+        },
+        {
+          "headline": "Hugging Face 发布 2026 秋季开源生态报告",
+          "summary": "报告梳理了开源模型、数据集与下游应用的规模变化，给出开源与闭源在能力、许可和采用度上的最新对照。",
+          "importance": 5,
+          "primary_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "items": [
+            "f06cc0b557933096"
+          ],
+          "cover_path": "out/media/2026-12-01/opensource-01.jpg"
+        },
+        {
+          "headline": "英伟达开源 Aerial Sense，并推 Model Risk Bench",
+          "summary": "Aerial Sense 从 5G/6G 信号中提取物理世界信息，面向物理 AI；同期发布的 Model Risk Bench 与 GeoNeMo 工具包则补上模型风险评估与地理空间智能体能力。",
+          "importance": 5,
+          "primary_url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+          "items": [
+            "aa15e218809de3e1",
+            "8dc5ef4692f75fb0",
+            "c47a6c37839bcaed"
+          ],
+          "cover_path": "out/media/2026-12-01/opensource-02.jpg"
+        },
+        {
+          "headline": "两小时从零训出 64M 小模型，minimind 登热榜",
+          "summary": "开源项目 minimind 主打极低门槛：两小时、单机即可从零训练一个 64M 参数的小语言模型，适合教学与实验。",
+          "importance": 4,
+          "primary_url": "https://github.com/jingyaogong/minimind",
+          "items": [
+            "013d91aa0c19339e"
+          ],
+          "cover_path": "out/media/2026-12-01/opensource-03.jpg"
+        },
+        {
+          "headline": "Claude-BugHunter：给 Claude Code 装上 85 项挖洞技能",
+          "summary": "该开源技能包为 Claude Code 提供 85 项漏洞挖掘与外部红队技能、16 条斜杠命令、作用域约束引擎和基于公开 HackerOne 报告的七问校验门。",
+          "importance": 4,
+          "primary_url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "items": [
+            "dcba8de07e478080",
+            "0d251cb49042f2b2"
+          ],
+          "cover_path": "out/media/2026-12-01/opensource-04.jpg"
+        },
+        {
+          "headline": "100 行代码的 Agent 在 SWE-bench 拿到 74%",
+          "summary": "SWE-agent 团队的 mini-swe-agent 用约 100 行代码实现 GitHub issue 自动修复，无复杂配置，却在 SWE-bench verified 上超过 74%。",
+          "importance": 4,
+          "primary_url": "https://github.com/SWE-agent/mini-swe-agent",
+          "items": [
+            "70243cbf7821cda4"
+          ],
+          "cover_path": "out/media/2026-12-01/opensource-05.jpg"
+        },
+        {
+          "headline": "IBM 开源 Granite Docling V2，小模型做文档转换",
+          "summary": "新一代紧凑视觉语言模型面向端到端文档转换，把版面理解与结构化输出压缩进更小体量。",
+          "importance": 4,
+          "primary_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "items": [
+            "5db5e2bcd8b43e05"
+          ],
+          "cover_path": "out/media/2026-12-01/opensource-06.jpg"
+        },
+        {
+          "headline": "AI2 开源 Olmicro：小而高效的混合模型",
+          "summary": "Allen AI 在开放流程下构建的 Olmicro 系列混合架构小模型，主打效率与可复现。",
+          "importance": 3,
+          "primary_url": "https://huggingface.co/blog/allenai/olmicro",
+          "items": [
+            "44097c0b7077c994"
+          ],
+          "cover_path": "out/media/2026-12-01/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
