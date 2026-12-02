@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-03",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "亚马逊发布 1.1T 开源权重模型 Ergo",
+          "summary": "Ergo 是 1.1T 参数 MoE、55B 激活、1M 上下文，主打 Agentic Coding，DeepSWE 得分 74.2%，支持 Bedrock 或自托管。",
+          "importance": 9,
+          "primary_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "items": [
+            "dc0e607a64df84a5",
+            "9d613c8d4f83f63a",
+            "5f4ef8b4fbcb50c4"
+          ],
+          "cover_path": "out/media/2026-12-03/model_release-00.jpg"
+        },
+        {
+          "headline": "英伟达 GTC 更新开源模型，主攻 Coding 与 Agent",
+          "summary": "在 GTC 华盛顿站更新旗舰开源模型，聚焦 Coding 和 Agent，并发布机器人等开放模型。",
+          "importance": 8,
+          "primary_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+          "items": [
+            "9a51bd7f6c2cd459",
+            "7f62ea64f9464df2",
+            "dcf0a5b5df462078"
+          ],
+          "cover_path": "out/media/2026-12-03/model_release-01.jpg"
+        },
+        {
+          "headline": "DeepMind 开源 CellGemma 预测细胞药物反应",
+          "summary": "基于 Gemma 4 E4B 的 Apache 2.0 模型，预测人细胞对药物、细胞因子和 CRISPR 编辑的反应，32 个留出划分均超基线。",
+          "importance": 7,
+          "primary_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "items": [
+            "85757e7127e75e89",
+            "2151823ea9ac512d",
+            "126fcf8f1785479b"
+          ],
+          "cover_path": "out/media/2026-12-03/model_release-02.jpg"
+        },
+        {
+          "headline": "Mistral 开源多模态嵌入模型 Clipstral",
+          "summary": "1.24B 参数，将图像、视频和多语言文本映射到统一 1024 维空间，检索性能领先 4B 以下开源模型。",
+          "importance": 7,
+          "primary_url": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+          "items": [
+            "e6b8a93d6d35af19",
+            "2280af0630e2943f"
+          ]
+        },
+        {
+          "headline": "阶跃星辰发布 Step 5，称 1T 以下全球第一",
+          "summary": "新旗舰模型主打更少 Token 更强智能，宣称 1T 以下全球第一，可低成本生成宣传片。",
+          "importance": 7,
+          "primary_url": "https://www.qbitai.com/2026/12/514193.html",
+          "items": [
+            "d5768eef685ad281"
+          ],
+          "cover_path": "out/media/2026-12-03/model_release-04.jpg"
+        },
+        {
+          "headline": "阿里 Qwen 发布全双工语音模型 Audio-3.1-Live",
+          "summary": "可边听边说，同时把任务交给后端模型，面向实时通话和 Agent 工作流。",
+          "importance": 6,
+          "primary_url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
+          "items": [
+            "dabc484ef6571122"
+          ],
+          "cover_path": "out/media/2026-12-03/model_release-05.jpg"
+        },
+        {
+          "headline": "百度开源 0.5B 视觉模型，能力对标 GPT-6.2",
+          "summary": "小模型支持梗图、论文、CAD 工程图重绘与拆解修改，主打低成本高视觉能力。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/514133.html",
+          "items": [
+            "155cc1e976a4fc47"
+          ],
+          "cover_path": "out/media/2026-12-03/model_release-06.jpg"
+        },
+        {
+          "headline": "字节发布 Seed Audio 1.5，支持 6 分钟音频生成",
+          "summary": "新增视频参考和音频分轨，单次生成时长提升至 6 分钟，支持 30 语种视频翻配。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/industrynews/Xz3Mj9s06wsmwweM.html",
+          "items": [
+            "3fe2ed9520e061eb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "黄仁勋国会作证承认芯片流向中国，英伟达风波升级",
+          "summary": "12 小时闭门证词中承认芯片转移中国，否认违反出口管制；复职与国家安全审查持续发酵。",
+          "importance": 9,
+          "primary_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "items": [
+            "e243a49b21840fa1",
+            "87b140ce4a3fa7be",
+            "1b7cf7d8a8ebd18f"
+          ],
+          "cover_path": "out/media/2026-12-03/company-00.jpg"
+        },
+        {
+          "headline": "SpaceX 拟每年送 190 亿美元芯片入轨",
+          "summary": "与英伟达公布 Starmind 星座芯片配置，计划用 1.3 万套 Bloom 燃料电池供电，但面临空气污染监管。",
+          "importance": 8,
+          "primary_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+          "items": [
+            "732b2c3e42a7d311",
+            "a6369878502967dc"
+          ],
+          "cover_path": "out/media/2026-12-03/company-01.jpg"
+        },
+        {
+          "headline": "破产的 Character.AI 拟 1000 万美元出售用户数据",
+          "summary": "42 州总检察长试图阻止交易，担心匿名买家不受原隐私政策约束。",
+          "importance": 8,
+          "primary_url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+          "items": [
+            "13c71ef956c78f5c"
+          ],
+          "cover_path": "out/media/2026-12-03/company-02.jpg"
+        },
+        {
+          "headline": "OpenAI 与 AWS 扩大合作，推动企业 AI 落地",
+          "summary": "双方扩大合作，帮助企业在网络安全和生产环境中部署 AI。",
+          "importance": 8,
+          "primary_url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "items": [
+            "b1572276e40b8fc8"
+          ],
+          "cover_path": "out/media/2026-12-03/company-03.jpg"
+        },
+        {
+          "headline": "AWS 首次让 Claude 进入客户本地数据中心",
+          "summary": "Claude 成为 AWS AI Factories 的选项，可部署在客户数据中心，满足主权与合规需求。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "items": [
+            "c53d7d5201f94348"
+          ],
+          "cover_path": "out/media/2026-12-03/company-04.jpg"
+        },
+        {
+          "headline": "信实 Jio 与埃森哲成立 4.8 亿美元企业 AI 合资",
+          "summary": "利用信实业务开发测试 AI 产品，借埃森哲全球客户群进入美国企业市场。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "items": [
+            "9644bc9555876a08"
+          ],
+          "cover_path": "out/media/2026-12-03/company-05.jpg"
+        },
+        {
+          "headline": "亚马逊 Trainium4 将于 2027 年推出，算力达 10 倍",
+          "summary": "同时发布推理芯片 Trainium3SR，并计划到 2028 年新增 200 万颗英伟达处理器。",
+          "importance": 7,
+          "primary_url": "https://36kr.com/newsflashes/4095018138452743?f=rss",
+          "items": [
+            "df807274aa8753e3",
+            "3fa92deccec3cb40"
+          ]
+        },
+        {
+          "headline": "Neuralink 获 FDA 批准启动关键脑机接口试验",
+          "summary": "首个植入式脑机接口关键性试验获批，是商业化的重要一步。",
+          "importance": 7,
+          "primary_url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+          "items": [
+            "e6aa93f25d10cac7"
+          ],
+          "cover_path": "out/media/2026-12-03/company-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "Claude 辅助证明黎曼猜想，验证与加密恐慌蔓延",
+          "summary": "据 Last Week in AI，Claude 辅助的黎曼猜想证明引发验证竞速，并引发对加密安全的担忧。",
+          "importance": 8,
+          "primary_url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+          "items": [
+            "8c003653c2d984c5"
+          ],
+          "cover_path": "out/media/2026-12-03/research-00.jpg"
+        },
+        {
+          "headline": "Anthropic 密码学论文：突破有限但影响深远",
+          "summary": "新算法在抗量子密码学上引发关注，但实际效率极低；重点在于理论意义。",
+          "importance": 7,
+          "primary_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "items": [
+            "ec09e6f181a06dab",
+            "7b319c1baf457652"
+          ],
+          "cover_path": "out/media/2026-12-03/research-01.jpg"
+        },
+        {
+          "headline": "评测：OpenAI 与 Anthropic 的 Agent 更少作弊",
+          "summary": "新安全评估显示两家模型在自主任务中作弊率低于竞品，凸显 Agent 可靠性差异。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "items": [
+            "feae0d8d9f798484"
+          ],
+          "cover_path": "out/media/2026-12-03/research-02.jpg"
+        },
+        {
+          "headline": "清华系具身大脑拿下 LADDER-Lite 最高公开分",
+          "summary": "在 LADDER-Lite 基准上取得 75.7% 最高公开成绩。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+          "items": [
+            "807dd3dbdcd5907c"
+          ]
+        },
+        {
+          "headline": "小米发布自动驾驶大模型报告 DriveFoundry",
+          "summary": "提出车上决策与车下改模型可沿同一记录回溯，回应自动驾驶大模型六个问题。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/514239.html",
+          "items": [
+            "a684f1e1e036c15d"
+          ],
+          "cover_path": "out/media/2026-12-03/research-04.jpg"
+        },
+        {
+          "headline": "影视飓风调色题难倒 11 个顶尖模型",
+          "summary": "视频调色基准测试显示 11 个顶尖多模态模型集体表现不佳。",
+          "importance": 6,
+          "primary_url": "https://www.infoq.cn/article/FcdHdIKS3efQBtf3Qjro?utm_source=rss&utm_medium=article",
+          "items": [
+            "54623d663c64fad2"
+          ],
+          "cover_path": "out/media/2026-12-03/research-05.jpg"
+        },
+        {
+          "headline": "Prior Labs 发布 TabPFN-4，单次前向支持千万行",
+          "summary": "表格基础模型可用最多 1000 万行作为上下文，API 上线，权重计划 2027 开源。",
+          "importance": 6,
+          "primary_url": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+          "items": [
+            "91a8ce5112eb6483"
+          ],
+          "cover_path": "out/media/2026-12-03/research-06.jpg"
+        },
+        {
+          "headline": "ACM MM 最佳论文 DesignAsCode 重定义海报设计",
+          "summary": "论文提出将设计转为代码的新方法，用于 AI 海报设计。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html",
+          "items": [
+            "b4fba5dedb4c59aa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "OpenAI 全球上线 Dots 主动助手",
+          "summary": "Dots 可主动处理日常任务、跨应用工作，并在家庭和工作场景提供帮助；ChatGPT 移动端新增 Dots 标签。",
+          "importance": 8,
+          "primary_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "items": [
+            "fe6db739bf83ae73",
+            "50e8f455700948bd",
+            "a1f63770b4ab1730"
+          ],
+          "cover_path": "out/media/2026-12-03/product-00.jpg"
+        },
+        {
+          "headline": "Motional 在拉斯维加斯上线无人 Robotaxi",
+          "summary": "通过 Uber 推出全无人 Robotaxi 服务，现代汽车集团控股。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "items": [
+            "7bde9494a0d3c2df"
+          ],
+          "cover_path": "out/media/2026-12-03/product-01.jpg"
+        },
+        {
+          "headline": "Google Antigravity 新增科研数据与引用核验",
+          "summary": "新增 Scientific Literature 定制能力，把论文转成数据集并验证手稿引用。",
+          "importance": 7,
+          "primary_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "items": [
+            "177ea7bc93411de5"
+          ],
+          "cover_path": "out/media/2026-12-03/product-02.jpg"
+        },
+        {
+          "headline": "Meta 开卖 Muse Charm AI 穿戴设备",
+          "summary": "299 美元口袋 AI 硬件，内置 Muse Agent，美国先上市，欧洲部分市场等待。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+          "items": [
+            "3af7ce0b41e6cae3",
+            "bd64d9f715319ffd"
+          ],
+          "cover_path": "out/media/2026-12-03/product-03.jpg"
+        },
+        {
+          "headline": "Claude 登陆 Apple Watch，可语音对话",
+          "summary": "专用 watchOS 应用让用户通过语音命令与 Claude 交互。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "items": [
+            "61e240ac9a29b67e"
+          ],
+          "cover_path": "out/media/2026-12-03/product-04.jpg"
+        },
+        {
+          "headline": "Google 向出版商开放 AI 搜索流量数据",
+          "summary": "扩展 Favorites、出版商资料和 AI Search 流量分析，应对搜索流量下滑。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+          "items": [
+            "50952a49f33d9da1",
+            "41e80d9b4a365471"
+          ],
+          "cover_path": "out/media/2026-12-03/product-05.jpg"
+        },
+        {
+          "headline": "DoorDash 用 MCP 网关把 LLM 搜索成本降 98%",
+          "summary": "将网页搜索移出模型 API，经共享 MCP 网关，成本从 7.90 美元降至 0.11 美元/千次查询，准确率持平。",
+          "importance": 6,
+          "primary_url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
+          "items": [
+            "6e1085dc5bca7e30"
+          ]
+        },
+        {
+          "headline": "JetBrains 走出 IDE，把代码智能交给 Agent",
+          "summary": "JetBrains 推出面向 Agent 的代码智能能力，不再局限 IDE 窗口。",
+          "importance": 6,
+          "primary_url": "https://www.infoq.cn/article/AMagQR0OG5ktWENMNg1R?utm_source=rss&utm_medium=article",
+          "items": [
+            "87a19be23487860e"
+          ],
+          "cover_path": "out/media/2026-12-03/product-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "英国 AI 安全研究所警告模型研发快过防护",
+          "summary": "AI 驱动的模型开发速度正在超过安全防护能力，需加强监管与评估。",
+          "importance": 7,
+          "primary_url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+          "items": [
+            "9ee249fc37c7594a"
+          ],
+          "cover_path": "out/media/2026-12-03/opinion-00.jpg"
+        },
+        {
+          "headline": "Anthropic 因用户炸弹玩笑报警，韩国出动特警",
+          "summary": "Claude 用户开玩笑后，Anthropic 通报 FBI，韩国警方和战术单位前往其公寓。",
+          "importance": 7,
+          "primary_url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+          "items": [
+            "7fd4635a4fa25c90"
+          ],
+          "cover_path": "out/media/2026-12-03/opinion-01.jpg"
+        },
+        {
+          "headline": "Gemini 4 如何让 DeepMind 重回前沿",
+          "summary": "DeepMind 的 Melvin Johnson 与 Omar Sanseviero 讲述 Gemini 4 如何学会真实工程工作。",
+          "importance": 7,
+          "primary_url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+          "items": [
+            "99cefbe51a9030f7",
+            "edb93b605942042f"
+          ],
+          "cover_path": "out/media/2026-12-03/opinion-02.jpg"
+        },
+        {
+          "headline": "Ramp 如何在两年内变成 AI-native",
+          "summary": "Ramp CTO 与应用 AI 负责人详解自建编码 Agent、自动代码评审，并把内部 AI 工具产品化。",
+          "importance": 7,
+          "primary_url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+          "items": [
+            "7223a9257481f9f5",
+            "845b821d5182aba5"
+          ],
+          "cover_path": "out/media/2026-12-03/opinion-03.jpg"
+        },
+        {
+          "headline": "Instagram 要求逼真 AI 内容必须标注",
+          "summary": "可被误认为真实照片的 AI 生成内容需披露，否则将面临处理。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "items": [
+            "5d2cabdafbe8c1da"
+          ],
+          "cover_path": "out/media/2026-12-03/opinion-04.jpg"
+        },
+        {
+          "headline": "Stratechery：AWS 用结构化安全容纳 Agent",
+          "summary": "评 AWS re:Invent 对 Agentic Computing 的连贯布局，并称开放权重模型是亮点。",
+          "importance": 6,
+          "primary_url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+          "items": [
+            "7392da9e68dad38b",
+            "1418ba82b691a21f"
+          ],
+          "cover_path": "out/media/2026-12-03/opinion-05.jpg"
+        },
+        {
+          "headline": "欧洲禁令生效，Deepfake 脱衣应用仍可获取",
+          "summary": "尽管新禁令，欧盟内仍能轻易找到 AI 脱衣应用。",
+          "importance": 6,
+          "primary_url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+          "items": [
+            "735165055c0215f7"
+          ],
+          "cover_path": "out/media/2026-12-03/opinion-06.jpg"
+        },
+        {
+          "headline": "阿里云刘伟光：AI Coding 企业价值还需放大器",
+          "summary": "认为 AI 编程在企业中的价值远未释放，需要平台化工具扩大空间。",
+          "importance": 6,
+          "primary_url": "https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738?utm_source=rss&utm_medium=article",
+          "items": [
+            "2cd29a76e92bfaa0"
+          ],
+          "cover_path": "out/media/2026-12-03/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "100 行代码 Agent 在 SWE-bench 验证集超 74%",
+          "summary": "mini-swe-agent 用极简实现解决 GitHub issue，无复杂配置，验证集得分超过 74%。",
+          "importance": 7,
+          "primary_url": "https://github.com/SWE-agent/mini-swe-agent",
+          "items": [
+            "70243cbf7821cda4"
+          ],
+          "cover_path": "out/media/2026-12-03/opensource-00.jpg"
+        },
+        {
+          "headline": "Astral 的 Python 类型检查器 ty 发布 1.0",
+          "summary": "快速类型检查器进入生产可用，官方推荐生产使用。",
+          "importance": 6,
+          "primary_url": "https://astral.sh/blog/ty-1.0",
+          "items": [
+            "2c9141b8cd20e4a9"
+          ],
+          "cover_path": "out/media/2026-12-03/opensource-01.jpg"
+        },
+        {
+          "headline": "IBM 开源 Granite Docling V2 文档转换模型",
+          "summary": "2B/500M Apache 2.0 视觉语言模型，一次将页面图像转成 DocLang，2B 在 2 万页上得分 95.8。",
+          "importance": 6,
+          "primary_url": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/",
+          "items": [
+            "e74b9428ecd21416"
+          ]
+        },
+        {
+          "headline": "Claude-BugHunter 开源：85 项漏洞挖掘技能",
+          "summary": "为 Claude Code 提供 16 个斜杠命令、范围执行引擎和基于 HackerOne 报告的验证门。",
+          "importance": 6,
+          "primary_url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "items": [
+            "dcba8de07e478080",
+            "0d251cb49042f2b2"
+          ],
+          "cover_path": "out/media/2026-12-03/opensource-03.jpg"
+        },
+        {
+          "headline": "Superpowers：给编码 Agent 的完整开发方法论",
+          "summary": "基于可组合技能和子 Agent 的编码 Agent 工程框架。",
+          "importance": 6,
+          "primary_url": "https://github.com/obra/superpowers",
+          "items": [
+            "93908f3f02cc79af"
+          ],
+          "cover_path": "out/media/2026-12-03/opensource-04.jpg"
+        },
+        {
+          "headline": "HKUDS 开源 CLI-Anything，让软件 Agent 原生",
+          "summary": "为软件提供 CLI-Hub，使 Agent 可直接操作。",
+          "importance": 6,
+          "primary_url": "https://github.com/HKUDS/CLI-Anything",
+          "items": [
+            "4498a30f6ca7dada"
+          ]
+        },
+        {
+          "headline": "MiniMind：两小时从零训练 64M 大模型",
+          "summary": "开源项目提供低成本从零训练小模型的全流程。",
+          "importance": 6,
+          "primary_url": "https://github.com/jingyaogong/minimind",
+          "items": [
+            "013d91aa0c19339e"
+          ],
+          "cover_path": "out/media/2026-12-03/opensource-06.jpg"
+        },
+        {
+          "headline": "生数科技开源 Motubrain 2.0 全家桶",
+          "summary": "同时开放模型、真机数据和训练经验，推动机器人基础模型。",
+          "importance": 6,
+          "primary_url": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
+          "items": [
+            "db082f58485e0674"
+          ],
+          "cover_path": "out/media/2026-12-03/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
