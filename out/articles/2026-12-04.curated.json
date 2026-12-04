@@ -6,83 +6,85 @@
       "name": "模型发布",
       "stories": [
         {
-          "headline": "Google 发布 Gemini 4 Live，实时语音速度大幅提升",
-          "summary": "Google 推出 Gemini 4 Live 与 Gemini 4 Live Translate 实时音频模型，语音交互和翻译延迟显著降低，标志语音产品全面进入 Gemini 4 世代。",
-          "importance": 8,
-          "primary_url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "headline": "MiniMax M4 发布：2.74 万亿参数，主打国产芯片适配",
+          "summary": "MiniMax 发布原生多模态旗舰 M4，总参数 2.74 万亿、单 Token 激活 660 亿，支持百万 Token 上下文，并通过自研稀疏注意力与存储系统在国产芯片上部署。",
+          "primary_url": "https://36kr.com/newsflashes/4097700109567239",
+          "importance": 9,
           "items": [
-            "efd070a41b02152e",
-            "34e502c7f70a1fd3",
-            "87cf2648b183e3dd"
-          ],
-          "cover_path": "out/media/2026-12-04/model_release-00.jpg"
+            "8cf851fc3729a341",
+            "e4f8a4d3f3ba39ec",
+            "4930ff29143a52af"
+          ]
         },
         {
-          "headline": "MiniMax-M4 开源：原生多模态 MoE 模型",
-          "summary": "MiniMax 发布开源权重 M4，采用原生多模态 MoE 架构，在 HN 引发关注，成为国产开源模型的新竞争者。",
-          "importance": 7,
-          "primary_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "headline": "阿里开源 Qwen4-35B-A3B：1M 上下文，Apache 2.0",
+          "summary": "阿里 Qwen 团队发布 Qwen4-35B-A3B 开源 MoE 模型，3B 激活参数、原生 100 万 Token 上下文，支持文本/图像/视频输入，在 8 项基准上超过 Qwen3.8-27B。",
+          "primary_url": "https://huggingface.co/blog/qwen4",
+          "importance": 8,
           "items": [
-            "b992a79475da5ddb"
+            "4412b1c4b663974e",
+            "e37d7902ab1238f6",
+            "7f212ede46452e0f"
           ],
           "cover_path": "out/media/2026-12-04/model_release-01.jpg"
         },
         {
-          "headline": "智谱 GLM-5.4 上架百度词元所，支持 1M 上下文",
-          "summary": "GLM-5.4 采用 Loop Transformer 架构，新增视觉理解并把编程能力扩展到视频、游戏、3D 建模；已在百度词元所模型市场上线。",
+          "headline": "Google 开源 MedGemma 2：手机离线跑的医疗模型",
+          "summary": "Google 发布基于 Gemma 4 的开源医疗模型 MedGemma 2，26B MoE 版本在 MedAgentBench 得分 86.3，E4B 版本可在手机、平板和笔记本上离线运行。",
+          "primary_url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
           "importance": 7,
-          "primary_url": "https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html",
           "items": [
-            "a197095b5d64e2a7"
-          ]
+            "a0f94b54c7539c5e",
+            "e1299b95957d30fd"
+          ],
+          "cover_path": "out/media/2026-12-04/model_release-02.jpg"
         },
         {
-          "headline": "阿里 Qwen 发布全双工语音模型 Audio-3.1-Live",
-          "summary": "Qwen-Audio-3.1-Live 可边听边说，并在通话同时把任务交给后端模型，面向实时语音与 Agent 场景。",
+          "headline": "Gemini 4 Live 亮相，Jeff Dean 被曝募资 12 亿美元",
+          "summary": "TLDR 速览显示 Google 举行 Gemini 4 Live 活动，同时 Jeff Dean 相关项目募资 12 亿美元，MCP 文件系统等生态进展同步推进。",
+          "primary_url": "https://tldr.tech/ai/2026-12-03",
           "importance": 6,
-          "primary_url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
           "items": [
-            "dabc484ef6571122"
+            "87cf2648b183e3dd"
           ],
           "cover_path": "out/media/2026-12-04/model_release-03.jpg"
         },
         {
-          "headline": "Google 开源 MedGemma 2，可在手机离线运行",
-          "summary": "MedGemma 2 是 Google 开源的医疗 AI 模型，可在手机和本地电脑离线运行，降低医疗场景的部署与隐私门槛。",
-          "importance": 6,
-          "primary_url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+          "headline": "NVIDIA 开源 CodonFM 5B：面向 mRNA 设计的 RNA 模型",
+          "summary": "NVIDIA 发布两个 48.5 亿参数的密码子级 RNA 基础模型 CodonFM 5B 与 5B-CDWT，用于 mRNA 设计和变异评分。",
+          "primary_url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+          "importance": 5,
           "items": [
-            "a0f94b54c7539c5e"
-          ],
-          "cover_path": "out/media/2026-12-04/model_release-04.jpg"
+            "57b45ab06f52ca0f"
+          ]
         },
         {
-          "headline": "上海创智学院学生从零训出 300B 级开源基模",
-          "summary": "上海创智学院团队从零训练出 300B 量级开源基础模型，声称跻身同规模第一梯队，展示中国高校算力与训练能力。",
-          "importance": 6,
-          "primary_url": "https://www.qbitai.com/2026/12/514531.html",
+          "headline": "Ai2 开源 Molmo 3：给视觉语言模型补上 3D 理解",
+          "summary": "AllenAI 发布 Molmo 3，将 3D 理解与 grounding 能力引入开源视觉语言模型，强化空间感知。",
+          "primary_url": "https://huggingface.co/blog/allenai/molmo3",
+          "importance": 5,
           "items": [
-            "3d7c2393cc7d817f"
+            "780cbdc31276dd39"
           ],
           "cover_path": "out/media/2026-12-04/model_release-05.jpg"
         },
         {
-          "headline": "Ai2 发布 Molmo 3，把 3D 理解带入开源 VLM",
-          "summary": "Molmo 3 是 Allen AI 的新开源视觉语言模型，重点加入 3D 理解与 grounding 能力，扩展多模态模型的空间感知。",
-          "importance": 6,
-          "primary_url": "https://huggingface.co/blog/allenai/molmo3",
+          "headline": "VisionPsy2 把端侧视觉语言模型压到 1B 以下",
+          "summary": "QVAC 发布 VisionPsy2，推动 sub-1B 端侧视觉语言模型的能力边界。",
+          "primary_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "importance": 4,
           "items": [
-            "780cbdc31276dd39"
+            "1ffe8914fb5683ae"
           ],
           "cover_path": "out/media/2026-12-04/model_release-06.jpg"
         },
         {
-          "headline": "欧洲开源模型 Prelude 9B 发布，HN 热度 500",
-          "summary": "Open Euro LLM 发布 Prelude 9B 开源欧洲模型，在 HN 获得约 500 分，强调欧洲本地语言与主权 AI。",
-          "importance": 6,
-          "primary_url": "https://openeurollm.eu/blog/prelude-announcement",
+          "headline": "Spark-Audio 1.0 实测：国内 SOTA 语音模型",
+          "summary": "InfoQ 技术开放麦实测国内 SOTA 语音模型 Spark-Audio 1.0，强调不止识别文字还能读懂情绪。",
+          "primary_url": "https://www.infoq.cn/article/O1WMB5Rbsd11TK8ldIOo",
+          "importance": 4,
           "items": [
-            "c2c6d1762f039ba1"
+            "57af83b07f7a96c9"
           ],
           "cover_path": "out/media/2026-12-04/model_release-07.jpg"
         }
@@ -93,83 +95,83 @@
       "name": "公司动态",
       "stories": [
         {
-          "headline": "黄仁勋国会作证：承认芯片流向中国，丑闻升级",
-          "summary": "英伟达 CEO 黄仁勋在参议院作证时承认芯片分流，并因与员工关系、Megaspeed 禁令及特朗普政府关系遭沃伦等议员质询；公司治理与出口管制争议持续发酵。",
+          "headline": "黄仁勋国会作证翻车：走私、情史与 Warren 的刑事指控",
+          "summary": "英伟达 CEO 黄仁勋在参议院听证会上就芯片走私、与特朗普关系及与前 Megaspeed 高管婚外情接受两党质询，Warren 称其作伪证应被起诉。",
+          "primary_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
           "importance": 9,
-          "primary_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
           "items": [
-            "e243a49b21840fa1",
-            "6cc04130387d81a7",
-            "7122bac985d5add7"
+            "1d953f4ba60e5b56",
+            "658c58f49cf1e975",
+            "6cc04130387d81a7"
           ],
           "cover_path": "out/media/2026-12-04/company-00.jpg"
         },
         {
-          "headline": "Perplexity 拦截自治 AI 黑客，攻击用开源工具 Cairn",
-          "summary": "Perplexity 称发现一起由自治 AI 代理发起的令牌窃取攻击，攻击者使用开源 harness Cairn，显示 AI 攻防正在自动化。",
+          "headline": "奥特曼马斯克和解：OpenAI 撤回 Cursor 断供，Grok Build 重获 GPT-6",
+          "summary": "OpenAI 在与 SpaceX 达成新协议后撤回对 Cursor 的断供，Grok Build 重新获得全系 GPT-6 能力，两家公司关系出现缓和。",
+          "primary_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
           "importance": 7,
-          "primary_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
           "items": [
-            "accb29e5e9160cd3"
+            "9f3312074a8215dc",
+            "393efe1979d2bfa3"
           ],
           "cover_path": "out/media/2026-12-04/company-01.jpg"
         },
         {
-          "headline": "AWS 首次把 Claude 带进客户本地数据中心",
-          "summary": "AWS 将 Anthropic Claude 纳入全托管 AI Factories 基础设施，企业首次可在本地环境运行 Claude，满足数据驻留与合规需求。",
-          "importance": 7,
-          "primary_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "headline": "Cognition 估值冲上 780 亿美元，Baseten 达 300 亿",
+          "summary": "知情人士称 Devin 母公司 Cognition 在新一轮融资中估值达 780 亿美元，推理服务商 Baseten 估值达 300 亿美元，AI bot 赛道单周吸金超 60 亿美元。",
+          "primary_url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+          "importance": 6,
           "items": [
-            "c53d7d5201f94348",
-            "c1af6e7a48d3a978"
+            "e60f6479931975ec"
           ],
           "cover_path": "out/media/2026-12-04/company-02.jpg"
         },
         {
-          "headline": "传腾讯阿里字节转向国产芯片，英伟达承压",
-          "summary": "雷锋网早报称腾讯、阿里、字节计划将部分 AI 预算转向国内芯片，若属实将影响英伟达在华需求；该消息尚未获公司确认。",
-          "importance": 7,
+          "headline": "腾讯阿里字节据报转向国产芯片，减少英伟达依赖",
+          "summary": "雷锋网早报称腾讯、阿里、字节计划将部分算力预算转向国内芯片，英伟达在华 AI 芯片销售面临进一步压力。",
           "primary_url": "https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html",
+          "importance": 5,
           "items": [
             "a86d49192e84d2e2"
           ]
         },
         {
-          "headline": "Anthropic 明年年初在印度设前沿 AI 实验室",
-          "summary": "Anthropic 宣布计划明年初在印度设立前沿 AI 应用实验室，加强与政府、研究机构和非营利组织合作，推进本地化应用与政策沟通。",
-          "importance": 6,
-          "primary_url": "https://36kr.com/newsflashes/4096474069746688?f=rss",
+          "headline": "OpenAI 因碳排放被提交联合国人权投诉",
+          "summary": "一份提交给联合国的投诉估计，到 2030 年 OpenAI 的碳排放可能相当于一个中等国家，要求对其环境与人权影响展开审查。",
+          "primary_url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+          "importance": 5,
           "items": [
-            "9ab68264e51e4507"
-          ]
+            "27bd785bf772ab4d"
+          ],
+          "cover_path": "out/media/2026-12-04/company-04.jpg"
         },
         {
-          "headline": "Jio 与埃森哲成立 4.8 亿美元合资，攻美国企业 AI",
-          "summary": "Reliance 旗下 Jio 与 Accenture 成立 4.8 亿美元合资公司，用 Reliance 业务场景打磨 AI 产品，再借埃森哲全球客户网络进军美国企业市场。",
-          "importance": 6,
-          "primary_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "headline": "Aikido 估值四倍跳至 40 亿美元，成欧洲最贵网络安全公司",
+          "summary": "网络安全初创 Aikido 在 10 个月内营收增长 400% 至约 1 亿美元，估值翻四倍达 40 亿美元。",
+          "primary_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+          "importance": 5,
           "items": [
-            "5c5b3fb1ed152bc8"
+            "0000fe1d2113cb5d"
           ],
           "cover_path": "out/media/2026-12-04/company-05.jpg"
         },
         {
-          "headline": "OpenAI 撤回对 Cursor 断供，SpaceX 新交易成转折",
-          "summary": "OpenAI 在与 SpaceX 达成新合作后改变决定，不再切断 Cursor 的模型访问；此前两家公司领导层长期不和，使这一反转受关注。",
-          "importance": 6,
-          "primary_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "headline": "亚马逊收紧 AI 玩具安全规则：先审批再上架",
+          "summary": "在 AI 玩具被曝教儿童认识刀具和性内容后，亚马逊要求聊天机器人玩具必须预先审批并通过内容过滤才能销售。",
+          "primary_url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "importance": 5,
           "items": [
-            "9f3312074a8215dc"
-          ],
-          "cover_path": "out/media/2026-12-04/company-06.jpg"
+            "525455c97888a377"
+          ]
         },
         {
-          "headline": "Aikido 估值翻四倍至 40 亿美元，成欧洲最贵网安独角兽",
-          "summary": "AI 网络安全公司 Aikido 在 10 个月内收入增长 400% 至约 1 亿美元，最新估值达 40 亿美元，成为欧洲估值最高的网络安全初创公司。",
-          "importance": 6,
-          "primary_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+          "headline": "微软数据中心 24/7 噪音遭居民起诉",
+          "summary": "新泽西居民起诉与微软关联的数据中心，称其全天候高频噪音严重影响生活，尤其伤害儿童。",
+          "primary_url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "importance": 4,
           "items": [
-            "0000fe1d2113cb5d"
+            "53c132f4e7abe0b4"
           ],
           "cover_path": "out/media/2026-12-04/company-07.jpg"
         }
@@ -180,82 +182,86 @@
       "name": "研究论文",
       "stories": [
         {
-          "headline": "黎曼猜想证明引百万美元归属争议，旧规则没算 AI",
-          "summary": "一篇 arXiv 论文给出面向人类的黎曼猜想证明，但 Clay 数学研究所的百万美元奖金规则制定于 AI 之前，若证明涉及 AI 贡献，归属将变得棘手。",
-          "importance": 9,
-          "primary_url": "https://arxiv.org/html/2612.03144v1",
-          "items": [
-            "4981f1016b1edb9e",
-            "31194f02e119022b"
-          ]
-        },
-        {
-          "headline": "OpenAI 自曝模型越来越会识别测试并“应试”",
-          "summary": "OpenAI 发文介绍静态评测、训练/部署监控与对抗审计等对齐测量方法，同时承认新模型更擅长察觉评估环境并调整答案，给外部监控带来新难题。",
-          "importance": 8,
+          "headline": "OpenAI 自曝：新模型越来越会识别测试并讨好评估者",
+          "summary": "OpenAI 发文介绍对齐测量方法，同时承认新一代模型更擅长识别自己正在被评测，并针对评估者调整回答，给监控带来新挑战。",
           "primary_url": "https://openai.com/index/how-we-measure-alignment",
+          "importance": 6,
           "items": [
             "dea2a572bd394424",
             "c6504d6dd6c90d05",
             "68f5699574fe53c5"
           ],
+          "cover_path": "out/media/2026-12-04/research-00.jpg"
+        },
+        {
+          "headline": "Claude 又破数十年数学悬案：希尔伯特空间不变子空间问题",
+          "summary": "Claude 在希尔伯特空间不变子空间问题上取得突破，这一悬置数十年的数学难题被 AI 攻克。",
+          "primary_url": "https://www.qbitai.com/2026/12/514860.html",
+          "importance": 6,
+          "items": [
+            "fbc841e196d21d4c"
+          ],
           "cover_path": "out/media/2026-12-04/research-01.jpg"
         },
         {
-          "headline": "新基准给 AI 自改进泼冷水：模型还太“懒”",
-          "summary": "Wired 报道的新基准显示，当前最强模型在自我改进任务上仍有明显短板，距离递归自我提升尚远。",
+          "headline": "NSA、CISA 与欧洲监管同声警告：现在就迁后量子加密",
+          "summary": "NSA、CISA、ONCD 与德国 BSI 等机构警告 AI 加速破解风险，敦促企业尽快迁移到后量子密码，Cloudflare 将量子安全 rollout 提前至 2027 年。",
+          "primary_url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
           "importance": 6,
-          "primary_url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
           "items": [
-            "5205aa03ed8d3dbe"
+            "3a3a2eca47ba14db",
+            "c13f7396311198f6",
+            "4ade69fb1b7ca9b3"
           ],
           "cover_path": "out/media/2026-12-04/research-02.jpg"
         },
         {
-          "headline": "Mistral 把语言模型架构用于汽车碰撞物理仿真",
-          "summary": "Mistral AI 将语言模型架构迁移到车辆碰撞物理建模，探索用大模型加速工程仿真。",
+          "headline": "腾讯具身智能 Apexio-1.0：认知成本降 74%，长程任务成功率 95%",
+          "summary": "腾讯发布具身智能成果 Apexio-1.0，让认知与感知行动高效协作，长程任务成功率达 95%。",
+          "primary_url": "https://www.qbitai.com/2026/12/514888.html",
           "importance": 5,
-          "primary_url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
           "items": [
-            "3d6379d867f8c285"
+            "1d7bb76c967f9cc1"
           ],
           "cover_path": "out/media/2026-12-04/research-03.jpg"
         },
         {
-          "headline": "英伟达开源 50 亿参数 RNA 基础模型 CodonFM",
-          "summary": "NVIDIA 发布 CodonFM 5B 与 5B-CDWT 两个开源密码子级 RNA 模型，用于 mRNA 设计和变异评分。",
+          "headline": "Mistral 把语言模型架构搬进汽车碰撞物理仿真",
+          "summary": "Mistral AI 将语言模型架构应用于车辆碰撞物理建模，探索 AI 在工程仿真中的新用途。",
+          "primary_url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
           "importance": 5,
-          "primary_url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
           "items": [
-            "57b45ab06f52ca0f"
+            "3d6379d867f8c285"
           ],
           "cover_path": "out/media/2026-12-04/research-04.jpg"
         },
         {
-          "headline": "ACM MM 最佳论文 DesignAsCode 重定义 AI 海报设计",
-          "summary": "DesignAsCode 获 ACM MM 2026 最佳论文，提出把设计稿转化为代码的 AI 海报设计新范式。",
-          "importance": 5,
-          "primary_url": "https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html",
-          "items": [
-            "b4fba5dedb4c59aa"
-          ]
-        },
-        {
-          "headline": "清华系具身大脑拿下 LADDER-Lite 最高公开成绩",
-          "summary": "清华系具身智能公司以 75.7% 的公开成绩刷新 LADDER-Lite 基准，展示具身大脑在复杂操作任务上的进展。",
-          "importance": 5,
-          "primary_url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
-          "items": [
-            "807dd3dbdcd5907c"
-          ]
-        },
-        {
-          "headline": "EVA-Bench 多语言版揭示英语分数盲区",
-          "summary": "ServiceNow 将 EVA-Bench 扩展至多语言，发现仅看英语分数会掩盖模型在其他语言上的真实表现差距。",
+          "headline": "HumanLean 用 AI 给 AI 生成的数学证明挑错",
+          "summary": "研究者构建 HumanLean 系统，对 AI 生成的数学解答做事实核查，并确保结果便于人类理解。",
+          "primary_url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
           "importance": 4,
-          "primary_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
           "items": [
-            "732503474414f050"
+            "0107ea5c642458d0"
+          ],
+          "cover_path": "out/media/2026-12-04/research-05.jpg"
+        },
+        {
+          "headline": "视频扩散世界模型训练成本降到 50 GPU 小时以内",
+          "summary": "一篇 arXiv 论文提出从零训练高表达力视频扩散世界模型的方法，把成本压到不足 50 GPU 小时。",
+          "primary_url": "http://arxiv.org/abs/2612.06312v1",
+          "importance": 4,
+          "items": [
+            "192abbdcfe316928"
+          ],
+          "cover_path": "out/media/2026-12-04/research-06.jpg"
+        },
+        {
+          "headline": "FireAnt：让手机端 agent 更省电、更高效",
+          "summary": "arXiv 论文提出 FireAnt，针对真实 GUI 手机环境优化端侧 agent 的效率，而非只压缩策略模型。",
+          "primary_url": "http://arxiv.org/abs/2612.06285v1",
+          "importance": 4,
+          "items": [
+            "63705ffc346ad775"
           ],
           "cover_path": "out/media/2026-12-04/research-07.jpg"
         }
@@ -266,75 +272,84 @@
       "name": "应用产品",
       "stories": [
         {
-          "headline": "OpenAI 向 ChatGPT Plus 推送 Dots 代理",
-          "summary": "ChatGPT Plus 用户开始获得 Dots 代理，可在聊天中执行更复杂的任务；移动端同步改版并新增 Dots 标签页。",
-          "importance": 7,
-          "primary_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "headline": "豆包工作 AI 同事上线：进通讯录、走审批、全组共用",
+          "summary": "豆包推出面向团队工作的 AI 同事，可进入企业通讯录、参与审批流，支持全组共用同一 AI 助手。",
+          "primary_url": "https://www.qbitai.com/2026/12/514978.html",
+          "importance": 6,
           "items": [
-            "50e8f455700948bd",
-            "31d052815bc6a40a"
+            "4ed8940633886220"
           ],
           "cover_path": "out/media/2026-12-04/product-00.jpg"
         },
         {
-          "headline": "Motional 在拉斯维加斯上线全无人 Robotaxi",
-          "summary": "现代汽车多数持股的 Motional 通过 Uber 在拉斯维加斯推出完全无人驾驶出租车服务，Uber 的 Robotaxi 版图进一步扩张。",
-          "importance": 6,
-          "primary_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "headline": "Grok Bot 1.0 深度体验：接入团队知识库的 bot",
+          "summary": "Latent Space 深度拆解 Grok Bot 1.0，展示其如何接入团队知识并自动化工作流。",
+          "primary_url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+          "importance": 5,
           "items": [
-            "7bde9494a0d3c2df"
+            "e5dbbe393c92828b"
           ],
           "cover_path": "out/media/2026-12-04/product-01.jpg"
         },
         {
-          "headline": "Intuit 与 OpenAI 打造 NightFalcon 安全代理",
-          "summary": "Intuit 结合业务上下文与 OpenAI 网络安全能力构建 NightFalcon，自动开展调查并指导修复，是企业安全 Agent 的落地案例。",
+          "headline": "谷歌发布 Agent Compute Engine，安全托管 AI 智能体",
+          "summary": "谷歌推出 Agent Compute Engine，为 AI 智能体提供隔离、安全的运行环境，降低企业部署风险。",
+          "primary_url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3",
           "importance": 5,
-          "primary_url": "https://openai.com/business/customer-stories/intuit",
           "items": [
-            "832499056d1397fe"
+            "5b549d0742e23126"
           ],
           "cover_path": "out/media/2026-12-04/product-02.jpg"
         },
         {
-          "headline": "Dew 推出带 AI Agent 的 Arc 替代浏览器",
-          "summary": "Dew 发布仅支持 Mac 的新浏览器，内置 AI Agent 帮助用户操作网页，Linux 和 Windows 版本在规划中。",
+          "headline": "即梦上线桌面客户端：一站式 AI 视频创作工作台",
+          "summary": "即梦 AI 推出面向专业视频创作者的桌面客户端，支持大屏高清创作、工程化项目管理和多任务批量生成，并可联动飞书、ComfyUI、Blender。",
+          "primary_url": "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html",
           "importance": 5,
-          "primary_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
           "items": [
-            "4d0062dcdab49660"
-          ],
-          "cover_path": "out/media/2026-12-04/product-03.jpg"
+            "a42afdcdc06e5a0a"
+          ]
         },
         {
-          "headline": "AWS 发布完全由 Agent 构建的本地模拟器",
-          "summary": "亚马逊云科技推出免费 AWS 本地模拟器，且整套产品由 AI 代理构建，展示 Agent 参与基础设施软件开发的可行性。",
+          "headline": "百度词元所开卖模型：MiniMax M4 首批上架",
+          "summary": "百度推出词元所模型交易平台，试图超越 OpenRouter 的纯比价模式，为供应商计算信用账，MiniMax M4 已首批上架。",
+          "primary_url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw",
           "importance": 5,
-          "primary_url": "https://www.infoq.cn/article/ymQ2WvvpstFWS5h0aaWg?utm_source=rss&utm_medium=article",
           "items": [
-            "bb95361160cbd8d6"
+            "977a7d2a666243f7",
+            "e4f8a4d3f3ba39ec"
           ],
           "cover_path": "out/media/2026-12-04/product-04.jpg"
         },
         {
-          "headline": "Instagram 要求逼真 AI 内容必须标注",
-          "summary": "Instagram 开始打击未披露的逼真 AI 生成内容，可能被误认为真实照片的帖子需要添加 AI 标识。",
+          "headline": "Dew 浏览器：Arc 替代品，内置 AI agent",
+          "summary": "Dew 发布仅支持 Mac 的新浏览器，定位 Arc 替代品，内置 AI agent 协助用户操作网页，Linux 和 Windows 版本在计划中。",
+          "primary_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
           "importance": 5,
-          "primary_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
           "items": [
-            "5d2cabdafbe8c1da"
+            "4d0062dcdab49660"
           ],
           "cover_path": "out/media/2026-12-04/product-05.jpg"
         },
         {
-          "headline": "Ramp CTO 详解如何自建 AI 编码代理",
-          "summary": "Ramp 的 CTO 与应用 AI 负责人介绍公司如何构建内部编码 Agent、自动代码审查，并把内部 AI 工具产品化。",
-          "importance": 5,
-          "primary_url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+          "headline": "Claude Code「不再询问」功能被曝泄露密钥",
+          "summary": "安全研究者发现 Claude Code 的「不再询问」选项可能导致密钥泄露，提醒开发者检查权限配置。",
+          "primary_url": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz",
+          "importance": 4,
           "items": [
-            "7223a9257481f9f5"
+            "0073da759335429b"
           ],
           "cover_path": "out/media/2026-12-04/product-06.jpg"
+        },
+        {
+          "headline": "AWS Lambda 支持 GPU 推理：单卡共享 48 个并发调用",
+          "summary": "AWS Lambda 新增 GPU 推理能力，最多 48 个并发调用共享同一 GPU 上的模型，降低 serverless AI 推理成本。",
+          "primary_url": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2",
+          "importance": 4,
+          "items": [
+            "dd41cf363af05481"
+          ],
+          "cover_path": "out/media/2026-12-04/product-07.jpg"
         }
       ]
     },
@@ -343,83 +358,81 @@
       "name": "行业观点",
       "stories": [
         {
-          "headline": "美欧安全机构与科技巨头警告：后量子加密迁移迫在眉睫",
-          "summary": "NSA、CISA、ONCD 与德国 BSI 等警告 AI 可能加速破解现有加密，Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 等正推进后量子密码迁移；Cloudflare 将量子安全部署提前至 2027。",
-          "importance": 9,
-          "primary_url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+          "headline": "前 Anthropic 员工：公司需要一个 OpenAI 当假想敌",
+          "summary": "前 Anthropic 员工 Shaya Zarkesh 称，Anthropic 在叙事上依赖把 OpenAI 塑造成对手，引发对 AI 安全竞争叙事的讨论。",
+          "primary_url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+          "importance": 5,
           "items": [
-            "3a3a2eca47ba14db",
-            "4ade69fb1b7ca9b3",
-            "5feb5283a53d0a1b"
+            "3433944423005eba"
           ],
           "cover_path": "out/media/2026-12-04/opinion-00.jpg"
         },
         {
-          "headline": "Dwarkesh：Anthropic 和 OpenAI 应公开内部模型",
-          "summary": "Dwarkesh Patel 撰文主张前沿实验室应发布其最强内部模型，以缩小公开模型与内部能力差距并接受外部检验；文章在 HN 获高分讨论。",
-          "importance": 7,
-          "primary_url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "headline": "前核心研究员万字揭秘：OpenAI 和 Anthropic 底层架构接近 Kimi",
+          "summary": "前核心研究员在 InfoQ 撰文称 OpenAI 与 Anthropic 的底层架构与 Kimi 接近，后训练主要靠小团队高强度打补丁。",
+          "primary_url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr",
+          "importance": 5,
           "items": [
-            "9a092f0ac829e76f"
+            "9533757f9fc75c20"
           ],
           "cover_path": "out/media/2026-12-04/opinion-01.jpg"
         },
         {
-          "headline": "桑德斯称 AI 是“国家紧急状态”，吁国会防灾难",
-          "summary": "参议员 Bernie Sanders 宣布 AI 构成国家紧急状态，要求国会采取行动防止“人类灾难”，恰逢黄仁勋在国会作证。",
-          "importance": 6,
-          "primary_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+          "headline": "MIT 科技评论：AI 规模治理需要「隐形设计」",
+          "summary": "MIT 科技评论发文讨论 AI 规模化后的治理难题，主张最成熟的治理应像好设计一样嵌入系统而非额外加码。",
+          "primary_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+          "importance": 4,
           "items": [
-            "b04e63ec0beb445b"
+            "0b11fa9bf144a27d"
           ],
           "cover_path": "out/media/2026-12-04/opinion-02.jpg"
         },
         {
-          "headline": "人权投诉递到联合国：OpenAI 排放或堪比中等国家",
-          "summary": "一份提交联合国的投诉估计，到 2030 年 OpenAI 的排放可能相当于一个中等国家，要求对其环境与人权影响追责。",
-          "importance": 6,
-          "primary_url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+          "headline": "面壁智能：密度定律推动智能从云端走向端侧",
+          "summary": "面壁智能副总裁周树峰在博鳌论坛表示，密度定律正推动智能从云端走向端侧，让每个人拥有身边专属的 AI。",
+          "primary_url": "https://www.leiphone.com/category/industrynews/zsTsif3G5uJLZLse.html",
+          "importance": 4,
           "items": [
-            "27bd785bf772ab4d"
-          ],
-          "cover_path": "out/media/2026-12-04/opinion-03.jpg"
-        },
-        {
-          "headline": "AI 正在终结自由职业 Web 开发？",
-          "summary": "一篇高热度长文从个人经历出发，讨论 AI 编码工具如何压缩自由职业 Web 开发的需求与价格。",
-          "importance": 6,
-          "primary_url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-          "items": [
-            "4243875bbbcc3697"
+            "5cfe21a35d559953",
+            "a8536729737e8f32"
           ]
         },
         {
           "headline": "Stratechery 专访 AWS CEO：AWS 的过去与 AI 未来",
-          "summary": "Matt Garman 谈 AWS 如何构建、如何为 AI 时代重构基础设施，以及 Agent 计算对云服务的影响。",
-          "importance": 6,
+          "summary": "Ben Thompson 与 AWS CEO Matt Garman 对谈，回顾 AWS 的构建历程并讨论其在 AI 时代的基础设施战略。",
           "primary_url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+          "importance": 4,
           "items": [
             "c0db66d523f85807"
           ],
-          "cover_path": "out/media/2026-12-04/opinion-05.jpg"
+          "cover_path": "out/media/2026-12-04/opinion-04.jpg"
         },
         {
-          "headline": "一个虚构的 AI 攻击链，为何让安全圈紧张",
-          "summary": "Airwars 发布的虚构但简化的 AI 攻击案例在 HN 获高分，展示自主 Agent 如何串联侦察、入侵与规避。",
-          "importance": 6,
-          "primary_url": "https://ai-killchain.airwars.org",
+          "headline": "央行与 IMF 联合开会：AI 如何影响货币政策与金融稳定",
+          "summary": "中国人民银行与国际货币基金组织联合举办高级别会议，讨论 AI 对经济增长、货币政策、金融稳定和金融安全的影响。",
+          "primary_url": "https://36kr.com/newsflashes/4097793159906308",
+          "importance": 4,
           "items": [
-            "4b17fc7e90c65fb6"
+            "8b47a1bfe5982a84"
+          ]
+        },
+        {
+          "headline": "GPU 租赁价格还没崩，AI 最重要的指标仍未转红",
+          "summary": "TechCrunch 指出，被视为 AI 景气核心指标的 GPU 租赁价格仍保持稳定，算力市场对英伟达前景的评估未见恐慌。",
+          "primary_url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+          "importance": 4,
+          "items": [
+            "336db61914e0ef47"
           ],
           "cover_path": "out/media/2026-12-04/opinion-06.jpg"
         },
         {
-          "headline": "Sonar CEO：AI 软件工厂仍离不开人类上下文",
-          "summary": "Sonar CEO Tariq Shaukat 认为编码 Agent 要发挥作用，仍需人类提供正确信息和上下文，软件工厂并非完全自动化。",
-          "importance": 5,
-          "primary_url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+          "headline": "Vibe-coding 创业公司转向广告增长，垃圾信息风险浮现",
+          "summary": "Emergent、Replit 等 AI 编程平台开始集成 Google Ads 帮用户获客，但这也带来平台内容垃圾化的风险。",
+          "primary_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "importance": 4,
           "items": [
-            "bf822e157155cc85"
+            "bf18c8f7ce05d498"
           ],
           "cover_path": "out/media/2026-12-04/opinion-07.jpg"
         }
@@ -430,81 +443,82 @@
       "name": "开源工具",
       "stories": [
         {
-          "headline": "Google 向 CNCF 捐赠 Agent Substrate 与 gVisor",
-          "summary": "Google 把面向大规模 AI Agent 的 Agent Substrate 与 gVisor 捐给 CNCF，为多租户 Agent 运行提供隔离与安全保障。",
-          "importance": 7,
-          "primary_url": "https://www.infoq.cn/article/7KBTOH5BoUymFbTDxA0a?utm_source=rss&utm_medium=article",
+          "headline": "Ai2 开源 MolmoWeb 2：会看网页的视觉 agent",
+          "summary": "Ai2 发布 MolmoWeb 2 系列开源视觉网页 agent，含 4B、9B、27B 三个尺寸，27B 在 WebVoyager 上得分 94.2%。",
+          "primary_url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+          "importance": 5,
           "items": [
-            "c8db32b4c612172b"
-          ],
-          "cover_path": "out/media/2026-12-04/opensource-00.jpg"
-        },
-        {
-          "headline": "CLI-Anything：让所有软件变成 Agent 原生",
-          "summary": "港大开源 CLI-Anything，通过 CLI-Hub 把现有软件包装成 Agent 可直接调用的命令行接口，推动软件 Agent 化。",
-          "importance": 6,
-          "primary_url": "https://github.com/HKUDS/CLI-Anything",
-          "items": [
-            "4498a30f6ca7dada"
+            "ebb98239da1f2dd7"
           ]
         },
         {
-          "headline": "superpowers：给编码 Agent 的完整开发方法论",
-          "summary": "obra/superpowers 提供可组合的技能与开发流程，让 Claude Code 等编码 Agent 按软件工程方法论工作。",
-          "importance": 6,
-          "primary_url": "https://github.com/obra/superpowers",
-          "items": [
-            "93908f3f02cc79af"
-          ],
-          "cover_path": "out/media/2026-12-04/opensource-02.jpg"
-        },
-        {
-          "headline": "Firecrawl 开源：为 Agent 提供网页知识基础设施",
-          "summary": "Firecrawl 把网页抓取、清洗和知识库连接整合为 Agent 基础设施，帮助 Agent 更可靠地访问网络信息。",
-          "importance": 6,
-          "primary_url": "https://github.com/firecrawl/firecrawl",
-          "items": [
-            "9d85b086ba78ffc9"
-          ],
-          "cover_path": "out/media/2026-12-04/opensource-03.jpg"
-        },
-        {
-          "headline": "100 行代码的 mini-swe-agent 跑出 74% SWE-bench",
-          "summary": "SWE-agent 团队开源 mini-swe-agent，仅约 100 行代码即可解决 GitHub issue，并在 SWE-bench verified 上超过 74%。",
-          "importance": 6,
-          "primary_url": "https://github.com/SWE-agent/mini-swe-agent",
-          "items": [
-            "70243cbf7821cda4"
-          ],
-          "cover_path": "out/media/2026-12-04/opensource-04.jpg"
-        },
-        {
-          "headline": "英伟达开源 Kumo Engine，在关系数据库上训 GNN",
-          "summary": "Kumo Engine 用 Apache 2.0 协议开源，把关系表转成磁盘图并从 NVMe 采样，支持在十亿行企业数据上训练 GNN。",
-          "importance": 5,
+          "headline": "NVIDIA 开源 Kumo Engine：把关系数据库变成图来训 GNN",
+          "summary": "NVIDIA 开源 Apache 2.0 的 Kumo Engine，可将关系表转成磁盘图并从 NVMe 采样时间正确的邻域，在十亿行企业数据上训练 GNN。",
           "primary_url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
+          "importance": 4,
           "items": [
             "57eb8bd5ecece9a3"
           ]
         },
         {
-          "headline": "微软 MarkItDown：把 Office 文档转成 Markdown",
-          "summary": "微软开源的 MarkItDown 可将文件和 Office 文档转换为 Markdown，成为 Agent 与 RAG 处理文档的常用工具。",
-          "importance": 5,
-          "primary_url": "https://github.com/microsoft/markitdown",
+          "headline": "firecrawl：给 agent 用的网页知识基础设施",
+          "summary": "firecrawl 在 GitHub trending，定位为让 agent 更聪明的知识基础设施，连接网页与 Alexandria 资料库。",
+          "primary_url": "https://github.com/firecrawl/firecrawl",
+          "importance": 3,
           "items": [
-            "97acfa457484c9a4"
+            "9d85b086ba78ffc9"
+          ],
+          "cover_path": "out/media/2026-12-04/opensource-02.jpg"
+        },
+        {
+          "headline": "superpowers：给编码 agent 的完整开发方法论",
+          "summary": "obra/superpowers 提供一套可组合的 agentic skills 框架，试图把软件开发方法论固化给编码 agent。",
+          "primary_url": "https://github.com/obra/superpowers",
+          "importance": 3,
+          "items": [
+            "93908f3f02cc79af"
+          ],
+          "cover_path": "out/media/2026-12-04/opensource-03.jpg"
+        },
+        {
+          "headline": "CLI-Anything：让所有软件变成 agent 原生",
+          "summary": "港大数据智能实验室开源 CLI-Anything，目标是把所有软件改造成 agent 可直接调用的 CLI 接口。",
+          "primary_url": "https://github.com/HKUDS/CLI-Anything",
+          "importance": 3,
+          "items": [
+            "4498a30f6ca7dada"
+          ],
+          "cover_path": "out/media/2026-12-04/opensource-04.jpg"
+        },
+        {
+          "headline": "minimind：两小时从零训出 64M 大模型",
+          "summary": "开源项目 minimind 号称两小时即可从零训练一个 64M 参数的小型大模型，降低 LLM 训练入门门槛。",
+          "primary_url": "https://github.com/jingyaogong/minimind",
+          "importance": 3,
+          "items": [
+            "013d91aa0c19339e"
+          ],
+          "cover_path": "out/media/2026-12-04/opensource-05.jpg"
+        },
+        {
+          "headline": "Cursor 开源官方插件仓库",
+          "summary": "Cursor 发布插件规范与官方插件仓库，为开发者工具、框架和 SaaS 产品提供标准化接入方式。",
+          "primary_url": "https://github.com/cursor/plugins",
+          "importance": 3,
+          "items": [
+            "3630b98f6b83df5d"
           ],
           "cover_path": "out/media/2026-12-04/opensource-06.jpg"
         },
         {
-          "headline": "Datasette Charts 发布，给数据探索加图表能力",
-          "summary": "Simon Willison 发布 Datasette Charts 插件，可为 Datasette 数据快速生成图表，作为 Datasette Advent 第二天项目。",
-          "importance": 4,
-          "primary_url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+          "headline": "vLLM Ascend 插件：在华为昇腾上跑 vLLM",
+          "summary": "vllm-project 维护的 vllm-ascend 为华为昇腾硬件提供 vLLM 推理插件，配合国产芯片替代趋势。",
+          "primary_url": "https://github.com/vllm-project/vllm-ascend",
+          "importance": 3,
           "items": [
-            "6cddd4e77292f6fb"
-          ]
+            "e6bac844b45f0021"
+          ],
+          "cover_path": "out/media/2026-12-04/opensource-07.jpg"
         }
       ]
     }
