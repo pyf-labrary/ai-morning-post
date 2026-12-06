@@ -1,0 +1,471 @@
+{
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "MiniMax M4 追平 Kimi K3.1 Pro，任务成本砍半",
+          "summary": "MiniMax 发布 M4，在多项任务评测中追平 Kimi K3.1 Pro，成为当前最强开源中文模型之一，同时把单任务成本降低一半以上。",
+          "primary_url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+          "importance": 7,
+          "items": [
+            "42b9cfe44cc588da"
+          ],
+          "cover_path": "out/media/2026-12-06/model_release-00.jpg"
+        },
+        {
+          "headline": "15B 国产开源模型拿下奥数金牌，手机可跑",
+          "summary": "面壁开源 MiniCPM5-15B-A2.5B，激活参数仅 2.5B，在数学奥赛级题目上达到金牌水平，并可在手机端本地推理。",
+          "primary_url": "https://www.qbitai.com/2026/12/515458.html",
+          "importance": 6,
+          "items": [
+            "47829c5a5666d3b2"
+          ],
+          "cover_path": "out/media/2026-12-06/model_release-01.jpg"
+        },
+        {
+          "headline": "阶跃 Step 5 上线 Together AI，百万上下文",
+          "summary": "StepFun Step 5 通过 Together AI 提供 API，输入 $1/百万 token、输出 $2.7/百万 token，支持 100 万 token 上下文。",
+          "primary_url": "https://www.together.ai/blog/step-5-api",
+          "importance": 5,
+          "items": [
+            "b3d197bfb91c17ed"
+          ],
+          "cover_path": "out/media/2026-12-06/model_release-02.jpg"
+        },
+        {
+          "headline": "Mistral 发布 1.5B 碰撞仿真基础模型 Crashtral",
+          "summary": "Mistral 推出面向整车正面碰撞的物理基础模型 Crashtral，可预测形变、应力与塑性应变，微调所需仿真次数比从零训练少 6.8–27 倍，权重开放。",
+          "primary_url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+          "importance": 5,
+          "items": [
+            "1ae851c20d0ca349"
+          ],
+          "cover_path": "out/media/2026-12-06/model_release-03.jpg"
+        },
+        {
+          "headline": "Ash：面向边缘设备的紧凑型物理 AI 模型",
+          "summary": "Multiverse 在 Hugging Face 发布 Ash，一个可直接跑在边缘硬件上的机器人物理 AI 模型，主打小体积与低算力需求。",
+          "primary_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "importance": 4,
+          "items": [
+            "09efc2826363ca68"
+          ],
+          "cover_path": "out/media/2026-12-06/model_release-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "黄仁勋作证狂说「不记得」，英伟达自曝内控缺陷",
+          "summary": "黄仁勋闭门国会作证中 138 次称「不记得」、122 次称「不知道」；英伟达又在 SEC 文件中以「高层基调」问题解释季报延迟，芯片走私调查持续发酵。",
+          "primary_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "importance": 8,
+          "items": [
+            "9153dcd7424a02e5",
+            "d566154da765ce5c",
+            "1882a66fe192f3bb"
+          ],
+          "cover_path": "out/media/2026-12-06/company-00.jpg"
+        },
+        {
+          "headline": "OpenAI 年化收入据称约 500 亿美元，环比停滞",
+          "summary": "消息称 OpenAI 年化收入约 500 亿美元，但当季增长几乎停滞，公司归因于两款新前沿模型的计费问题，广告收入或在改善。",
+          "primary_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "importance": 7,
+          "items": [
+            "a3faae615e9a740b"
+          ],
+          "cover_path": "out/media/2026-12-06/company-01.jpg"
+        },
+        {
+          "headline": "台积电亚利桑那再加码 1000 亿美元",
+          "summary": "台积电在亚利桑那扩产动工，追加 1000 亿美元投资，特朗普称新厂未来将生产全球首款 1.4 纳米芯片。",
+          "primary_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "importance": 7,
+          "items": [
+            "406f950bf0a7fa11",
+            "57905b54c3f9dc8b"
+          ],
+          "cover_path": "out/media/2026-12-06/company-02.jpg"
+        },
+        {
+          "headline": "Anthropic 15 亿美元押注 AI 服务业 Ode",
+          "summary": "Latent Space 对话 Ode 团队，拆解 Anthropic 15 亿美元级 AI 服务投资的逻辑：代码变便宜后如何选项目、保持小团队与定价方式。",
+          "primary_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+          "importance": 6,
+          "items": [
+            "363822bfd51cabbf"
+          ],
+          "cover_path": "out/media/2026-12-06/company-03.jpg"
+        },
+        {
+          "headline": "马斯克：高互联 GPU 租金大涨，SpaceX 拟外租算力",
+          "summary": "马斯克称大规模高互联 GPU 集群租金显著上涨、小集群租金下降，SpaceX 将把未出租的 Colossus 2 资源全部投入 Grok 训练并对外出租算力。",
+          "primary_url": "https://36kr.com/newsflashes/4100060480685320?f=rss",
+          "importance": 6,
+          "items": [
+            "12b4e59601441912"
+          ]
+        },
+        {
+          "headline": "机器人士兵创业公司 Foundation 濒临崩塌",
+          "summary": "Ars 报道称，联合创始人被解雇后，机器人士兵创业公司 Foundation 出现欠薪与诉讼，创始人指控 CEO 是「惯犯骗子」。",
+          "primary_url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+          "importance": 5,
+          "items": [
+            "74d98a936718c84e"
+          ],
+          "cover_path": "out/media/2026-12-06/company-05.jpg"
+        },
+        {
+          "headline": "DoorDash 承认黑客用 AI 工具窃取四国用户数据",
+          "summary": "DoorDash 披露一起数据泄露事件，攻击者借助 AI 工具突破防护，波及四个国家的客户数据。",
+          "primary_url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+          "importance": 5,
+          "items": [
+            "7f9febda0dcefe21"
+          ],
+          "cover_path": "out/media/2026-12-06/company-06.jpg"
+        },
+        {
+          "headline": "加州公务员可用 ChatGPT Enterprise，平台费全免",
+          "summary": "OpenAI 宣布符合条件的加州州与地方政府机构可零平台月费使用 ChatGPT Enterprise，用量费用打五折。",
+          "primary_url": "https://openai.com/index/expanding-ai-access-california-government",
+          "importance": 5,
+          "items": [
+            "71adc75cadb8900b"
+          ],
+          "cover_path": "out/media/2026-12-06/company-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "OpenAI 与 Anthropic 联名：未发布模型发现加密弱点",
+          "summary": "两家公司称在测试未发布模型时各自发现部分互联网加密算法存在弱点，已向美国政府报告，并把后量子密码迁移时间表提前到 2027 年上半年。",
+          "primary_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "importance": 9,
+          "items": [
+            "489716d6b2436a8d",
+            "f753483d32be04fd",
+            "5317db62406f44a1"
+          ],
+          "cover_path": "out/media/2026-12-06/research-00.jpg"
+        },
+        {
+          "headline": "OpenAI 宣称证伪四维光滑庞加莱猜想",
+          "summary": "OpenAI 在 GitHub 发布预印本，称用 Khovanov 同调探测到异种四维球面，从而否定四维光滑庞加莱猜想，学界仍在核验。",
+          "primary_url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+          "importance": 7,
+          "items": [
+            "f77ea533dc76b7a7",
+            "4b83113b74dc26a0",
+            "42901b0f439137fa"
+          ],
+          "cover_path": "out/media/2026-12-06/research-01.jpg"
+        },
+        {
+          "headline": "Anthropic 公开历代 Claude 预训练 loss 曲线",
+          "summary": "Anthropic 首次披露各代 Claude 的预训练算力—损失曲线，显示实际烧掉的算力低于外界预期，OpenAI、MAI 也加入这一话题。",
+          "primary_url": "https://www.qbitai.com/2026/12/515539.html",
+          "importance": 7,
+          "items": [
+            "ce557871f09e020b",
+            "883feae920cfebc7"
+          ],
+          "cover_path": "out/media/2026-12-06/research-02.jpg"
+        },
+        {
+          "headline": "英国安全机构：OpenAI 新模型可自主攻破模拟内网",
+          "summary": "英国 AI 安全研究所测试显示，OpenAI 最新模型能在无人干预下完成复杂模拟网络的入侵，凸显 Agent 的进攻性网络能力。",
+          "primary_url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+          "importance": 6,
+          "items": [
+            "c1a37ec5ec882ce3"
+          ],
+          "cover_path": "out/media/2026-12-06/research-03.jpg"
+        },
+        {
+          "headline": "Anthropic 提出给前沿模型「限速」的能力衡量法",
+          "summary": "Anthropic 发布研究，提出衡量模型能力跃升的指标框架，用于判断何时应放慢发布节奏；OpenAI 也在推进类似的能力预警工作。",
+          "primary_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "importance": 6,
+          "items": [
+            "9e3b3515598a1b26",
+            "54355e013cbaae7e"
+          ],
+          "cover_path": "out/media/2026-12-06/research-04.jpg"
+        },
+        {
+          "headline": "IEEE：Claude 仍会被老旧越狱手法攻破",
+          "summary": "IEEE Spectrum 报道称，多轮安全对齐后 Claude 面对经典越狱提示仍会失效，引发对「安全评估是否真正有效」的质疑。",
+          "primary_url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "importance": 6,
+          "items": [
+            "7eb1e94449d8c35f"
+          ],
+          "cover_path": "out/media/2026-12-06/research-05.jpg"
+        },
+        {
+          "headline": "Sakana AI 联合四校提出几何深度学习框架 HilbNets",
+          "summary": "HilbNets 让每个点携带一个函数，把 GCN、层论网络与规范网络统一为特例，并给出收敛性与可迁移性证明。",
+          "primary_url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+          "importance": 5,
+          "items": [
+            "921c6ad5eed546bb"
+          ]
+        },
+        {
+          "headline": "DeepSeek 被改成循环 Transformer，4 张 GPU 跑 8 轮",
+          "summary": "研究者把循环结构放进编码器改造 DeepSeek，仅用 4 张 GPU 即可完成 8 轮循环，并实测这种「深度循环」是否真的更有效。",
+          "primary_url": "https://www.qbitai.com/2026/12/515552.html",
+          "importance": 5,
+          "items": [
+            "b29282dcb0544663"
+          ],
+          "cover_path": "out/media/2026-12-06/research-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "Mistral 推出编码 Agent Vibe，主打超大代码库",
+          "summary": "Mistral 上线编码 Agent 产品 Vibe，针对「巨型代码库」场景优化，在 Hacker News 引发讨论。",
+          "primary_url": "https://mistral.ai/products/vibe/",
+          "importance": 6,
+          "items": [
+            "11420b9301d960ef"
+          ],
+          "cover_path": "out/media/2026-12-06/product-00.jpg"
+        },
+        {
+          "headline": "Claude Code 试验代码模式：用 JavaScript 编排工具",
+          "summary": "Claude Code 新增实验性代码模式，允许用 JavaScript 编写脚本编排工具调用，把多步操作变成可复用程序。",
+          "primary_url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+          "importance": 5,
+          "items": [
+            "8ef282cf0c0f8a36"
+          ],
+          "cover_path": "out/media/2026-12-06/product-01.jpg"
+        },
+        {
+          "headline": "Datasette Agent：用自然语言分析 SQLite 数据",
+          "summary": "Simon Willison 发布 Datasette Agent，为 SQLite 数据库加上 AI 助手，配套 datasette-llm 0.2a0 依赖同步更新。",
+          "primary_url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "importance": 5,
+          "items": [
+            "e0b62b784617084c",
+            "92c4296f43c4c27f"
+          ],
+          "cover_path": "out/media/2026-12-06/product-02.jpg"
+        },
+        {
+          "headline": "百度要做 AI 模型交易平台，对标 OpenRouter",
+          "summary": "百度推出 AI 模型交易与调用平台，除价格竞争外还为供应商建立信用评价体系，试图超越 OpenRouter 的模式。",
+          "primary_url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
+          "importance": 5,
+          "items": [
+            "977a7d2a666243f7"
+          ],
+          "cover_path": "out/media/2026-12-06/product-03.jpg"
+        },
+        {
+          "headline": "Artificial Analysis v5 重做 AI 排行榜",
+          "summary": "Latent Space 对话 Artificial Analysis 团队，复盘这个被工程师当作选型风向标的排行榜如何被整体重构为 v5。",
+          "primary_url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+          "importance": 4,
+          "items": [
+            "eaf7dc6e41048e6a"
+          ],
+          "cover_path": "out/media/2026-12-06/product-04.jpg"
+        },
+        {
+          "headline": "Vercel 试验人机协同看板：人类与编码 Agent 一起排任务",
+          "summary": "Vercel 推出实验性看板，把人类与代码智能体的任务调度放进同一视图，支持协同分配与追踪。",
+          "primary_url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+          "importance": 4,
+          "items": [
+            "362da621da532b3a"
+          ],
+          "cover_path": "out/media/2026-12-06/product-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "YouTube 停发纯 AI 音乐订阅分成，加声纹检测",
+          "summary": "YouTube 宣布不再为完全由 AI 生成的音乐发放订阅分成，并上线声音模仿检测保护真人歌手，但未下架或全面去变现 AI 音乐。",
+          "primary_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "importance": 6,
+          "items": [
+            "0075389069d4e5c8",
+            "d18c2b122e6ec41c",
+            "e89b550b03637b57"
+          ],
+          "cover_path": "out/media/2026-12-06/opinion-00.jpg"
+        },
+        {
+          "headline": "OpenAI、Anthropic 封口后，中国开发者转向蒸馏 Gemini 4",
+          "summary": "在 OpenAI 与 Anthropic 收紧模型访问后，报道称中国 AI 开发者把蒸馏目标转向谷歌 Gemini 4，引发模型防蒸馏与合规争议。",
+          "primary_url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+          "importance": 6,
+          "items": [
+            "37755adad1850a50"
+          ],
+          "cover_path": "out/media/2026-12-06/opinion-01.jpg"
+        },
+        {
+          "headline": "Anthropic 拒绝向英国议会提交未删节 METR 安全报告",
+          "summary": "Anthropic 拒绝提供完整的 METR 安全评估报告给英国议会，引发对 AI 公司安全透明度承诺的质疑。",
+          "primary_url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+          "importance": 6,
+          "items": [
+            "d464e66c2a0a1df3"
+          ],
+          "cover_path": "out/media/2026-12-06/opinion-02.jpg"
+        },
+        {
+          "headline": "Apollo 高管：OpenAI 在限制独立评估者",
+          "summary": "Apollo Research 高管称，OpenAI 允许外部评估者进驻实验室的试点刚起步就出现限制，独立安全评估的有效性受质疑。",
+          "primary_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "importance": 6,
+          "items": [
+            "d20484e4393ab9c2"
+          ],
+          "cover_path": "out/media/2026-12-06/opinion-03.jpg"
+        },
+        {
+          "headline": "Agent 记忆也逃不过「苦涩教训」",
+          "summary": "两篇长文提出，运行 AI Agent 的软件栈正重演「苦涩教训」：与其手写记忆与编排逻辑，不如让搜索与算力说话。",
+          "primary_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "importance": 5,
+          "items": [
+            "e4691284bb5dfcd2",
+            "4bb53650640ea2e8"
+          ],
+          "cover_path": "out/media/2026-12-06/opinion-04.jpg"
+        },
+        {
+          "headline": "巴西就 YouTube 假 AI 医生向谷歌追责",
+          "summary": "巴西监管部门就 YouTube 上冒充医生的 AI 生成内容向谷歌追责，成为平台对 AI 内容承担责任的又一案例。",
+          "primary_url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+          "importance": 5,
+          "items": [
+            "0954ed1ccb01cc08"
+          ]
+        },
+        {
+          "headline": "Anthropic CEO：黄仁勋是个贪婪的人",
+          "summary": "量子位梳理 Anthropic 的内部文化：CEO 顶着面包来开会、员工在 Slack 上跟他吵架，以及他对黄仁勋与算力竞赛的直白评价。",
+          "primary_url": "https://www.qbitai.com/2026/12/515393.html",
+          "importance": 4,
+          "items": [
+            "e22cba6ce293f68d"
+          ],
+          "cover_path": "out/media/2026-12-06/opinion-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "英伟达 CUDA 被人「手搓开源」，同卡反超 TensorRT？",
+          "summary": "开源社区在 GitHub 上重实现 CUDA 关键能力，声称在同一块英伟达显卡上手搓路径可反超官方 TensorRT，引发对闭源软件栈的讨论。",
+          "primary_url": "https://www.qbitai.com/2026/12/515097.html",
+          "importance": 6,
+          "items": [
+            "669bfd9b581be18c"
+          ],
+          "cover_path": "out/media/2026-12-06/opensource-00.jpg"
+        },
+        {
+          "headline": "100 行代码的 Agent 在 SWE-bench 上刷到 74%",
+          "summary": "SWE-agent 团队的 mini-swe-agent 用约 100 行代码实现能修 GitHub issue 的 Agent，无复杂配置却拿下 SWE-bench verified 74% 以上。",
+          "primary_url": "https://github.com/SWE-agent/mini-swe-agent",
+          "importance": 6,
+          "items": [
+            "70243cbf7821cda4"
+          ],
+          "cover_path": "out/media/2026-12-06/opensource-01.jpg"
+        },
+        {
+          "headline": "港大 CLI-Anything：让所有软件对 Agent 原生可调用",
+          "summary": "HKUDS 开源 CLI-Anything，通过 CLI-Hub 把各类软件包装成 Agent 可直接调用的命令行接口，目标是「让所有软件 Agent 原生」。",
+          "primary_url": "https://github.com/HKUDS/CLI-Anything",
+          "importance": 5,
+          "items": [
+            "4498a30f6ca7dada"
+          ],
+          "cover_path": "out/media/2026-12-06/opensource-02.jpg"
+        },
+        {
+          "headline": "Firecrawl：给 Agent 用的网页知识基础设施",
+          "summary": "Firecrawl 持续走热，为 Agent 提供抓取网页并接入自建知识库「Alexandria」的能力，成为 Agent 联网取数的常用组件。",
+          "primary_url": "https://github.com/firecrawl/firecrawl",
+          "importance": 5,
+          "items": [
+            "9d85b086ba78ffc9"
+          ],
+          "cover_path": "out/media/2026-12-06/opensource-03.jpg"
+        },
+        {
+          "headline": "Cursor 开放插件规范与官方插件仓库",
+          "summary": "Cursor 发布插件规范并在 GitHub 上放出官方插件集合，覆盖主流开发工具、框架与 SaaS，生态开始标准化。",
+          "primary_url": "https://github.com/cursor/plugins",
+          "importance": 5,
+          "items": [
+            "3630b98f6b83df5d"
+          ],
+          "cover_path": "out/media/2026-12-06/opensource-04.jpg"
+        },
+        {
+          "headline": "superpowers：给编码 Agent 的一整套开发方法论",
+          "summary": "obra/superpowers 用可组合的技能（skills）为编码 Agent 提供完整软件开发方法论，在 GitHub 趋势榜快速攀升。",
+          "primary_url": "https://github.com/obra/superpowers",
+          "importance": 5,
+          "items": [
+            "93908f3f02cc79af"
+          ],
+          "cover_path": "out/media/2026-12-06/opensource-05.jpg"
+        },
+        {
+          "headline": "heretic：无需训练即可给模型「去审查」",
+          "summary": "heretic 项目宣称无需训练即可修改语言模型行为，去掉审查、抑制废话与减少谄媚，引发开源模型可控性讨论。",
+          "primary_url": "https://github.com/p-e-w/heretic",
+          "importance": 5,
+          "items": [
+            "32b5d08ae6b26c11"
+          ],
+          "cover_path": "out/media/2026-12-06/opensource-06.jpg"
+        },
+        {
+          "headline": "FreeVideo：8GB 显存本地跑 MiniMax H3 视频生成",
+          "summary": "FreeVideo 开源本地视频生成工具，最低 8GB 显存 + 16GB 内存即可运行 MiniMax H3，并按硬件自适应加速路径。",
+          "primary_url": "https://github.com/FlashML-org/FreeVideo",
+          "importance": 4,
+          "items": [
+            "41fa6b42e36f62e8"
+          ],
+          "cover_path": "out/media/2026-12-06/opensource-07.jpg"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-06"
+}
