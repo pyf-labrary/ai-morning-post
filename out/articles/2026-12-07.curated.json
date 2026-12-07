@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-07",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "DeepMind 发布 Gemini Robotics 2.5：更安全灵巧的机器人",
+          "summary": "Google DeepMind 推出 Gemini Robotics 2.5，主打更安全的动作控制、更灵巧的操作能力与更快的学习速度，继续把 Gemini 多模态能力落到实体机器人上。",
+          "importance": 6,
+          "primary_url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD",
+          "items": [
+            "e4c40383ed99f240"
+          ],
+          "cover_path": "out/media/2026-12-07/model_release-00.jpg"
+        },
+        {
+          "headline": "亚马逊开源 Chronos-3：可用文字调控的时间序列模型",
+          "summary": "Amazon 发布 Apache 2.0 许可的 Chronos-3 时间序列基础模型家族，参数从 25M 到 1.5B，支持 32K 上下文零样本预测，还能用「有促销、有假期」这类自然语言提示来引导预测。",
+          "importance": 6,
+          "primary_url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+          "items": [
+            "fb9cb0c42ec266e9"
+          ],
+          "cover_path": "out/media/2026-12-07/model_release-01.jpg"
+        },
+        {
+          "headline": "微软 MAI Transcribe 2.5：语音识别的新前沿",
+          "summary": "微软发布 MAI Transcribe 2.5，宣称在语音识别准确率上达到新的前沿水平，并在 Hacker News 上获得较高关注。",
+          "importance": 6,
+          "primary_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "items": [
+            "0019cd5fb3f47164"
+          ],
+          "cover_path": "out/media/2026-12-07/model_release-02.jpg"
+        },
+        {
+          "headline": "Gemini API 支持对话中途更换系统指令",
+          "summary": "Google 为 Gemini API 增加「对话中途更新系统指令」能力，开发者可在多轮会话中动态调整模型行为，而无需重开上下文。",
+          "importance": 4,
+          "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "items": [
+            "f431e081b4099354"
+          ],
+          "cover_path": "out/media/2026-12-07/model_release-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "黄仁勋「不记得」138 次，SNL 都来凑热闹",
+          "summary": "英伟达 CEO 黄仁勋在闭门国会听证中反复以「我不记得」「我不知道」作答，美国司法部长公开表示不认为英伟达违法，SNL 则把这场听证搬上了讽刺短剧。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "items": [
+            "9153dcd7424a02e5",
+            "2d550c42a42ca167",
+            "6ed6d8e135a04718"
+          ],
+          "cover_path": "out/media/2026-12-07/company-00.jpg"
+        },
+        {
+          "headline": "估值 1 亿美元一年后，Anything 关停 AI 建站产品",
+          "summary": "vibe-coding 创业公司 Anything 宣布关停其 AI 应用构建器，并建议客户迁移到竞争对手 Replit，距离其达到 1 亿美元估值仅一年。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "items": [
+            "cc692882b34a7ea3"
+          ],
+          "cover_path": "out/media/2026-12-07/company-01.jpg"
+        },
+        {
+          "headline": "OpenAI 与 Anthropic 收紧后，中国开发者转蒸 Gemini 4",
+          "summary": "在 OpenAI、Anthropic 相继封堵模型蒸馏后，报道称部分中国 AI 开发者把目标转向 Google 的 Gemini 4，以蒸馏方式追赶能力。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+          "items": [
+            "37755adad1850a50"
+          ],
+          "cover_path": "out/media/2026-12-07/company-02.jpg"
+        },
+        {
+          "headline": "YouTube 与 Tidal 联手收紧 AI 音乐：不给钱、直接删",
+          "summary": "YouTube 宣布将「完全由 AI 生成」的曲目排除在订阅分成之外；Tidal 则计划清理 2900 万首 AI 生成歌曲并禁止后续上传，两家平台都在向音乐人和听众示好。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "items": [
+            "0075389069d4e5c8",
+            "70d3185e689c0af3"
+          ],
+          "cover_path": "out/media/2026-12-07/company-03.jpg"
+        },
+        {
+          "headline": "OpenAI 的 30 亿美元广告收入，是按一天年化的",
+          "summary": "有推文指出，OpenAI CFO 此前宣称的「30 亿美元广告年化跑率」其实是用单日数据年化推算得出，引发对 AI 商业化数据口径的讨论。",
+          "importance": 5,
+          "primary_url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "items": [
+            "a822f3f89cf19c44"
+          ],
+          "cover_path": "out/media/2026-12-07/company-04.jpg"
+        },
+        {
+          "headline": "机器人关节公司零差云控完成数亿元 C++++ 轮融资",
+          "summary": "零差云控获鲁信创投、海汇投资、国元创新、唐兴资本等数亿元 C++++ 轮投资，资金将投向核心研发、产能扩建与海外渠道。",
+          "importance": 4,
+          "primary_url": "https://36kr.com/newsflashes/4101506437055746?f=rss",
+          "items": [
+            "3db2cecd9dc096b4"
+          ]
+        },
+        {
+          "headline": "加拿大政府遭 AI 网络攻击，国防企业自感暴露",
+          "summary": "针对加拿大政府的一次被指带有 AI 元素的网络攻击，让部分国防承包商感到自身风险敞口被暴露，引发对 AI 驱动攻击的担忧。",
+          "importance": 3,
+          "primary_url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+          "items": [
+            "e5eff5b8fa69ec3d"
+          ],
+          "cover_path": "out/media/2026-12-07/company-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "OpenAI 模型声称证明百年数学难题，Clay 研究所暂缓颁奖",
+          "summary": "报道称 OpenAI 的一个模型宣称完成了数学界悬而未决逾百年的证明，Clay 数学研究所称这是「具有巨大历史意义的时刻」，但在人类真正理解该证明前不会发放奖金。",
+          "importance": 8,
+          "primary_url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+          "items": [
+            "35777324f4dc0124",
+            "88db2117c901ef18"
+          ],
+          "cover_path": "out/media/2026-12-07/research-00.jpg"
+        },
+        {
+          "headline": "腾讯 HyMath：开源模型也能当数学家的研究助手",
+          "summary": "腾讯混元发布 HyMath 研究，探索如何把开源模型训练成可靠的数学研究助手，在 Hacker News 上获得 800+ 高分。",
+          "importance": 6,
+          "primary_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "items": [
+            "13489a80714a8798"
+          ]
+        },
+        {
+          "headline": "斯坦福「柏拉图之钥」：让大模型共享同一套表征",
+          "summary": "斯坦福 Hazy Research 提出 Plato's Key，通过旋转与全局尺度对齐，让一个 LLM 能复用另一个模型的内部表征，指向「共享事实世界」的可能性。",
+          "importance": 5,
+          "primary_url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "items": [
+            "12dd9c28673d9da9",
+            "3f4a0575b997b9b7"
+          ],
+          "cover_path": "out/media/2026-12-07/research-02.jpg"
+        },
+        {
+          "headline": "Sakana 提出 HilbNets，统一几何深度学习框架",
+          "summary": "Sakana AI 联合四所高校提出 HilbNets，让每个点承载一个函数，把 GCN、sheaf 网络与 gauge 网络收为特例，并给出收敛性与可迁移性证明。",
+          "importance": 5,
+          "primary_url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+          "items": [
+            "921c6ad5eed546bb"
+          ]
+        },
+        {
+          "headline": "20 美元假互联网，训出比真网更强的研究 Agent",
+          "summary": "Ai2 相关研究显示，用不到 20 美元搭建的仿真「迷你互联网」训练出的 AI 研究工具，表现可以超过直接在真实网络上训练的系统。",
+          "importance": 5,
+          "primary_url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+          "items": [
+            "04fb75df1b52919c"
+          ],
+          "cover_path": "out/media/2026-12-07/research-04.jpg"
+        },
+        {
+          "headline": "NeurIPS 2026 前瞻：alphaXiv 年度百篇论文",
+          "summary": "Latent Space 与 alphaXiv 联合梳理过去一年在递归 Agent、自蒸馏与推理加速方向的代表性论文，给出 NeurIPS 2026 的百篇阅读清单。",
+          "importance": 4,
+          "primary_url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+          "items": [
+            "d21ab013145f250d"
+          ],
+          "cover_path": "out/media/2026-12-07/research-05.jpg"
+        },
+        {
+          "headline": "AReno 训推一体架构：大模型后训练的工程解法",
+          "summary": "AICon 北京分享介绍 AReno 的训推一体架构设计，聚焦大模型后训练阶段如何兼顾训练效率与推理部署。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva",
+          "items": [
+            "73874f3e3334f1b8"
+          ],
+          "cover_path": "out/media/2026-12-07/research-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "Mistral Vibe：专攻超大代码库的编码 Agent",
+          "summary": "Mistral 推出编码 Agent 产品 Vibe，主打面向「巨型代码库」的理解与修改能力，在 Hacker News 上热度接近 500。",
+          "importance": 6,
+          "primary_url": "https://mistral.ai/products/vibe/",
+          "items": [
+            "11420b9301d960ef"
+          ],
+          "cover_path": "out/media/2026-12-07/product-00.jpg"
+        },
+        {
+          "headline": "OpenAI 下周在韩国开快闪店，主推 Agent 助手 Dots",
+          "summary": "OpenAI 将于 12 月 17 日在韩国开设首家快闪店，为期四天，让参观者体验 ChatGPT 内置助手 Dots 处理健身规划、找器材等日常事务。",
+          "importance": 5,
+          "primary_url": "https://36kr.com/newsflashes/4101568714425601?f=rss",
+          "items": [
+            "220a07563a74abbb"
+          ]
+        },
+        {
+          "headline": "AI 检测器 CEO 自己说：别把我们当「绝不会错」",
+          "summary": "Pangram CEO Max Spero 公开承认，把该公司的 AI 内容检测工具当作「万无一失」是错误期待，并呼吁外界理性看待检测准确率。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "items": [
+            "46cdda309d910978",
+            "f5b4e479f2c8c962"
+          ],
+          "cover_path": "out/media/2026-12-07/product-02.jpg"
+        },
+        {
+          "headline": "Vercel 推出实验看板，人和编码 Agent 同队排任务",
+          "summary": "Vercel 上线实验性看板功能，把人类开发者与代码智能体放进同一套任务调度视图，方便协同分配与跟踪工作。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g",
+          "items": [
+            "362da621da532b3a"
+          ],
+          "cover_path": "out/media/2026-12-07/product-03.jpg"
+        },
+        {
+          "headline": "京东 GOC 自进化 Agent：把故障经验变成运维能力",
+          "summary": "京东分享 GOC 自进化 Agent 实践，讲述如何让运维智能体从历次故障处置经验中持续迭代，从被动响应走向可控进化。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/rI6Uw9Zo7girCUlV9aBX",
+          "items": [
+            "844fc8ac6c0057ad"
+          ],
+          "cover_path": "out/media/2026-12-07/product-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "Hinton：别盲信硅谷的 AI 预测",
+          "summary": "The Decoder 借 Geoffrey Hinton 等人的观点提醒，硅谷对 AI 能力与替代速度的预言常常失准，放射科等「被取代」的岗位就是反例。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+          "items": [
+            "a72307db0765bf1e"
+          ],
+          "cover_path": "out/media/2026-12-07/opinion-00.jpg"
+        },
+        {
+          "headline": "NSA 考虑限制 AI 辅助的密码学研究",
+          "summary": "路透报道称，在 AI 模型被发现能找出加密弱点之后，美国国家安全局正评估是否对 AI 驱动的密码学研究施加限制。",
+          "importance": 5,
+          "primary_url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "items": [
+            "bc1f8568c7c5a19d"
+          ]
+        },
+        {
+          "headline": "张朝阳：AI 算法很伟大，但投资回报还没证明",
+          "summary": "搜狐 CEO 张朝阳表示 AI 在科研提效上确有价值，但算力、能耗与数据中心成本高企，商业回报仍需时间验证，平台内容仍坚持「真人」前提。",
+          "importance": 5,
+          "primary_url": "https://36kr.com/newsflashes/4101522922947589?f=rss",
+          "items": [
+            "892438a3eed7e79b"
+          ]
+        },
+        {
+          "headline": "本地模型已经够用了",
+          "summary": "一篇在 Hacker News 获 500+ 赞的博文认为，消费级硬件上运行的本地模型在多数实际场景已足够好用，云端的必要性正在被重新审视。",
+          "importance": 5,
+          "primary_url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "items": [
+            "ca3d5b00f4420def"
+          ]
+        },
+        {
+          "headline": "《苦涩教训》轮到 Agent 记忆了",
+          "summary": "Hatchery 的博文把 Sutton 的「苦涩教训」套用到 Agent 记忆设计上，主张少做手工结构、多让通用方法随算力扩张取胜。",
+          "importance": 5,
+          "primary_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "items": [
+            "e4691284bb5dfcd2",
+            "4bb53650640ea2e8"
+          ],
+          "cover_path": "out/media/2026-12-07/opinion-04.jpg"
+        },
+        {
+          "headline": "LLM 界面的七宗罪：这些 UI 味道要避开",
+          "summary": "一篇在 Hacker News 获近 800 赞的 gist 总结了 LLM 产品界面中常见的设计坏味道，并给出具体规避建议。",
+          "importance": 5,
+          "primary_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "items": [
+            "3ddff6a12d016cba"
+          ],
+          "cover_path": "out/media/2026-12-07/opinion-05.jpg"
+        },
+        {
+          "headline": "AI 系统工程：把系统思维带进 AI 工程",
+          "summary": "Latent Space 长文主张用系统工程视角重新组织 AI 应用开发，把模型、数据、评测与运维当作一个整体系统来设计。",
+          "importance": 4,
+          "primary_url": "https://latent.space/p/aisys/",
+          "items": [
+            "41d775347414d832"
+          ],
+          "cover_path": "out/media/2026-12-07/opinion-06.jpg"
+        },
+        {
+          "headline": "巴西找谷歌买单：YouTube 上的假 AI 医生",
+          "summary": "巴西监管部门就 YouTube 上泛滥的 AI 生成「假医生」内容向 Google 追责，成为平台对 AI 生成医疗误导内容承担责任的又一案例。",
+          "importance": 4,
+          "primary_url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+          "items": [
+            "0954ed1ccb01cc08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "Karpathy 开源 autoresearch：让 Agent 自己跑研究",
+          "summary": "Karpathy 发布 autoresearch，让 AI Agent 在单卡上自动对 nanochat 做训练实验与研究迭代，把「自动科研」压缩到个人硬件可跑。",
+          "importance": 6,
+          "primary_url": "https://github.com/karpathy/autoresearch",
+          "items": [
+            "2ddf032743e9b254"
+          ],
+          "cover_path": "out/media/2026-12-07/opensource-00.jpg"
+        },
+        {
+          "headline": "Datasette 连更：Agent、Apps 与 LLM 插件",
+          "summary": "Simon Willison 连发 Datasette Agent（SQLite 数据问答助手）、Datasette Apps（自定义 HTML+JS 应用）与 datasette-llm 0.2a0，把 LLM 能力嵌进数据工具链。",
+          "importance": 5,
+          "primary_url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "items": [
+            "e0b62b784617084c",
+            "c62542f6a3e6e6d8",
+            "92c4296f43c4c27f"
+          ],
+          "cover_path": "out/media/2026-12-07/opensource-01.jpg"
+        },
+        {
+          "headline": "吴恩达开源 openworker",
+          "summary": "Andrew Ng 团队开源 openworker 项目，冲上 GitHub 日榜，定位为面向工作场景的开放 Agent 工具。",
+          "importance": 5,
+          "primary_url": "https://github.com/andrewyng/openworker",
+          "items": [
+            "8d40c54712273e9b"
+          ],
+          "cover_path": "out/media/2026-12-07/opensource-02.jpg"
+        },
+        {
+          "headline": "Unsloth 推出本地 UI，一键跑与训大模型",
+          "summary": "unsloth 新增本地图形界面，支持 GGUF、MLX 及 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等模型的运行与训练。",
+          "importance": 5,
+          "primary_url": "https://github.com/unslothai/unsloth",
+          "items": [
+            "5f1af9f4b9cdedce"
+          ],
+          "cover_path": "out/media/2026-12-07/opensource-03.jpg"
+        },
+        {
+          "headline": "Strata：让消费级硬件跑大模型的推理引擎",
+          "summary": "Strata 提供 Windows/Linux/Mac 一键安装，兼容 Intel、AMD、Nvidia 与 Apple 硬件，目标是在普通消费设备上跑起大模型。",
+          "importance": 5,
+          "primary_url": "https://github.com/Niko1221/Strata",
+          "items": [
+            "6d9807c6af00765a"
+          ],
+          "cover_path": "out/media/2026-12-07/opensource-04.jpg"
+        },
+        {
+          "headline": "Chrome DevTools MCP：让编码 Agent 直接调浏览器",
+          "summary": "Chrome DevTools 团队开源 MCP 服务，把浏览器调试能力暴露给编码 Agent，让 Agent 能自查页面与网络请求。",
+          "importance": 5,
+          "primary_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "items": [
+            "34ce5176f71e5270"
+          ],
+          "cover_path": "out/media/2026-12-07/opensource-05.jpg"
+        },
+        {
+          "headline": "VoiceStudio：全本地开源版 ElevenLabs",
+          "summary": "VoiceStudio 提供完全本地的开源语音方案，涵盖声音克隆、音色设计、视频配音、听写与有声书制作，号称覆盖 646 种语言。",
+          "importance": 5,
+          "primary_url": "https://github.com/debpalash/VoiceStudio",
+          "items": [
+            "c6ddc92abe9e4701"
+          ]
+        },
+        {
+          "headline": "OpenUI：生成式 UI 的开放标准",
+          "summary": "thesysdev 开源 OpenUI，试图为「由模型实时生成界面」建立统一的开放标准，方便不同 Agent 与前端框架互通。",
+          "importance": 4,
+          "primary_url": "https://github.com/thesysdev/openui",
+          "items": [
+            "c8b6e26206352a1b"
+          ],
+          "cover_path": "out/media/2026-12-07/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
