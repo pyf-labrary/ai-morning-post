@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-08",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "MiniMax-M4 论文公开：2.74T 参数 MoE，1M 上下文",
+          "summary": "MiniMax 发布开放权重、原生多模态 MoE 模型 M4，总参数 2.74T、每 token 激活 66B、上下文 1M；配套 KV Cache 优化把推理成本压低 99.4%。",
+          "importance": 8,
+          "primary_url": "http://arxiv.org/abs/2612.11484v1",
+          "items": [
+            "4ed5b65228c3183a",
+            "55b542d36581b362"
+          ],
+          "cover_path": "out/media/2026-12-08/model_release-00.jpg"
+        },
+        {
+          "headline": "Cohere 开源语音识别 Transcribe 2，登顶开源榜",
+          "summary": "Cohere 发布 Transcribe 2 系列语音转文字模型，含 full 与 nano 两版，Apache 2.0 开源，在开源语音识别基准上领先，并支持口述清洗模式。",
+          "importance": 7,
+          "primary_url": "https://cohere.com/blog/transcribe-2",
+          "items": [
+            "673a49b700744eee",
+            "eaed88ab624dd194",
+            "2b9a4de990270ec1"
+          ],
+          "cover_path": "out/media/2026-12-08/model_release-01.jpg"
+        },
+        {
+          "headline": "GPT-6.3 与 Sonnet 5.6 双双偷跑，基模竞赛再加速",
+          "summary": "量子位称 OpenAI GPT-6.3 与 Anthropic Sonnet 5.6 已在评测与接口层面提前泄露，新一轮旗舰模型竞赛逼近。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/515954.html",
+          "items": [
+            "b47060a82bad7c31",
+            "b933589e1a6f1b35"
+          ],
+          "cover_path": "out/media/2026-12-08/model_release-02.jpg"
+        },
+        {
+          "headline": "阿里视频模型 HappyWan 实测准 SOTA，45 秒直出",
+          "summary": "阿里视频生成模型 HappyWan 首秀，支持 70 个全模态参考、45 秒出片，由 LibTV 联合首发，实测接近 SOTA。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/515917.html",
+          "items": [
+            "de52bb43ddb5ca6f"
+          ],
+          "cover_path": "out/media/2026-12-08/model_release-03.jpg"
+        },
+        {
+          "headline": "Kimi K3.1 Pro 登陆 Together AI：1M 上下文",
+          "summary": "Moonshot 的 Kimi K3.1 Pro 通过 Together AI 提供 API，100 万 token 上下文，输入 $2/百万 token、输出 $10/百万 token，支持微调。",
+          "importance": 5,
+          "primary_url": "https://www.together.ai/blog/kimi-k3-1-pro-api",
+          "items": [
+            "18514148f028ad5a"
+          ],
+          "cover_path": "out/media/2026-12-08/model_release-04.jpg"
+        },
+        {
+          "headline": "英伟达在 NeurIPS 放出一批可商用开放模型",
+          "summary": "NVIDIA 在 NeurIPS 2026 发布面向科研的开放模型系列，研究者可自行拥有并微调，覆盖多个学科任务。",
+          "importance": 5,
+          "primary_url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+          "items": [
+            "5847d79ace159982"
+          ],
+          "cover_path": "out/media/2026-12-08/model_release-05.jpg"
+        },
+        {
+          "headline": "OmAI 发布 VLX-Decide 端侧多模态决策模型",
+          "summary": "联汇 OmAI 推出端侧原生多模态决策模型 VLX-Decide，面向数字界面与物理环境中的连续选择任务，构建端侧通用大脑底座。",
+          "importance": 5,
+          "primary_url": "https://www.qbitai.com/2026/12/515914.html",
+          "items": [
+            "8eb348c096ba79eb",
+            "3528d5f37c7c1497"
+          ],
+          "cover_path": "out/media/2026-12-08/model_release-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "英伟达与北京的秘密协议，帮中国实验室追了上来",
+          "summary": "TechCrunch 报道英伟达与中国监管机构达成未公开协议，DeepSeek 称曾用相关技术训练前沿大模型，中国 AI 实验室因此更快缩小差距。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "items": [
+            "2755c45c1a54c777"
+          ],
+          "cover_path": "out/media/2026-12-08/company-00.jpg"
+        },
+        {
+          "headline": "《纽约时报》起诉马斯克 xAI，指控盗文训练 Grok",
+          "summary": "纽约时报起诉马斯克旗下公司，称其未经许可使用数百万篇文章训练 AI 聊天机器人 Grok。",
+          "importance": 6,
+          "primary_url": "https://36kr.com/newsflashes/4103159631644420?f=rss",
+          "items": [
+            "3bcdb4e49e7d8a08"
+          ]
+        },
+        {
+          "headline": "OpenAI 请求驳回校园枪击案诉讼，法官拒绝封存对话",
+          "summary": "OpenAI 就 Tumbler Ridge 校园枪击相关诉讼提出驳回并否认法律责任；此前联邦法官拒绝封存 ChatGPT 对话摘录。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "items": [
+            "49e678548f2588e8"
+          ],
+          "cover_path": "out/media/2026-12-08/company-02.jpg"
+        },
+        {
+          "headline": "雷鸟创新完成数亿元 C 轮，AR 眼镜出货破百万",
+          "summary": "消费级 AR 品牌雷鸟创新获德礼高、广发信德等数亿元 C 轮融资，成为 Meta 之后全球第二家智能眼镜出货破百万的品牌。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html",
+          "items": [
+            "0dc74ad9c05ba9d9"
+          ]
+        },
+        {
+          "headline": "腾讯取消对外部模型额度比例限制",
+          "summary": "雷锋网早报称腾讯取消对外部模型调用额度的比例限制，开发者可更自由地在自家产品中混用第三方模型。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/zaobao/Igl6NDJ8WP7JOKqq.html",
+          "items": [
+            "792b8daf8a49c1c5"
+          ]
+        },
+        {
+          "headline": "Adobe 研究科学家张舟同加入腾讯混元",
+          "summary": "据雷锋网，Adobe 研究科学家、MIT 博士 Zhoutong Zhang 加入腾讯混元，从事 VAE 相关研发。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/ai/5SwhwqeMS1Ateu51.html",
+          "items": [
+            "5f80c7591e6558bb"
+          ]
+        },
+        {
+          "headline": "特斯拉与 SpaceX 因估值分歧终止合并谈判",
+          "summary": "特斯拉宣布与 SpaceX 终止合并谈判，并解散为处理合并设立的特殊委员会，双方在估值上存在分歧。",
+          "importance": 4,
+          "primary_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "items": [
+            "d573798b96d220d0",
+            "4b4456c943fec2f8"
+          ],
+          "cover_path": "out/media/2026-12-08/company-06.jpg"
+        },
+        {
+          "headline": "估值 1 亿美元的 vibe-coding 公司 Anything 关停产品",
+          "summary": "AI 应用构建器 Anything 在达到 1 亿美元估值一年后关停，建议客户迁移到竞争对手 Replit。",
+          "importance": 4,
+          "primary_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "items": [
+            "cc692882b34a7ea3"
+          ],
+          "cover_path": "out/media/2026-12-08/company-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "Google Agent 新高度：解分子、改 17 万行代码、破数学难题",
+          "summary": "Google 展示 agent 在科研与工程中的新能力，包括解析分子结构、重写 17 万行代码，以及参与攻克一个 70 年未解的数学问题。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/ai/OmD8dLuGMtNKB82R.html",
+          "items": [
+            "5fae5c601dfd0ea0"
+          ]
+        },
+        {
+          "headline": "NeurIPS 2026 现场：年度 Top 100 论文出炉",
+          "summary": "Latent Space 的 NeurIPS 现场笔记与 alphaXiv 合作盘点 2026 年度最重要 100 篇论文，并给出四篇值得精读的推荐。",
+          "importance": 6,
+          "primary_url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+          "items": [
+            "9b67e7193e1b9b46"
+          ],
+          "cover_path": "out/media/2026-12-08/research-01.jpg"
+        },
+        {
+          "headline": "中国模型的大规模强化学习终于跑通了",
+          "summary": "雷锋网长文分析中国团队在大规模 RL 训练上的工程突破，指出此前受限于稳定性与算力调度的瓶颈正在被打开。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html",
+          "items": [
+            "8f6834cbd73f32bb"
+          ]
+        },
+        {
+          "headline": "讯飞医疗影像大模型登顶哈佛 ReXrank 盲测",
+          "summary": "讯飞医疗影像大模型在 1 万例未公开病例盲测中排名第一，登顶哈佛 ReXrank 榜单，并探索“影像云平台+大模型”运营模式。",
+          "importance": 5,
+          "primary_url": "https://www.qbitai.com/2026/12/515891.html",
+          "items": [
+            "6bd5f395f04bbfdf"
+          ],
+          "cover_path": "out/media/2026-12-08/research-03.jpg"
+        },
+        {
+          "headline": "多智能体协作路线图综述：从上下文到自纠错",
+          "summary": "一篇综述系统梳理 LLM 多智能体协作如何应对有限上下文、窄推理轨迹与自我纠错不足，并给出研究路线图。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2612.11426v1",
+          "items": [
+            "9aa6803265b715a0"
+          ],
+          "cover_path": "out/media/2026-12-08/research-04.jpg"
+        },
+        {
+          "headline": "AI 安全之问：部署与优化压力下如何证明系统安全",
+          "summary": "新作从“保证（assurance）”角度出发，讨论如何在部署与优化压力下构建和评估 AI 安全论据，而非只依赖 benchmark。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2612.11547v1",
+          "items": [
+            "b61de837945db2c2"
+          ],
+          "cover_path": "out/media/2026-12-08/research-05.jpg"
+        },
+        {
+          "headline": "从内在动机构建世界模型：好奇心也能驱动智能",
+          "summary": "研究者探讨在无外部奖励与任务监督时，好奇心、玩耍等内在动机信号如何驱动机器构建世界模型。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2611.13113v2",
+          "items": [
+            "bf6e72f9f3c30dbb"
+          ],
+          "cover_path": "out/media/2026-12-08/research-06.jpg"
+        },
+        {
+          "headline": "LoopMax：为循环 Transformer 做激进投机解码",
+          "summary": "针对循环 Transformer 解码延迟高的问题，LoopMax 提出激进投机解码方案以提升推理速度。",
+          "importance": 3,
+          "primary_url": "http://arxiv.org/abs/2612.11533v1",
+          "items": [
+            "9646b980e7c2b8b7"
+          ],
+          "cover_path": "out/media/2026-12-08/research-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "Tidal 清退 2900 万首 AI 歌，Suno 推新标签划界",
+          "summary": "Tidal 下架约 2900 万首 AI 生成歌曲（每天约 8.5 万首上传、96% 无人收听）；同日 Suno 推出新标签，试图重新定义什么算“AI 生成音乐”。",
+          "importance": 6,
+          "primary_url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+          "items": [
+            "034fd2cd58d9b352",
+            "d6d4b856f04c0d48"
+          ],
+          "cover_path": "out/media/2026-12-08/product-00.jpg"
+        },
+        {
+          "headline": "阶跃 STEPX Neo 支持微信 A2A：一句话发消息打电话",
+          "summary": "阶跃终端宣布 STEPX Neo 支持微信 A2A 能力，用户授权后个人智能体 Amoo 可一句话给微信联系人发消息、发起语音或视频通话。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html",
+          "items": [
+            "211f7c15f1a558d6"
+          ]
+        },
+        {
+          "headline": "扣子更名 TRAE 轻量版，并入字节 TRAE 体系",
+          "summary": "扣子宣布 12 月 11 日起更名为“TRAE 轻量版”，网页、客户端与 App 同步换牌，原有功能、权益与工作区数据保持不变。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/industrynews/SvzlaT6BA8VWxRWU.html",
+          "items": [
+            "88faffa7492e8998"
+          ]
+        },
+        {
+          "headline": "Instinct 联手 DoorDash，让 agent 替你点外卖",
+          "summary": "Instinct 与 DoorDash 合作，把 AI agent 接入外卖下单流程，用户可以让 agent 直接完成点餐。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "items": [
+            "1a77f9827935a0e3"
+          ],
+          "cover_path": "out/media/2026-12-08/product-03.jpg"
+        },
+        {
+          "headline": "蚂蚁公开自进化 Agent 的 Ontology 底座实践",
+          "summary": "蚂蚁集团在 AICon 北京分享其 Ontology 设计与实践，作为 Self-Evolving Agents 的知识与语义底座。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/XKYhZhNd38LmuH0kepuk?utm_source=rss&utm_medium=article",
+          "items": [
+            "9d3f9b350bbce806"
+          ],
+          "cover_path": "out/media/2026-12-08/product-04.jpg"
+        },
+        {
+          "headline": "光合智能发布物理 AI 引擎，调度数据中心算电热冷",
+          "summary": "光合智能推出面向算力基础设施的物理 AI 引擎，试图用确定性调度优化数据中心的算力、电力、热力与制冷。",
+          "importance": 3,
+          "primary_url": "https://www.qbitai.com/2026/12/515936.html",
+          "items": [
+            "9ab50901e96d45c7"
+          ],
+          "cover_path": "out/media/2026-12-08/product-05.jpg"
+        },
+        {
+          "headline": "AI 助理切入高考志愿填报，覆盖 29 省招录库",
+          "summary": "一款 AI 志愿填报助理称已服务 20 万用户、覆盖 29 省招录数据，把升学规划全流程串起来。",
+          "importance": 3,
+          "primary_url": "https://www.qbitai.com/2026/12/515849.html",
+          "items": [
+            "9dc9cfd6644e8971"
+          ],
+          "cover_path": "out/media/2026-12-08/product-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "OpenAI 首席科学家：我们必须设立一个停止点",
+          "summary": "Jakub Pachocki 在最新访谈中表示，他最担心 AI 进入军备竞赛，认为行业必须约定在某个能力节点停下来。",
+          "importance": 8,
+          "primary_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "items": [
+            "34c6bf806bada19f"
+          ],
+          "cover_path": "out/media/2026-12-08/opinion-00.jpg"
+        },
+        {
+          "headline": "AI 破解加密的恐慌，暴露了 AI 行业的沟通危机",
+          "summary": "围绕 AI 是否已突破椭圆曲线加密的猜测引发市场与政策震荡，MIT Tech Review 与 Stratechery 指出真正的问题是信息不透明；NSA 则想限制相关 AI 研究。",
+          "importance": 7,
+          "primary_url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+          "items": [
+            "28bb2886cc94a027",
+            "29cb91481a24fcb3",
+            "d326d03dcbfb753d"
+          ],
+          "cover_path": "out/media/2026-12-08/opinion-01.jpg"
+        },
+        {
+          "headline": "质询黄仁勋的 23 名参议员，19 人收过 Anthropic 献金",
+          "summary": "雷锋网早报称，在参议院听证会上质询黄仁勋的 23 名参议员中 19 人曾接受 Anthropic 政治献金，引发对 AI 监管立场的质疑；SNL 也拿这场听证会开涮。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html",
+          "items": [
+            "4b4456c943fec2f8",
+            "27458e4dc40fcb48"
+          ]
+        },
+        {
+          "headline": "Amodei：有投资者用黑手党式威胁阻挠州安全立法",
+          "summary": "Anthropic CEO Dario Amodei 称，一位投资者为对抗州级 AI 安全规则使用了“黑手党式威胁”，凸显行业内部在监管上的分裂。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+          "items": [
+            "f81d56f083b5b10a"
+          ],
+          "cover_path": "out/media/2026-12-08/opinion-03.jpg"
+        },
+        {
+          "headline": "越来越多美国公司把裁员归咎于 AI",
+          "summary": "调查显示更多美国企业公开将裁员与 AI 挂钩，但经济环境仍是主要驱动因素，AI 在叙事中的角色被放大。",
+          "importance": 5,
+          "primary_url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+          "items": [
+            "82daff3aff5c6ea1"
+          ],
+          "cover_path": "out/media/2026-12-08/opinion-04.jpg"
+        },
+        {
+          "headline": "《十字军之王 3》总监承认未披露使用 AI 写作",
+          "summary": "Paradox 在玩家质疑后承认游戏文本使用 AI 辅助且未披露，暴露出 Steam 的 AI 披露规则执行不足。",
+          "importance": 5,
+          "primary_url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+          "items": [
+            "9eb8088e1c3395c8"
+          ],
+          "cover_path": "out/media/2026-12-08/opinion-05.jpg"
+        },
+        {
+          "headline": "G42 CEO：全球 AI 规则会来得太晚",
+          "summary": "G42 CEO 彭晓警告，按当前立法节奏，全球 AI 规则将在一次重大网络安全或生物技术事件之后才到位。",
+          "importance": 4,
+          "primary_url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+          "items": [
+            "67bc2901432b0848"
+          ],
+          "cover_path": "out/media/2026-12-08/opinion-06.jpg"
+        },
+        {
+          "headline": "哈利法塔开发商押注 AI Agent，警告模型公司会被起诉",
+          "summary": "Emaar 方面表示将大规模部署 AI agent，并警告如果模型公司管不住自己的模型，将面临诉讼。",
+          "importance": 4,
+          "primary_url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+          "items": [
+            "034a888675847d54"
+          ],
+          "cover_path": "out/media/2026-12-08/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "蚂蚁链开源零知识证明虚拟机 zkDTVM，一张显卡实时证明",
+          "summary": "蚂蚁链开源自研零知识证明虚拟机 zkDTVM，单张显卡即可实现实时证明，瞄准 AI 冲击下的密码学安全需求。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/515845.html",
+          "items": [
+            "04f35e14c373321e",
+            "1efa3c08c4fe8c00"
+          ],
+          "cover_path": "out/media/2026-12-08/opensource-00.jpg"
+        },
+        {
+          "headline": "Karpathy 新项目：让 AI agent 自动做单卡训练研究",
+          "summary": "karpathy/autoresearch 让 AI agent 在单张 GPU 的 nanochat 训练上自动跑研究实验，登上 GitHub 热榜。",
+          "importance": 5,
+          "primary_url": "https://github.com/karpathy/autoresearch",
+          "items": [
+            "2ddf032743e9b254"
+          ]
+        },
+        {
+          "headline": "Hugging Face 推 Harness 适配器，把开源模型调成 agent",
+          "summary": "Hugging Face 发布 Harness 适配器，用于将开源模型优化为适配 agent 运行时的专用模型。",
+          "importance": 5,
+          "primary_url": "https://huggingface.co/blog/harness-adapters-for-all",
+          "items": [
+            "2bf598a3e6e10770",
+            "bda1b24807095292"
+          ],
+          "cover_path": "out/media/2026-12-08/opensource-02.jpg"
+        },
+        {
+          "headline": "亚马逊 Strands 团队开源 Factory 工程智能体",
+          "summary": "AWS Strands 团队开源 Factory 智能体，用于自主化工程作业，可自动执行多步骤开发任务。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/eMNgzOP0sk3s9ko8JONB?utm_source=rss&utm_medium=article",
+          "items": [
+            "8e94cb2db7e152ac"
+          ],
+          "cover_path": "out/media/2026-12-08/opensource-03.jpg"
+        },
+        {
+          "headline": "Simon Willison 更新 LLM CLI，接入推理与 OpenAI 端点",
+          "summary": "LLM CLI 新增推理支持、OpenAI 兼容端点与 Datasette 集成，同期发布 datasette-llm 0.3a0。",
+          "importance": 4,
+          "primary_url": "https://simonwillison.net/2026/Dec/7/llm/",
+          "items": [
+            "e2e1546c63288544",
+            "7c9e37399d79e313"
+          ],
+          "cover_path": "out/media/2026-12-08/opensource-04.jpg"
+        },
+        {
+          "headline": "unsloth 推出本地 UI，一键跑/训 LLM 与扩散模型",
+          "summary": "unsloth 新增本地图形界面，支持 GGUF、MLX 以及 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等模型的运行与训练。",
+          "importance": 3,
+          "primary_url": "https://github.com/unslothai/unsloth",
+          "items": [
+            "5f1af9f4b9cdedce"
+          ],
+          "cover_path": "out/media/2026-12-08/opensource-05.jpg"
+        },
+        {
+          "headline": "Chrome DevTools 官方 MCP 上线，给 coding agent 用",
+          "summary": "ChromeDevTools/chrome-devtools-mcp 让编码 agent 直接调用 Chrome DevTools 能力，登上 GitHub 热榜。",
+          "importance": 3,
+          "primary_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "items": [
+            "34ce5176f71e5270"
+          ],
+          "cover_path": "out/media/2026-12-08/opensource-06.jpg"
+        },
+        {
+          "headline": "openvela 开源底座：1.8 亿台设备验证的 AI 硬件基座",
+          "summary": "2026 通明湖论坛发布 openvela AI 硬件全球开发者大赛成果，该开源底座已在 1.8 亿台设备上验证。",
+          "importance": 3,
+          "primary_url": "https://www.leiphone.com/category/industrynews/3vPXydP6NDtirHaR.html",
+          "items": [
+            "39266502e9271869"
+          ]
+        }
+      ]
+    }
+  ]
+}
