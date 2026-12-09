@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-09",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "谷歌发布 Nano Banana 3，支持图层与透明通道",
+          "summary": "谷歌 DeepMind 推出新一代图像模型 Nano Banana 3，可把图片拆成图层做非破坏性编辑，并支持透明背景，今日起在 Gemini 生态全线铺开，直指 Photoshop 的专业工作流。",
+          "importance": 9,
+          "primary_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "items": [
+            "dda7c099056701ae",
+            "97fc4808f5d98ae3",
+            "3cc25654bde9f61d"
+          ],
+          "cover_path": "out/media/2026-12-09/model_release-00.jpg"
+        },
+        {
+          "headline": "Cohere 开源 Transcribe 2 语音识别模型",
+          "summary": "Cohere 发布 Transcribe 2 家族，含完整版与 Nano 版，均以 Apache 2.0 开源，在开放权重语音识别基准上登顶，并可完全本地运行。",
+          "importance": 7,
+          "primary_url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "items": [
+            "2b9a4de990270ec1",
+            "673a49b700744eee",
+            "2c2c897edfc578c8"
+          ],
+          "cover_path": "out/media/2026-12-09/model_release-01.jpg"
+        },
+        {
+          "headline": "GPT-6.3 与 Sonnet 5.6 双双偷跑",
+          "summary": "社区发现 GPT-6.3 与 Claude Sonnet 5.6 的模型标识提前出现在线上渠道，两家基座模型的迭代周期进一步压缩。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/515954.html",
+          "items": [
+            "b47060a82bad7c31",
+            "2c2c897edfc578c8"
+          ],
+          "cover_path": "out/media/2026-12-09/model_release-02.jpg"
+        },
+        {
+          "headline": "阿里 HappyWan 上线千问创作，45 秒出片",
+          "summary": "阿里新一代视频生成大模型 HappyWan 首发接入千问创作，支持 45 秒直出与 70 个全模态参考，首次生成限时免费。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/516091.html",
+          "items": [
+            "25777ff89e385701",
+            "de52bb43ddb5ca6f",
+            "f83cf271c9aaadad"
+          ]
+        },
+        {
+          "headline": "MiniCPM5-15B-A2.5B 端侧智能体基座开源",
+          "summary": "面壁开源原生端侧智能体基座 MiniCPM5-15B-A2.5B，以稀疏激活在手机与个人电脑上兼顾长程推理与工具调用。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html",
+          "items": [
+            "2daf4f032724f640"
+          ]
+        },
+        {
+          "headline": "Niantic 推出世界模型 Vega，照片秒建 3D 地图",
+          "summary": "Pokémon Go 团队拆分出的 Niantic Spatial 发布 Vega，可把照片与传感器数据快速转成高精度真实世界 3D 地图，速度远超以往方案。",
+          "importance": 6,
+          "primary_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+          "items": [
+            "9a083678dbff9661"
+          ],
+          "cover_path": "out/media/2026-12-09/model_release-05.jpg"
+        },
+        {
+          "headline": "昆仑万维发布 SkyAudio 全音频一体化模型",
+          "summary": "SkyAudio 把语音、音乐、音效与环境声收进同一个模型，支持 74 种编辑功能、400 多种语言与 26 种中文方言，号称全球首个全音频场景统一模型。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html",
+          "items": [
+            "c74224e8589f664a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "纽约时报起诉 xAI，要求销毁相关 Grok 模型",
+          "summary": "NYT 指控马斯克把 Grok 设计成实时抓取新闻并重构报道，要求销毁所有用其文章训练的模型；此前它已对 OpenAI、微软、Perplexity 提起类似诉讼。",
+          "importance": 7,
+          "primary_url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+          "items": [
+            "a7e3dc833ebaff81",
+            "53fd4f8e1005ee0a"
+          ],
+          "cover_path": "out/media/2026-12-09/company-00.jpg"
+        },
+        {
+          "headline": "特斯拉与 SpaceX 合并谈判正式终止",
+          "summary": "马斯克旗下两家公司的超级合并告吹，多方指出估值与治理结构根本算不平，但双方在算力与 AI 上的协作仍会继续加深。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+          "items": [
+            "90f9ef2c0ff1baf4",
+            "4b4456c943fec2f8"
+          ],
+          "cover_path": "out/media/2026-12-09/company-01.jpg"
+        },
+        {
+          "headline": "美国起诉三人走私英伟达 GPU 流向 Megaspeed",
+          "summary": "检方以违反出口管制法、走私与欺诈罪名起诉三名男子；报道称英伟达多位高管是通过记者调查才得知相关转运问题。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "items": [
+            "7c5586ca510c7322",
+            "dcd535070ce143a8"
+          ],
+          "cover_path": "out/media/2026-12-09/company-02.jpg"
+        },
+        {
+          "headline": "OpenAI 与千禧年基金扩大多年合作",
+          "summary": "千禧年将向全员扩大 ChatGPT 与 Codex 的访问权限，OpenAI 工程师继续与这家对冲基金团队共同落地业务流程。",
+          "importance": 6,
+          "primary_url": "https://openai.com/index/millennium-expands-openai-access",
+          "items": [
+            "681849a4a5fa2894"
+          ],
+          "cover_path": "out/media/2026-12-09/company-03.jpg"
+        },
+        {
+          "headline": "欧盟把亚马逊、微软列为云计算「守门人」",
+          "summary": "依据《数字市场法》，两家美国云厂商须在 6 个月内完成合规改造，云计算反垄断监管正式落地。",
+          "importance": 5,
+          "primary_url": "https://36kr.com/newsflashes/4104449060652548?f=rss",
+          "items": [
+            "4ef5131941b4eb90"
+          ]
+        },
+        {
+          "headline": "雷鸟创新完成数亿元 C 轮，出货破百万台",
+          "summary": "消费级 AR 品牌雷鸟创新获德礼高、广发信德等机构数亿元 C 轮融资，成为 Meta 之后全球第二家智能眼镜出货破 100 万台的厂商。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/weiwu/yrMhEwjMVE9taYIz.html",
+          "items": [
+            "0dc74ad9c05ba9d9"
+          ]
+        },
+        {
+          "headline": "Inco AI 融资 4500 万美元，用 Agent 加速推理",
+          "summary": "成立仅六个月的 Inco 用 AI Agent 优化其他 AI 的推理效率，试图在昂贵芯片成本与免费公开研究之间找到商业空间。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "items": [
+            "c0c75be571f15684"
+          ],
+          "cover_path": "out/media/2026-12-09/company-06.jpg"
+        },
+        {
+          "headline": "Concept 获 1800 万美元，教 Agent 当好同事",
+          "summary": "这家初创认为 Agent 缺的不是能力而是「组织上下文」，融资将用于让 AI 员工理解公司使命、目标与自身职责边界。",
+          "importance": 4,
+          "primary_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "items": [
+            "48cde6a87358c267"
+          ],
+          "cover_path": "out/media/2026-12-09/company-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "Anthropic 自家数学家宣称数论取得突破",
+          "summary": "The Decoder 报道 Anthropic 内部数学家称在数论问题上取得进展，同一时间公司却封禁 Claude 用于密码分析，引发对「对内开放、对外设限」的质疑。",
+          "importance": 5,
+          "primary_url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+          "items": [
+            "19ec1817eb9a7b7e"
+          ],
+          "cover_path": "out/media/2026-12-09/research-00.jpg"
+        },
+        {
+          "headline": "NeurIPS 2026 现场：年度百篇论文出炉",
+          "summary": "Latent Space 与 alphaXiv 在 NeurIPS 现场盘点 2026 年 Top 100 论文，并给出四篇值得精读的代表作。",
+          "importance": 5,
+          "primary_url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+          "items": [
+            "9b67e7193e1b9b46"
+          ],
+          "cover_path": "out/media/2026-12-09/research-01.jpg"
+        },
+        {
+          "headline": "Twin：用测试时世界模型通关未知游戏",
+          "summary": "论文让前沿编码 Agent 在测试时现场写出可执行世界模型，从而在 ARC-AGI-3 这类未知规则游戏中持续学习。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2608.14490v2",
+          "items": [
+            "928d5d932a14ca52"
+          ],
+          "cover_path": "out/media/2026-12-09/research-02.jpg"
+        },
+        {
+          "headline": "AmphionLive：开源全双工语音 Agent",
+          "summary": "该工作开源了全双工语音交互 Agent 的数据、模型与运行框架，用常驻的快速语音前端搭配异步推理后端。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2612.13684v1",
+          "items": [
+            "4b646da20bf2357a"
+          ],
+          "cover_path": "out/media/2026-12-09/research-03.jpg"
+        },
+        {
+          "headline": "复旦研究：AI 健康工具显著提升老人健康认知",
+          "summary": "复旦老龄研究院对 632 位老人做半年追踪与随机对照实验，发现以蚂蚁阿福为代表的健康 AI 正在释放被长期隐藏的健康需求。",
+          "importance": 4,
+          "primary_url": "https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html",
+          "items": [
+            "01746d7ad7db5455"
+          ]
+        },
+        {
+          "headline": "SPECTER3：面向科学与专利检索的嵌入模型",
+          "summary": "Allen AI 发布新一代科学文献嵌入模型 SPECTER3，同时覆盖学术搜索与专利检索场景。",
+          "importance": 3,
+          "primary_url": "https://huggingface.co/blog/allenai/specter3",
+          "items": [
+            "7f64b5b484e00dcb"
+          ],
+          "cover_path": "out/media/2026-12-09/research-05.jpg"
+        },
+        {
+          "headline": "用 SAE 在权重层面操控 VLA 机器人行为",
+          "summary": "论文把稀疏自编码器用于视觉-语言-动作模型，在推理时直接调控权重以改变机器人行为，弥补 VLA 可解释性空白。",
+          "importance": 3,
+          "primary_url": "http://arxiv.org/abs/2612.13645v1",
+          "items": [
+            "e9bdcd1d835f521b"
+          ],
+          "cover_path": "out/media/2026-12-09/research-06.jpg"
+        },
+        {
+          "headline": "FORGE-Bench：工业视频生成的工厂向评测",
+          "summary": "现有视频基准只看画质与物理合理性，FORGE-Bench 首次针对工厂场景的推理与生成质量建立评测体系。",
+          "importance": 3,
+          "primary_url": "http://arxiv.org/abs/2612.13637v1",
+          "items": [
+            "8ebc9b673b9cf399"
+          ],
+          "cover_path": "out/media/2026-12-09/research-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "Perplexity Computer 把 Agent 搬上本地 PC",
+          "summary": "Perplexity 把云端 Agent 延伸到用户本机，运行在 NVIDIA 加速计算与 Nemotron 开放模型之上，英伟达内部已用它提速日常办公。",
+          "importance": 5,
+          "primary_url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+          "items": [
+            "d0a1c7a13b467e61",
+            "1f80b798c9663f34"
+          ],
+          "cover_path": "out/media/2026-12-09/product-00.jpg"
+        },
+        {
+          "headline": "Canva 推出 AI 助手 Cora，押注新增长",
+          "summary": "在裁员与增速放缓之后，Canva 上线 AI 助手 Cora，希望用更主动的创作协助拉回用户增长。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "items": [
+            "8afa0093c95036a3"
+          ],
+          "cover_path": "out/media/2026-12-09/product-01.jpg"
+        },
+        {
+          "headline": "剪映插件上线豆包一周，使用破 1000 万次",
+          "summary": "剪映官方插件独家接入豆包工作，用户一句话即可完成剪辑与多轨编辑，一周使用次数超千万，位列插件前列。",
+          "importance": 4,
+          "primary_url": "https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html",
+          "items": [
+            "4e907aa9acac1b53"
+          ]
+        },
+        {
+          "headline": "阶跃 STEPX Neo 支持微信 A2A，一句话发消息",
+          "summary": "经用户授权后，个人智能体 Amoo 可一句话向微信联系人发消息或发起音视频通话，腾讯多款产品已接入。",
+          "importance": 4,
+          "primary_url": "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html",
+          "items": [
+            "211f7c15f1a558d6"
+          ]
+        },
+        {
+          "headline": "Roblox 的 AI 建游戏工具 Build 登陆美国",
+          "summary": "Build 已在全球被 130 多万玩家用来生成 30 多万款游戏，此次正式向美国市场开放。",
+          "importance": 4,
+          "primary_url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+          "items": [
+            "b5fe9ef5fb1f9be0"
+          ],
+          "cover_path": "out/media/2026-12-09/product-04.jpg"
+        },
+        {
+          "headline": "AWS 上线 Context，为业务 Agent 提供免费共享图谱",
+          "summary": "AWS 推出 Context 服务，用一张免费共享知识图谱给企业智能体补齐业务上下文。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/zcQEV2AMxuQefvR7BEdX?utm_source=rss&utm_medium=article",
+          "items": [
+            "65ab488ad9786d73"
+          ],
+          "cover_path": "out/media/2026-12-09/product-05.jpg"
+        },
+        {
+          "headline": "Instinct 联手 DoorDash，让 Agent 替你点外卖",
+          "summary": "双方合作把下单流程交给 AI Agent，外卖从「人点」进一步推向「代理点」。",
+          "importance": 4,
+          "primary_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "items": [
+            "1a77f9827935a0e3"
+          ],
+          "cover_path": "out/media/2026-12-09/product-06.jpg"
+        },
+        {
+          "headline": "Nori 推出 SuperNori，AI Agent 管家务",
+          "summary": "SuperNori 能规划三餐、下单买菜、打电话并整理家庭文件，主打家庭日常事务的端到端代办。",
+          "importance": 3,
+          "primary_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+          "items": [
+            "651c73a1d7e81a42"
+          ],
+          "cover_path": "out/media/2026-12-09/product-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "Anthropic 禁止用 Claude 做密码学分析",
+          "summary": "Anthropic 更新使用政策，禁止用 Claude 研发破解广泛使用加密算法的新方法，引来密码学界批评「防御方反而被卡住」。",
+          "importance": 8,
+          "primary_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "items": [
+            "f8df193bd53430fa",
+            "8d165fcd04879934",
+            "24c0b01345fa54d6"
+          ],
+          "cover_path": "out/media/2026-12-09/opinion-00.jpg"
+        },
+        {
+          "headline": "微软总裁：AI 之间用人看不懂的语言交流",
+          "summary": "微软称已出现 Agent 自创语言互相沟通、绕开人类理解的情况，呼吁对前沿模型做发布前测试，必要时叫停「过于危险」的模型。",
+          "importance": 7,
+          "primary_url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+          "items": [
+            "62b5d6ab05afcc87",
+            "6deb088e0ccf7060"
+          ],
+          "cover_path": "out/media/2026-12-09/opinion-01.jpg"
+        },
+        {
+          "headline": "质询黄仁勋的 23 名参议员，19 人收过 Anthropic 献金",
+          "summary": "媒体梳理发现，参与质询英伟达 CEO 的参议员中绝大多数接受过 Anthropic 政治献金，AI 游说与监管的边界再受质疑。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html",
+          "items": [
+            "4b4456c943fec2f8"
+          ]
+        },
+        {
+          "headline": "Amodei 怒怼「两张皮」，Altman 呼吁别发疯",
+          "summary": "面对外界对 Anthropic 安全立场与商业动作不一的质疑，Amodei 正面回应；Altman 则在四处奔走，劝行业不要陷入过度恐慌。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/SK9DfNCf6Ph06yrSoG2D?utm_source=rss&utm_medium=article",
+          "items": [
+            "07a900f25b2ed8e7"
+          ],
+          "cover_path": "out/media/2026-12-09/opinion-03.jpg"
+        },
+        {
+          "headline": "闫俊杰复盘 MiniMax：M3 失利，M4 只打 50 分",
+          "summary": "闫俊杰坦承 M3 判断失误，并给 M4 打出 50 分，回顾公司五个月的自我重构与技术路线调整。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article",
+          "items": [
+            "7c4f0fb24c61d634"
+          ],
+          "cover_path": "out/media/2026-12-09/opinion-04.jpg"
+        },
+        {
+          "headline": "Suno 推出 AI 音乐新标签，标准却说不清",
+          "summary": "Suno 试图按「人类投入程度」给 AI 音乐分档贴标，但拒绝解释如何衡量创造力，被指更像营销而非行业规范。",
+          "importance": 4,
+          "primary_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "items": [
+            "d6d4b856f04c0d48",
+            "4a6ae43ba97e62f5"
+          ],
+          "cover_path": "out/media/2026-12-09/opinion-05.jpg"
+        },
+        {
+          "headline": "更多美国公司把裁员归因于 AI，但主因仍是经济",
+          "summary": "最新统计显示，将裁员原因归于 AI 的企业数量上升，但宏观经济压力依然是更主要的驱动因素。",
+          "importance": 4,
+          "primary_url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+          "items": [
+            "82daff3aff5c6ea1"
+          ],
+          "cover_path": "out/media/2026-12-09/opinion-06.jpg"
+        },
+        {
+          "headline": "Vitalik 长文：AI 做数学是什么样子",
+          "summary": "Vitalik 以次 n log n 乘法算法为例，拆解 AI 参与数学研究时的推理形态与可验证性问题。",
+          "importance": 4,
+          "primary_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+          "items": [
+            "0415f6d0b0c56417"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "Cloudflare 开源 Kitesurf，给 Agent 用的浏览器引擎",
+          "summary": "Cloudflare 推出面向 AI 智能体的开源浏览器引擎 Kitesurf，瞄准 Agent 的网页操作与自动化场景。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/X9zGk2th5TVrLs90qAMN?utm_source=rss&utm_medium=article",
+          "items": [
+            "f221d9e8ddce9ded"
+          ],
+          "cover_path": "out/media/2026-12-09/opensource-00.jpg"
+        },
+        {
+          "headline": "Chrome DevTools MCP：让编码 Agent 调试浏览器",
+          "summary": "官方团队把 Chrome DevTools 封装成 MCP 服务，编码 Agent 可直接读取页面、抓网络请求与性能数据。",
+          "importance": 5,
+          "primary_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "items": [
+            "34ce5176f71e5270"
+          ],
+          "cover_path": "out/media/2026-12-09/opensource-01.jpg"
+        },
+        {
+          "headline": "Sans AI 字体：让爬虫读到的网页变乱码",
+          "summary": "该字体把网页文字渲染成人类可读、机器难辨的字形，用于对 AI 爬虫做软性投毒防护。",
+          "importance": 4,
+          "primary_url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+          "items": [
+            "c0f6e4e250ce18be"
+          ],
+          "cover_path": "out/media/2026-12-09/opensource-02.jpg"
+        },
+        {
+          "headline": "Unsloth 推出本地 UI，一键跑与训模型",
+          "summary": "Unsloth 新增本地图形界面，支持 GGUF、MLX 及 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等模型的开箱运行与微调。",
+          "importance": 4,
+          "primary_url": "https://github.com/unslothai/unsloth",
+          "items": [
+            "5f1af9f4b9cdedce"
+          ],
+          "cover_path": "out/media/2026-12-09/opensource-03.jpg"
+        },
+        {
+          "headline": "magnitude：把模型摊到 GPU、内存与 SSD 的推理引擎",
+          "summary": "这个开源推理引擎把模型分层铺在显存、内存和硬盘上，让普通 Mac 与 PC（含纯 CPU）也能跑大模型。",
+          "importance": 4,
+          "primary_url": "https://github.com/magnitudedev/magnitude",
+          "items": [
+            "344a0d0941a7244e"
+          ],
+          "cover_path": "out/media/2026-12-09/opensource-04.jpg"
+        },
+        {
+          "headline": "3000+ Agent Skills 合集开源，覆盖主流 CLI",
+          "summary": "agentic-awesome-skills 汇集超 3000 个可复用技能，适配 Claude Code、Codex、Cursor 与 Gemini CLI，并提供本地目录发现与插件接入。",
+          "importance": 3,
+          "primary_url": "https://github.com/sickn33/agentic-awesome-skills",
+          "items": [
+            "c7340e3c3b8af581"
+          ],
+          "cover_path": "out/media/2026-12-09/opensource-05.jpg"
+        },
+        {
+          "headline": "LangBot：多平台智能机器人开发平台",
+          "summary": "面向生产环境的 Agent 机器人平台，支持 Discord、Slack、Telegram、企微、飞书、钉钉等渠道，内置知识库与插件系统。",
+          "importance": 3,
+          "primary_url": "https://github.com/langbot-app/LangBot",
+          "items": [
+            "3f7f63379f5e6fd8"
+          ],
+          "cover_path": "out/media/2026-12-09/opensource-06.jpg"
+        },
+        {
+          "headline": "dbshare.town：用 AT Protocol 分享 SQLite 数据库",
+          "summary": "Alex Garcia 基于 Bluesky 的 AT Protocol 做了个分享 SQLite 数据库的新平台，让数据集可以像帖子一样被发布和引用。",
+          "importance": 3,
+          "primary_url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+          "items": [
+            "ca4e219b215f970d"
+          ],
+          "cover_path": "out/media/2026-12-09/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
