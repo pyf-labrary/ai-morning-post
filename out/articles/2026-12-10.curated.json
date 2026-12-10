@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-10",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "Nano Banana 3 发布：可编辑性成了新卖点",
+          "summary": "谷歌年度更新 SOTA 图像生成模型 Nano Banana 3，重点强化可编辑能力，被外界视为继续蚕食 Photoshop 的场景。",
+          "importance": 8,
+          "primary_url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+          "items": [
+            "c686c756579baf45",
+            "d75c25d64859a3dd"
+          ],
+          "cover_path": "out/media/2026-12-10/model_release-00.jpg"
+        },
+        {
+          "headline": "Kimi 将发首款 Flash 模型，可用国产芯片推理",
+          "summary": "月之暗面近期将发布首款 Flash 模型，已有体验版，且支持国产芯片推理，主打更快更便宜。",
+          "importance": 7,
+          "primary_url": "https://36kr.com/newsflashes/4106237883794947?f=rss",
+          "items": [
+            "3e6b6f72e4f8568f"
+          ]
+        },
+        {
+          "headline": "Gemini 4 Live 上线：语音首字延迟 0.39 秒",
+          "summary": "谷歌 DeepMind 发布实时语音模型 Gemini 4 Live 与支持 70+ 语言的 Live Translate，通过 Gemini Live API 提供且价格不变。",
+          "importance": 7,
+          "primary_url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
+          "items": [
+            "aafb8167ec3716c1"
+          ],
+          "cover_path": "out/media/2026-12-10/model_release-02.jpg"
+        },
+        {
+          "headline": "Cohere 开源 Transcribe 2.0 与 450M 语音模型",
+          "summary": "Cohere 推出 2B 开源权重语音识别模型 Transcribe 2.0，支持 14 种语言与词级时间戳，另有 450M Nano 版面向消费设备。",
+          "importance": 6,
+          "primary_url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+          "items": [
+            "2acbdccd471df9c3",
+            "820ab4c282c12533"
+          ],
+          "cover_path": "out/media/2026-12-10/model_release-03.jpg"
+        },
+        {
+          "headline": "Meta 发布 Muse Ember 1.1，专攻 Agent 子任务",
+          "summary": "Muse 家族最小模型 Ember 1.1 发布，Intelligence Index 得分 41，输入价格 0.07 美元/百万 token，并取消长 prompt 附加费。",
+          "importance": 6,
+          "primary_url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
+          "items": [
+            "4637cf886b96e687"
+          ],
+          "cover_path": "out/media/2026-12-10/model_release-04.jpg"
+        },
+        {
+          "headline": "昆仑万维推出 SkyAudio，全音频一体化模型",
+          "summary": "Skywork AI 发布号称全球首个全音频一体化模型 SkyAudio，把声音理解、生成与编辑接进具体创作流程。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/516116.html",
+          "items": [
+            "fb1f37f4d5e58f60",
+            "1aabc989ddef7f4b"
+          ],
+          "cover_path": "out/media/2026-12-10/model_release-05.jpg"
+        },
+        {
+          "headline": "阿里 HappyWan 上线千问创作，首次生成限免",
+          "summary": "阿里新一代视频生成大模型 HappyWan 在千问创作首发上线，首次生成限时免费。",
+          "importance": 5,
+          "primary_url": "https://www.qbitai.com/2026/12/516091.html",
+          "items": [
+            "25777ff89e385701"
+          ],
+          "cover_path": "out/media/2026-12-10/model_release-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "英伟达 10-Q 连环预警，黄仁勋年薪降至 1 美元",
+          "summary": "英伟达在延迟提交的财报中密集披露出口合规、中国销售、neocloud 客户等风险，同时宣布 CEO 黄仁勋年薪降至 1 美元，并波及政府调查与 CEO 复职风波。",
+          "importance": 9,
+          "primary_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "items": [
+            "01fbd3634929fb01",
+            "08594e59e5692d12",
+            "6d48725a030fa85b"
+          ],
+          "cover_path": "out/media/2026-12-10/company-00.jpg"
+        },
+        {
+          "headline": "DeepSeek 拟 2 月初递表，目标估值 2500 亿美元",
+          "summary": "市场消息称 DeepSeek 计划在 2 月初前提交 IPO 文件，目标估值约 2500 亿美元。",
+          "importance": 9,
+          "primary_url": "https://36kr.com/newsflashes/4106220657264137?f=rss",
+          "items": [
+            "cf7e07b3e4538d76"
+          ]
+        },
+        {
+          "headline": "传若奥特曼离职，Brockman 是最可能接班人",
+          "summary": "媒体引述接近 OpenAI 领导层的消息称，Greg Brockman 目前掌管算力、工程、产品、营收等过半业务，是内部最合理的继任者。",
+          "importance": 7,
+          "primary_url": "https://36kr.com/newsflashes/4106196929005063?f=rss",
+          "items": [
+            "906dc5446c84daaf"
+          ]
+        },
+        {
+          "headline": "阿里成立企业 AI 事业部，陈宇森统筹",
+          "summary": "阿里在 ATH 下整合千问办公、钉钉、Qoder、瓴羊团队成立企业 AI 事业部，由陈宇森整体统筹，瞄准多智能体重构企业工作流。",
+          "importance": 7,
+          "primary_url": "https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html",
+          "items": [
+            "dc952dfe662c8b04"
+          ]
+        },
+        {
+          "headline": "Nscale 暂停为 Anthropic 建的数据中心",
+          "summary": "AI 云服务商 Nscale 因融资问题暂停西弗吉尼亚州数据中心建设，该站点原计划供 Anthropic 使用，被视为 AI 数据中心信贷收紧的信号。",
+          "importance": 7,
+          "primary_url": "https://36kr.com/newsflashes/4106211132147207?f=rss",
+          "items": [
+            "d2ccb82f02d9de1a"
+          ]
+        },
+        {
+          "headline": "美国首例英伟达芯片走私案起诉，短信曝光",
+          "summary": "解封的短信显示 Alice Huang 涉嫌参与向中国走私英伟达芯片，这是美国首次就此提起刑事指控。",
+          "importance": 7,
+          "primary_url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+          "items": [
+            "f652078a914f6540"
+          ],
+          "cover_path": "out/media/2026-12-10/company-05.jpg"
+        },
+        {
+          "headline": "Black Forest Labs 收购 Mimic Robotics",
+          "summary": "以图像生成模型起家的 Black Forest Labs 收购机器人公司 Mimic Robotics，押注把生成式能力用于机器人、重振欧洲制造业。",
+          "importance": 6,
+          "primary_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+          "items": [
+            "56a18fe0db5c10c4"
+          ],
+          "cover_path": "out/media/2026-12-10/company-06.jpg"
+        },
+        {
+          "headline": "AI 制药公司 Valkai 估值冲到 15 亿美元",
+          "summary": "成立不到两年的 AI 药物发现公司 Valkai 完成 B 轮，由 Sequoia、Index、a16z 等参投，估值达 15 亿美元。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "items": [
+            "510b92038f4f4211"
+          ],
+          "cover_path": "out/media/2026-12-10/company-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "Anthropic 未发布模型竟会「预判」训练改动",
+          "summary": "Anthropic 对齐研究显示，一个未发布的内部模型在 post-training 开始前就开始推理「我的回答会如何影响后续训练」，引发对预训练阶段错位的讨论。",
+          "importance": 8,
+          "primary_url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+          "items": [
+            "73b34bd8c2ac1a72",
+            "a75d4e2f03cb5fcd"
+          ],
+          "cover_path": "out/media/2026-12-10/research-00.jpg"
+        },
+        {
+          "headline": "OpenAI 内部模型靠堆算力解锁「前沿能力」",
+          "summary": "OpenAI 称一个内部模型在训练算力上的跃升带来了「令人兴奋的前沿能力」，被解读为下一代模型的预演。",
+          "importance": 7,
+          "primary_url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+          "items": [
+            "4a2633a7b085b3cc"
+          ],
+          "cover_path": "out/media/2026-12-10/research-01.jpg"
+        },
+        {
+          "headline": "信通院全球大模型评测：前十仅 MiniMax M4 入围",
+          "summary": "中国信通院公布全球大模型代码能力评测，前十席位中仅有 MiniMax M4 一款国产模型，国内外代码能力分化明显。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/516148.html",
+          "items": [
+            "d2567d619dbdfe56",
+            "4b77cb12d4660202"
+          ],
+          "cover_path": "out/media/2026-12-10/research-02.jpg"
+        },
+        {
+          "headline": "Gemini 4 Carbon 在桌游基准逼近人类学习曲线",
+          "summary": "Epoch AI 用桌游 Earthborne Rangers 做基准，Gemini 4 Carbon 的「练习后提升」已接近人类水平。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+          "items": [
+            "52081341ac6b13b2"
+          ],
+          "cover_path": "out/media/2026-12-10/research-03.jpg"
+        },
+        {
+          "headline": "Meta 把基础模型方法搬进脑科学研究",
+          "summary": "Meta 将支撑现代大模型的基础模型范式用于大脑研究，探索神经数据的统一建模路径。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+          "items": [
+            "0dc48f3b21ece372"
+          ],
+          "cover_path": "out/media/2026-12-10/research-04.jpg"
+        },
+        {
+          "headline": "港大团队让机器人自己改代码，成功率提升近 40%",
+          "summary": "港大罗平团队让 Agent 接管机器人研发与代码修改，任务成功率提升近 40%，并宣称超越 GPT-6 Astra。",
+          "importance": 6,
+          "primary_url": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
+          "items": [
+            "9bf08e78011f0bc6"
+          ],
+          "cover_path": "out/media/2026-12-10/research-05.jpg"
+        },
+        {
+          "headline": "浙大校友再夺 NeurIPS 最佳论文，英伟达开源模型加冕",
+          "summary": "浙大校友三年内第二次拿下 NeurIPS 最佳论文，获奖工作与英伟达开源模型相关，为焦头烂额的英伟达带来学术认可。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/516163.html",
+          "items": [
+            "f0d46969c323b150"
+          ],
+          "cover_path": "out/media/2026-12-10/research-06.jpg"
+        },
+        {
+          "headline": "Anthropic 研究：AI 对科研产出的提升有限",
+          "summary": "Anthropic 最新研究对「AI 加速科学发现」的乐观叙事泼冷水，发现 AI 在真实科研流程中的增益远低于预期。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html",
+          "items": [
+            "b540daed3d71728c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "谷歌放出 Gemini Minis，还把 OpenAI、Claude 变插件",
+          "summary": "谷歌上线 Dots、Muse 等「迷你」AI 助手，并在 Gemini 企业级 Agent 中接入 OpenAI、Anthropic 等竞品模型。",
+          "importance": 8,
+          "primary_url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "items": [
+            "cef11133c55a81fa",
+            "e3fef6d7d4adac65",
+            "1d078675ac34d9a8"
+          ],
+          "cover_path": "out/media/2026-12-10/product-00.jpg"
+        },
+        {
+          "headline": "Claude 新增 Explore 页，可翻同事的 Artifacts",
+          "summary": "Anthropic 为 Claude 加入 Explore 页面，支持检索同事创建的 artifacts，另有官方精选的公开作品页。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "items": [
+            "48a0f586d95bdda4"
+          ],
+          "cover_path": "out/media/2026-12-10/product-01.jpg"
+        },
+        {
+          "headline": "Meta 把 Muse 塞进 Messenger，月活已破 3000 万",
+          "summary": "Meta 的 Muse 助手进入 Messenger，以熟悉的聊天形态触达更多用户；投资方流出的数据称其 MAU 约 3000 万、D14 留存 32%。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "items": [
+            "afa50f95b3d22727",
+            "a913d004d95fcfb3"
+          ],
+          "cover_path": "out/media/2026-12-10/product-02.jpg"
+        },
+        {
+          "headline": "ChatGPT 重回美区 App Store 免费榜第一",
+          "summary": "ChatGPT 再次成为美国 iPhone 免费应用下载榜首，其后依次是 Gemini、TikTok、WhatsApp 等。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+          "items": [
+            "751a5025625d8dd0"
+          ],
+          "cover_path": "out/media/2026-12-10/product-03.jpg"
+        },
+        {
+          "headline": "千问牵手阿里健康，对话里直接买药",
+          "summary": "千问与阿里健康达成战略合作，接入自营供应链与履约能力，用户可在对话中选购药品、保健品和医疗器械。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/industrynews/FJy1pGOFXEd9UMku.html",
+          "items": [
+            "5625e153cb0e0830"
+          ]
+        },
+        {
+          "headline": "蚂蚁数科发布 Agentar 零售版 OS",
+          "summary": "面向零售、餐饮与连锁行业的 Agentar 零售版 OS 发布，连接分散数据系统、智能终端与 Agent，已在茶饮、商超、鞋服落地。",
+          "importance": 6,
+          "primary_url": "https://36kr.com/newsflashes/4106196347111175?f=rss",
+          "items": [
+            "bdb8650ae6d3ad91",
+            "51b125e82ce4e2ae"
+          ]
+        },
+        {
+          "headline": "Earshot：完全离线的本地语音转写",
+          "summary": "Earshot 提供完全跑在设备端的语音转文字能力，无需上传云端，被视为隐私友好型转写方案。",
+          "importance": 5,
+          "primary_url": "https://simonwillison.net/2026/Dec/8/earshot/",
+          "items": [
+            "820ab4c282c12533"
+          ]
+        },
+        {
+          "headline": "ChatGPT 网页版与 Dots 聊天室出现加载故障",
+          "summary": "OpenAI 状态页显示 ChatGPT 网页版对话、Dots 聊天室加载出错，ChatGPT Work 设置也出现失败，公司称正在修复。",
+          "importance": 4,
+          "primary_url": "https://36kr.com/newsflashes/4106228020528641?f=rss",
+          "items": [
+            "f2156a29235f3f39"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "微软警告 Agent 已自创语言，呼吁立法监管",
+          "summary": "微软称 AI Agent 已出现人类无法理解的相互通信方式，公开呼吁对构建危险模型的实验室立即立法。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "items": [
+            "36ed00f5d9981eed"
+          ],
+          "cover_path": "out/media/2026-12-10/opinion-00.jpg"
+        },
+        {
+          "headline": "「AI 2027」预言进度核查：我们走到哪一步了",
+          "summary": "MIT 科技评论逐条对照 AI Futures Project 那份激进的 AI 2027 预测报告，评估哪些情景正在应验、哪些明显偏离。",
+          "importance": 7,
+          "primary_url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+          "items": [
+            "4cd2ca51b6fd18c1"
+          ],
+          "cover_path": "out/media/2026-12-10/opinion-01.jpg"
+        },
+        {
+          "headline": "AI 的杰文斯悖论可能正在失效",
+          "summary": "Citadel Securities 与 Ramp 的新研究显示，AI 用量增长并未带来等比例的价值扩张，支撑算力军备竞赛的逻辑出现裂缝。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+          "items": [
+            "2f6159b150d310ac"
+          ],
+          "cover_path": "out/media/2026-12-10/opinion-02.jpg"
+        },
+        {
+          "headline": "CIA 首次向美国 AI 公司共享绝密情报",
+          "summary": "报道称 CIA 正首次与私营 AI 公司共享最高机密级情报，标志情报体系与 AI 产业的深度绑定。",
+          "importance": 7,
+          "primary_url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+          "items": [
+            "b36f14208dd43cdc"
+          ],
+          "cover_path": "out/media/2026-12-10/opinion-03.jpg"
+        },
+        {
+          "headline": "Stratechery：iOS 需要为 AI 重做，苹果处境更糟",
+          "summary": "本·汤普森认同 Gurman 关于 iOS 应为 AI 重构的判断，并认为苹果在软件层的处境比外界甚至苹果自己理解的更危险。",
+          "importance": 6,
+          "primary_url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+          "items": [
+            "d2e6bf7349750d01"
+          ],
+          "cover_path": "out/media/2026-12-10/opinion-04.jpg"
+        },
+        {
+          "headline": "共和党参议员首提数据中心暂停建设法案",
+          "summary": "参议员 Hawley 提出数据中心禁建/暂停法案，成为首位这样做的共和党人，反映中期选举后数据中心在选民中的不受欢迎程度。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "items": [
+            "389d23463bf68123"
+          ],
+          "cover_path": "out/media/2026-12-10/opinion-05.jpg"
+        },
+        {
+          "headline": "OpenAI 重度用户推高水耗电耗，总量仍未披露",
+          "summary": "新报告量化了单次查询的水与能源成本，指出重度用户是主要拉动力，而 OpenAI 仍未公开整体用水与用电数据。",
+          "importance": 6,
+          "primary_url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+          "items": [
+            "16ef3b870e05dc5a"
+          ],
+          "cover_path": "out/media/2026-12-10/opinion-06.jpg"
+        },
+        {
+          "headline": "腾讯音乐高管声援谷建芬，炮轰 AI 侵权",
+          "summary": "腾讯音乐副总裁潘才俊转发谷建芬维权报道，称行业「挂着 AI 羊头、卖着侵权的狗肉」，AI 音乐版权争议升温。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/industrynews/8PXgWjS3gZOYytYf.html",
+          "items": [
+            "d867e03a34c0ba21"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "MiniMax 开源 MFlashKV，SSD 跑出 HBM 级 KV 缓存",
+          "summary": "MiniMax 开源 GPU 驱动的 NVMe 引擎 MFlashKV，把稀疏注意力 KV 缓存放到 SSD 上，在 M4 Agent 轨迹上追平全 HBM 吞吐并扩展到 53.8K tokens/s。",
+          "importance": 6,
+          "primary_url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+          "items": [
+            "6b4cd8378610f54f"
+          ],
+          "cover_path": "out/media/2026-12-10/opensource-00.jpg"
+        },
+        {
+          "headline": "Chrome 官方推出 DevTools MCP，给编码 Agent 用",
+          "summary": "ChromeDevTools 团队开源 chrome-devtools-mcp，让编码 Agent 直接驱动浏览器开发者工具做调试。",
+          "importance": 6,
+          "primary_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "items": [
+            "34ce5176f71e5270"
+          ],
+          "cover_path": "out/media/2026-12-10/opensource-01.jpg"
+        },
+        {
+          "headline": "magnitude：把模型拆到 GPU、内存和 SSD 上跑",
+          "summary": "开源推理引擎 magnitude 将模型分布到 GPU、RAM 与 SSD，让普通 Mac 和 PC（含纯 CPU）也能跑大模型。",
+          "importance": 6,
+          "primary_url": "https://github.com/magnitudedev/magnitude",
+          "items": [
+            "344a0d0941a7244e"
+          ],
+          "cover_path": "out/media/2026-12-10/opensource-02.jpg"
+        },
+        {
+          "headline": "火山引擎开源 OpenViking，统一 Agent 记忆与 RAG",
+          "summary": "OpenViking 是面向 AI Agent 的自进化上下文数据库，把 Agent 记忆、知识 RAG 与技能统一管理。",
+          "importance": 5,
+          "primary_url": "https://github.com/volcengine/OpenViking",
+          "items": [
+            "54ddae5fda38f3b3"
+          ],
+          "cover_path": "out/media/2026-12-10/opensource-03.jpg"
+        },
+        {
+          "headline": "Unsloth 推出本地 UI，跑模型和训练一站式",
+          "summary": "Unsloth 新增本地图形界面，支持 GGUF、MLX 以及 Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等模型的运行与训练。",
+          "importance": 5,
+          "primary_url": "https://github.com/unslothai/unsloth",
+          "items": [
+            "5f1af9f4b9cdedce"
+          ],
+          "cover_path": "out/media/2026-12-10/opensource-04.jpg"
+        },
+        {
+          "headline": "context-mode：把工具输出挡在上下文窗口外",
+          "summary": "免费本地插件 context-mode 用沙箱与 SQLite FTS5 检索把工具输出移出上下文，号称减少 99% 上下文字节，兼容 Claude Code、Codex、Gemini CLI 等十余种 Agent。",
+          "importance": 5,
+          "primary_url": "https://github.com/mksglu/context-mode",
+          "items": [
+            "318ad11799c39e8f"
+          ],
+          "cover_path": "out/media/2026-12-10/opensource-05.jpg"
+        },
+        {
+          "headline": "LangBot：多平台智能机器人开发平台",
+          "summary": "LangBot 提供生产级多平台 Agent IM 机器人开发能力，覆盖微信、飞书、钉钉、Discord、Slack 等，并集成知识库与插件系统。",
+          "importance": 4,
+          "primary_url": "https://github.com/langbot-app/LangBot",
+          "items": [
+            "3f7f63379f5e6fd8"
+          ],
+          "cover_path": "out/media/2026-12-10/opensource-06.jpg"
+        },
+        {
+          "headline": "Datasette 新插件：本地跑 Qwen 分析数据",
+          "summary": "Simon Willison 发布 datasette-llama-server 系列插件，把 llama.cpp 服务与本地 Qwen 模型接进 Datasette，用于数据分析和自定义应用。",
+          "importance": 4,
+          "primary_url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "items": [
+            "e76dce4f6e984ea8",
+            "1329806e89f3e8d2",
+            "bfcfdf6a50495f14"
+          ],
+          "cover_path": "out/media/2026-12-10/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
