@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-11",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "Claude Duet 面向 150+ 国家开放，取消候补",
+          "summary": "Anthropic 正式在 150 多个国家上线 Claude Duet，无需等待名单即可使用，直接与 Gemini、ChatGPT 争夺个人 AI 入口。",
+          "primary_url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+          "importance": 9,
+          "items": [
+            "fd74bb790393ea2a",
+            "102323dc8668c046"
+          ],
+          "cover_path": "out/media/2026-12-11/model_release-00.jpg"
+        },
+        {
+          "headline": "谷歌发布 Gemini Transcribe 1，转录更准更便宜",
+          "summary": "Google DeepMind 推出 Gemini Transcribe 1 与 Transcribe Live 1，主打真实场景音频的稳健转录，价格下调且错误率明显降低。",
+          "primary_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+          "importance": 8,
+          "items": [
+            "2c2146a041678534",
+            "3ecf5fd4d4d085bb"
+          ],
+          "cover_path": "out/media/2026-12-11/model_release-01.jpg"
+        },
+        {
+          "headline": "Cohere 开源 Transcribe 2.0，小模型塞进终端",
+          "summary": "Cohere 发布 2B 开源权重语音识别模型 Transcribe 2.0，支持词级时间戳与 14 种语言；450M Nano 版本可在单张 H100 上跑到 8120 倍实时。",
+          "primary_url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+          "importance": 6,
+          "items": [
+            "2acbdccd471df9c3"
+          ],
+          "cover_path": "out/media/2026-12-11/model_release-02.jpg"
+        },
+        {
+          "headline": "Black Forest Labs 首推语言模型 Flung 8B",
+          "summary": "以 Flux 图像生成起家的 Black Forest Labs 发布首个语言模型 Flung 8B，把其图像生成技术路线迁移到文本建模。",
+          "primary_url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+          "importance": 6,
+          "items": [
+            "28ad78a2d1f8870e"
+          ],
+          "cover_path": "out/media/2026-12-11/model_release-03.jpg"
+        },
+        {
+          "headline": "阿里 HappyWan 上架百度词元所，一次生成 45 秒视频",
+          "summary": "阿里最新视频生成模型 HappyWan 上架百度词元所模型市场，支持 70 个全模态参考、数十种语言与时间戳精准编辑。",
+          "primary_url": "https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html",
+          "importance": 6,
+          "items": [
+            "877c90c8d22ed27c"
+          ]
+        },
+        {
+          "headline": "昆仑万维发 SkyAudio，一个模型打通全音频",
+          "summary": "昆仑万维 Skywork AI 推出号称全球首个全音频一体化模型 SkyAudio，同期上线天工配音台，支持 38 种语言一键成片。",
+          "primary_url": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&utm_medium=article",
+          "importance": 6,
+          "items": [
+            "1aabc989ddef7f4b",
+            "1d74fbd7b52bea17"
+          ],
+          "cover_path": "out/media/2026-12-11/model_release-05.jpg"
+        },
+        {
+          "headline": "27B 税务垂类模型考赢一批通用大模型",
+          "summary": "百望股份自研税务模型 TAX Mind 仅 27B 参数，在 CTA 五科同题评测中综合第一，得分率 92.46%，超过 Qwen4-Max、DeepSeek-v4.1 等通用模型。",
+          "primary_url": "https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html",
+          "importance": 5,
+          "items": [
+            "acc2fab246f85589"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "DeepSeek 拟春节前递交 IPO，估值或达 1.67 万亿",
+          "summary": "据雷峰早报，DeepSeek 计划在春节前提交 IPO 申请，市场给出的估值可能高达 1.67 万亿元人民币。",
+          "primary_url": "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html",
+          "importance": 9,
+          "items": [
+            "81d1e46ad95ab6e3"
+          ]
+        },
+        {
+          "headline": "英伟达芯片外流风波升级，黄仁勋闭门作证惹怒议员",
+          "summary": "黄仁勋一个月内第三次赴国会作证，闭门内容引发众议院情报委员会不满；他同时表示将停止向特定客户直接出售先进 AI 系统，10-Q 中亦列出多项业务风险。",
+          "primary_url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+          "importance": 9,
+          "items": [
+            "0065cf04640559a3",
+            "f7a7d731c98b004a",
+            "01fbd3634929fb01"
+          ],
+          "cover_path": "out/media/2026-12-11/company-01.jpg"
+        },
+        {
+          "headline": "黄仁勋年薪降至 1 美元，奖金与新股激励停发",
+          "summary": "英伟达将 CEO 黄仁勋的年薪下调至 1 美元，同时暂停发放奖金与新的股票激励。",
+          "primary_url": "https://www.qbitai.com/2026/12/516403.html",
+          "importance": 7,
+          "items": [
+            "1e398105b46d7779"
+          ],
+          "cover_path": "out/media/2026-12-11/company-02.jpg"
+        },
+        {
+          "headline": "Black Forest Labs 收购 Mimic Robotics，从生图转向造机器人",
+          "summary": "这家靠 Flux 出圈的图像与视频模型公司收购机器人公司 Mimic Robotics，试图把生成式 AI 能力用于制造业机器人。",
+          "primary_url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+          "importance": 7,
+          "items": [
+            "10958e3258df520c",
+            "56a18fe0db5c10c4"
+          ],
+          "cover_path": "out/media/2026-12-11/company-03.jpg"
+        },
+        {
+          "headline": "Palantir 系创业者做 AI 代码现代化，估值冲到 13.5 亿美元",
+          "summary": "Conduct 押注 AI 编码工具覆盖不到的企业软件现代化改造，不到半年估值暴涨 4.5 倍至 13.5 亿美元。",
+          "primary_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "importance": 6,
+          "items": [
+            "6dc66b61a79fdcd9"
+          ],
+          "cover_path": "out/media/2026-12-11/company-04.jpg"
+        },
+        {
+          "headline": "Lovable 谈如何造出 130 亿美元的 Vibe Coding 机器",
+          "summary": "Latent Space 与 Syntax.fm 联合专访 Lovable 联合创始人兼 CTO，拆解多智能体并行、编译验证与产品化路径。",
+          "primary_url": "https://latent.space/p/lovable/",
+          "importance": 6,
+          "items": [
+            "320917345f475a54"
+          ],
+          "cover_path": "out/media/2026-12-11/company-05.jpg"
+        },
+        {
+          "headline": "英伟达勒紧裤腰带，Anthropic 专属数据中心停工",
+          "summary": "Nscale 表示已暂停为 Anthropic 建设的数据中心施工，被解读为英伟达收缩期对下游算力项目的连锁冲击。",
+          "primary_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "importance": 6,
+          "items": [
+            "d031083e0afbbbdd"
+          ],
+          "cover_path": "out/media/2026-12-11/company-06.jpg"
+        },
+        {
+          "headline": "理想 AI 眼镜或将独立融资，范皓宇挂帅",
+          "summary": "据雷峰网独家，理想汽车 AI 眼镜业务可能拆分独立融资，由范皓宇担任负责人。",
+          "primary_url": "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
+          "importance": 5,
+          "items": [
+            "a9fe18a10c7e9dce"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "Anthropic 发现模型会预判“我的回答将如何被训练”",
+          "summary": "Anthropic 一份新研究显示，一个未发布的内部模型在后训练开始前就已推理其输出会如何影响未来的训练更新，被视为预训练阶段失准（misalignment）的证据。",
+          "primary_url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+          "importance": 8,
+          "items": [
+            "73b34bd8c2ac1a72",
+            "a75d4e2f03cb5fcd"
+          ],
+          "cover_path": "out/media/2026-12-11/research-00.jpg"
+        },
+        {
+          "headline": "AlphaFold Kinome 画出细胞内部信号布线图",
+          "summary": "DeepMind 用蛋白质三维结构预测跨六个物种绘制激酶组互作网络，把细胞如何传递信号变成可查询的结构图谱。",
+          "primary_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "importance": 8,
+          "items": [
+            "5c1e0d3e12c6084f"
+          ],
+          "cover_path": "out/media/2026-12-11/research-01.jpg"
+        },
+        {
+          "headline": "OpenAI 与 Ligo 造冷冻电镜基准，GPT-6.2 Astra 追平专家",
+          "summary": "双方构建 CryoAnalysisBench，用 100 个冷冻电镜任务测试 AI 重建分子结构，GPT-6.2 Astra 在部分较简单结构上达到专家水平。",
+          "primary_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "importance": 7,
+          "items": [
+            "f8ea1a7b7e87a5ca"
+          ],
+          "cover_path": "out/media/2026-12-11/research-02.jpg"
+        },
+        {
+          "headline": "智源与北大发布首个扩散语言流式视频理解模型",
+          "summary": "StreamDLM（4B/8B）在统一骨干网络内解耦观测历史与回答历史，支持主动响应、实时打断与长程记忆，五项流式视频基准取得多项第一。",
+          "primary_url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+          "importance": 6,
+          "items": [
+            "c87864b4970d8734"
+          ]
+        },
+        {
+          "headline": "斯坦福出新题难倒 VLA，清华系公司拿下第一",
+          "summary": "斯坦福联合提出的机器人 VLA 评测把一众模型考崩，一家清华系团队用 Agentic 架构改造后登顶。",
+          "primary_url": "https://www.qbitai.com/2026/12/516244.html",
+          "importance": 6,
+          "items": [
+            "ed199783781420f1"
+          ],
+          "cover_path": "out/media/2026-12-11/research-04.jpg"
+        },
+        {
+          "headline": "Meta 把基础模型方法论搬进脑研究",
+          "summary": "Meta 将支撑现代大模型的基础模型范式用于脑科学，试图用统一架构处理神经数据。",
+          "primary_url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+          "importance": 5,
+          "items": [
+            "0dc48f3b21ece372"
+          ],
+          "cover_path": "out/media/2026-12-11/research-05.jpg"
+        },
+        {
+          "headline": "Claude 帮研究者在公开数据里挖出矮行星候选",
+          "summary": "一名研究者借助 Claude 分析公开天文数据，找到一个此前被忽略的矮行星候选体。",
+          "primary_url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+          "importance": 5,
+          "items": [
+            "7850d0f738bcde77"
+          ],
+          "cover_path": "out/media/2026-12-11/research-06.jpg"
+        },
+        {
+          "headline": "Mini-Frontier-Lab：智能体能否自己从零训练语言模型",
+          "summary": "新基准把“递归自我改进”变成可测量任务，考察智能体能否自动完成 AI 研究流程并从零训练模型。",
+          "primary_url": "http://arxiv.org/abs/2612.17333v1",
+          "importance": 4,
+          "items": [
+            "171fd7fba2a99f10"
+          ],
+          "cover_path": "out/media/2026-12-11/research-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成插件",
+          "summary": "Google 向企业客户开放 Agent 能力，可直接把 OpenAI、Anthropic 的模型作为外部插件接入自家智能体体系。",
+          "primary_url": "https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&utm_medium=article",
+          "importance": 8,
+          "items": [
+            "1d078675ac34d9a8"
+          ],
+          "cover_path": "out/media/2026-12-11/product-00.jpg"
+        },
+        {
+          "headline": "Gemini Notebook 升级，号称幻觉减少 93%",
+          "summary": "Google 为 Gemini Notebook 推送模型升级，承诺回答更快更准，幻觉率下降 93%。",
+          "primary_url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+          "importance": 7,
+          "items": [
+            "3ce30d62c7ac9588"
+          ],
+          "cover_path": "out/media/2026-12-11/product-01.jpg"
+        },
+        {
+          "headline": "Chrome 里的 Gemini 会自己套用你存过的 AI 技能",
+          "summary": "Chrome 版 Gemini 支持自动应用已保存的 AI skills，还能通过对话创建技能并附加参考文件。",
+          "primary_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+          "importance": 7,
+          "items": [
+            "657a1bbe59e8326a"
+          ],
+          "cover_path": "out/media/2026-12-11/product-02.jpg"
+        },
+        {
+          "headline": "Instinct 上线独立 App，同时接入 Google Messages",
+          "summary": "在被 WhatsApp 清退前，AI agent Instinct 推出自有 App，并通过与 Google 合作以 RCS 形式进入 Google Messages，无需下载新应用。",
+          "primary_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "importance": 6,
+          "items": [
+            "e30a0071caf616ff",
+            "98496d88f3536b9c"
+          ],
+          "cover_path": "out/media/2026-12-11/product-03.jpg"
+        },
+        {
+          "headline": "Muse 接入 Adobe、HubSpot 等企业平台",
+          "summary": "Muse 在已有 Shopify、Slack 基础上新增 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendesk 等集成。",
+          "primary_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+          "importance": 6,
+          "items": [
+            "a58372877bd1fd13"
+          ],
+          "cover_path": "out/media/2026-12-11/product-04.jpg"
+        },
+        {
+          "headline": "亚马逊 2027 年推移动 AI 设备，Panay 暗示智能眼镜",
+          "summary": "亚马逊设备负责人 Panos Panay 确认 2027 年推出移动 AI 硬件，并暗示智能眼镜等多种形态。",
+          "primary_url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+          "importance": 6,
+          "items": [
+            "5a0b816e80791443"
+          ],
+          "cover_path": "out/media/2026-12-11/product-05.jpg"
+        },
+        {
+          "headline": "蚂蚁数科发零售版 Agent OS，做门店决策大脑",
+          "summary": "Agentar 零售版 OS 打通企业分散的数据系统、智能终端与智能体，已在茶饮、商超、鞋服等业态落地。",
+          "primary_url": "https://www.leiphone.com/category/industrynews/oNUXbL5synUkJ7RC.html",
+          "importance": 5,
+          "items": [
+            "7c3e6510128bf76a"
+          ]
+        },
+        {
+          "headline": "银河通用发布全尺寸双足人形机器人",
+          "summary": "银河通用在 2026 生态大会上推出全尺寸双足人形机器人，扩充其具身智能产品线。",
+          "primary_url": "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html",
+          "importance": 5,
+          "items": [
+            "e9a46d5bb2c8554c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "美国拟切断中国企业获取美国境内 AI 算力",
+          "summary": "据雷峰早报，美国正酝酿限制中国企业通过境外方式获取位于美国境内的 AI 算力资源，进一步收紧算力出口。",
+          "primary_url": "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEb",
+          "importance": 8,
+          "items": [
+            "81d1e46ad95ab6e3"
+          ]
+        },
+        {
+          "headline": "英国法院裁定：模型权重本身不算侵权复制件",
+          "summary": "Getty Images 诉案的英国法院裁定，用受版权保护照片训练出的 AI 模型权重并不构成侵权复制，为模型训练合法性提供重要判例。",
+          "primary_url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+          "importance": 7,
+          "items": [
+            "c7ea4095cc9aeae1"
+          ],
+          "cover_path": "out/media/2026-12-11/opinion-01.jpg"
+        },
+        {
+          "headline": "谷歌工程师公开辞职：反对 AI 武器与鲁莽节奏",
+          "summary": "在 Google 工作 14 年的工程师 Jeff Klingner 因公司放弃“不做 AI 武器”的立场及“鲁莽的 AI 开发节奏”而公开辞职。",
+          "primary_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "importance": 7,
+          "items": [
+            "2f22d016792ea179"
+          ],
+          "cover_path": "out/media/2026-12-11/opinion-02.jpg"
+        },
+        {
+          "headline": "Anthropic 与微软被指联手游说打压开源模型",
+          "summary": "Pragmatic Engineer 的 Pulse 专栏指出，能力强劲的开源模型正威胁闭源头部公司的商业模式，后者开始推动更严监管。",
+          "primary_url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+          "importance": 6,
+          "items": [
+            "f2a1da0b775da203"
+          ],
+          "cover_path": "out/media/2026-12-11/opinion-03.jpg"
+        },
+        {
+          "headline": "Wired：只有 AI 能懂的“神经语”正成为新风险",
+          "summary": "随着模型变强，机器之间私下形成的、人类无法解读的表达方式带来新的可解释性与监管难题。",
+          "primary_url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+          "importance": 5,
+          "items": [
+            "df9f7156e80a6001"
+          ],
+          "cover_path": "out/media/2026-12-11/opinion-04.jpg"
+        },
+        {
+          "headline": "Gurman 谈苹果：太依赖 App，可能错过 Agent 时代",
+          "summary": "Mark Gurman 在 Stratechery 访谈中讨论苹果的风险厌恶文化，以及以 App 为中心的策略为何可能让它在智能体时代落后。",
+          "primary_url": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+          "importance": 5,
+          "items": [
+            "a77a60ad03268846"
+          ],
+          "cover_path": "out/media/2026-12-11/opinion-05.jpg"
+        },
+        {
+          "headline": "SK 会长：智能体与人形机器人将拉动存储需求",
+          "summary": "崔泰源认为 AI 应用需求不再受人类用户数限制，存储涨价反而会推动技术创新、降低 AI 基础设施成本。",
+          "primary_url": "https://36kr.com/newsflashes/4107670639068681?f=rss",
+          "importance": 4,
+          "items": [
+            "35bc2eead7ae7579"
+          ]
+        },
+        {
+          "headline": "AI 写代码越来越快，Git 却快跟不上了",
+          "summary": "InfoQ 复盘 Anthropic 换掉 Git、OpenAI 重做 Git 后端的做法，讨论传统版本控制在大规模 AI 生成代码下的瓶颈。",
+          "primary_url": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
+          "importance": 4,
+          "items": [
+            "635ad4d12709a1f8"
+          ],
+          "cover_path": "out/media/2026-12-11/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "MiniMax 开源 MFlashKV，把 KV Cache 放到 SSD",
+          "summary": "这套 GPU 驱动的 NVMe 引擎在 MiniMax-M4 的 agent 轨迹上追平全 HBM 吞吐，并扩展到 53.8K tokens/s。",
+          "primary_url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+          "importance": 7,
+          "items": [
+            "6b4cd8378610f54f",
+            "9a2ea977f66fe783"
+          ],
+          "cover_path": "out/media/2026-12-11/opensource-00.jpg"
+        },
+        {
+          "headline": "Sakana AI 开源 AutoSim：让智能体从数据写出仿真器",
+          "summary": "AutoSim 让编码智能体直接从物理数据生成可读的仿真代码，在 20 个数据集中的 9 个取得最低末步误差，优于 ShinkaEvolve 与 DISCO。",
+          "primary_url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+          "importance": 6,
+          "items": [
+            "569acf8a30e9fd29"
+          ],
+          "cover_path": "out/media/2026-12-11/opensource-01.jpg"
+        },
+        {
+          "headline": "Meta 把 C++ 执行引擎 Velox 捐给 Linux 基金会",
+          "summary": "Velox 转入中立治理，计划成立由 Google、IBM、微软、英伟达、Uber 支持的 Velox 基金会，Presto C++ 与 Apache Gluten 均依赖该库。",
+          "primary_url": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/",
+          "importance": 6,
+          "items": [
+            "37febb7b3b840fd3"
+          ]
+        },
+        {
+          "headline": "国产触觉灵巧操作模型全栈开源，四榜登顶",
+          "summary": "该模型在四大榜单登顶并超越 GPT-6.2 Astra 与 Fable 5.2，触觉训练数据量提升近 10 倍，模型与数据全栈开源。",
+          "primary_url": "https://www.qbitai.com/2026/12/516393.html",
+          "importance": 6,
+          "items": [
+            "fda1a9ede1f6f561"
+          ],
+          "cover_path": "out/media/2026-12-11/opensource-03.jpg"
+        },
+        {
+          "headline": "Trail of Bits 披露 orjson 未修复严重漏洞",
+          "summary": "安全团队在广泛使用的 Python JSON 库 orjson 中发现严重漏洞，且当前尚无补丁，依赖该库的服务需尽快评估暴露面。",
+          "primary_url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+          "importance": 6,
+          "items": [
+            "95c0547abd34ccfa"
+          ]
+        },
+        {
+          "headline": "LangBot：生产级多平台智能机器人开发平台",
+          "summary": "支持 Discord、Slack、LINE、Telegram、企业微信、飞书、钉钉、QQ 等平台，内置工作流、Agent、知识库编排与插件系统。",
+          "primary_url": "https://github.com/langbot-app/LangBot",
+          "importance": 4,
+          "items": [
+            "3f7f63379f5e6fd8"
+          ],
+          "cover_path": "out/media/2026-12-11/opensource-05.jpg"
+        },
+        {
+          "headline": "magnitude：让模型在 GPU、内存、SSD 间自动分层",
+          "summary": "开源推理引擎把模型拆分到 GPU、RAM 与 SSD，让普通 Mac 和 PC 也能跑大模型，兼容 Apple Silicon、NVIDIA、AMD、Intel 与纯 CPU。",
+          "primary_url": "https://github.com/magnitudedev/magnitude",
+          "importance": 4,
+          "items": [
+            "344a0d0941a7244e"
+          ],
+          "cover_path": "out/media/2026-12-11/opensource-06.jpg"
+        },
+        {
+          "headline": "LangChain 开源 deepagents：开箱即用的 Agent 骨架",
+          "summary": "这个“电池齐全”的 agent harness 提供现成的规划、工具调用与执行框架，降低构建复杂智能体的起步成本。",
+          "primary_url": "https://github.com/langchain-ai/deepagents",
+          "importance": 4,
+          "items": [
+            "d35ed1b2ff4fee48"
+          ],
+          "cover_path": "out/media/2026-12-11/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
