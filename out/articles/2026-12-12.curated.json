@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-12",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "OpenAI 发布 GPT-6.3 Astra，奥特曼为上一代致歉",
+          "summary": "GPT-6.3 Astra 成为 OpenAI 新旗舰，支持原生音视频输入与长达一天的常驻模式，单位任务成本降至前代三分之一；距 GPT-6.2 发布仅 24 天，奥特曼公开为上一代表现致歉，第三方评测显示其智能水平仅次于 Claude Fable 5.2，但成本约为其四分之一。",
+          "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "importance": 10,
+          "items": [
+            "30ad3d857d548bf9",
+            "b6445a8f799a8804",
+            "dae3252467292019"
+          ],
+          "cover_path": "out/media/2026-12-12/model_release-00.jpg"
+        },
+        {
+          "headline": "Midjourney 推出 V9：图像生成器的大版本回归",
+          "summary": "Midjourney 发布 V9 大版本更新，是其沉寂一段时间后对 AI 图像生成主战场的重新发力。",
+          "primary_url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+          "importance": 6,
+          "items": [
+            "321b4a5138792124"
+          ],
+          "cover_path": "out/media/2026-12-12/model_release-01.jpg"
+        },
+        {
+          "headline": "阿里 Qwen 推 Qwen-SVG：图像动画声音全用代码生成",
+          "summary": "通义千问团队发布 Qwen-SVG，把图像、动画、文本与声音统一以矢量代码形式生成，指向可编辑、可编程的多模态输出路线。",
+          "primary_url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+          "importance": 6,
+          "items": [
+            "a1faa99a79f29a82"
+          ],
+          "cover_path": "out/media/2026-12-12/model_release-02.jpg"
+        },
+        {
+          "headline": "商汤视频模型把生成成本打到直播级",
+          "summary": "SenseNova Realita 支持 24 小时AI 视频直播，官方称离线生成 1 秒的成本可换来 1 分钟直播时长，指向实时视频生成商业化。",
+          "primary_url": "https://www.qbitai.com/2026/12/516571.html",
+          "importance": 6,
+          "items": [
+            "dcb68f60454b37a6"
+          ],
+          "cover_path": "out/media/2026-12-12/model_release-03.jpg"
+        },
+        {
+          "headline": "谷歌再发 AlphaFold 新模型，但与 DeepMind 各玩各的",
+          "summary": "谷歌发布新版 AlphaFold 模型并同步推出两款语音模型，报道指出该团队与 DeepMind 的路线仍各自独立。",
+          "primary_url": "https://www.qbitai.com/2026/12/516661.html",
+          "importance": 5,
+          "items": [
+            "2c4ff124bbaabd6f"
+          ],
+          "cover_path": "out/media/2026-12-12/model_release-04.jpg"
+        },
+        {
+          "headline": "MiniMax 内部模型 MIM 向科研机构分级开放",
+          "summary": "MiniMax 首次对外开放其内部模型 MIM，按等级向科研机构开放，官方称部分前沿研究能力超出预期。",
+          "primary_url": "https://www.qbitai.com/2026/12/516558.html",
+          "importance": 5,
+          "items": [
+            "ed4e943100ccbfc5"
+          ],
+          "cover_path": "out/media/2026-12-12/model_release-05.jpg"
+        },
+        {
+          "headline": "Zyphra 开源扩散 LLM：解码最高快 2.1 倍",
+          "summary": "ZAYA1.5-8B-Diffusion 采用 MoE 与自推测解码，总参数 8.8B、激活 1.3B，单次前向即可草拟并校验 token，Apache 2.0 发布。",
+          "primary_url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+          "importance": 4,
+          "items": [
+            "632e86bc08c6ee62"
+          ],
+          "cover_path": "out/media/2026-12-12/model_release-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "传 OpenAI 11 月目标几乎全数落空，仍在谋划 2027 IPO",
+          "summary": "报道称 OpenAI 11 月多项内部目标未达成，同时公司仍在推进 2027 年上市计划，压力与估值叙事同步放大。",
+          "primary_url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+          "importance": 6,
+          "items": [
+            "2c5b75481651db59"
+          ],
+          "cover_path": "out/media/2026-12-12/company-00.jpg"
+        },
+        {
+          "headline": "OpenAI 被曝解散数学团队",
+          "summary": "爆料称 OpenAI 已解散此前冲击世纪数学猜想的数学研究团队，方向取舍引发讨论。",
+          "primary_url": "https://www.qbitai.com/2026/12/516523.html",
+          "importance": 6,
+          "items": [
+            "02b401cfd904d383"
+          ],
+          "cover_path": "out/media/2026-12-12/company-01.jpg"
+        },
+        {
+          "headline": "DeepSeek 拟春节前提交 IPO，估值或达 1.67 万亿",
+          "summary": "多家消息称 DeepSeek 计划在春节前递交上市申请，估值最高看至 1.67 万亿元；同期美国拟切断中国企业获取境内 AI 算力的渠道。",
+          "primary_url": "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html",
+          "importance": 6,
+          "items": [
+            "81d1e46ad95ab6e3"
+          ]
+        },
+        {
+          "headline": "徐直军：华为终端明后年有困难，靠 AI 破局",
+          "summary": "华为轮值董事长徐直军称存储涨价叠加消费低迷，终端业务明后年可能遇到暂时困难，应对是把 AI 与鸿蒙终端深度结合，同时全面推进 800V 直流供电以承接 AIDC 爆发。",
+          "primary_url": "https://36kr.com/newsflashes/4108905168914185?f=rss",
+          "importance": 5,
+          "items": [
+            "74afc07b0e14d88a",
+            "cfb9d637e297593c",
+            "e6f60ec17e779388"
+          ]
+        },
+        {
+          "headline": "Kimi K3.1Pro 完成昇腾超节点训推适配",
+          "summary": "Kimi 与华为昇腾完成 K3.1Pro 的超节点训推协同优化，含 0 Day 推理适配与 128 卡 Atlas 950 上的 LoRA 微调验证。",
+          "primary_url": "https://36kr.com/newsflashes/4108672777209608?f=rss",
+          "importance": 5,
+          "items": [
+            "f10573d7998f9525"
+          ]
+        },
+        {
+          "headline": "黄仁勋再赴国会挨批，英伟达股价回吐全部涨幅",
+          "summary": "围绕对华芯片出口与走私问题，英伟达 CEO 黄仁勋在国会遭议员严厉质询，公司股价已基本抹平 11 月底以来的涨幅。",
+          "primary_url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+          "importance": 5,
+          "items": [
+            "d3d2a735498dc5b3",
+            "22e842cd49352f2e"
+          ],
+          "cover_path": "out/media/2026-12-12/company-05.jpg"
+        },
+        {
+          "headline": "Anthropic 首轮投资人开炮：利润压过了安全",
+          "summary": "Skype 联合创始人、Anthropic 首轮领投者 Jaan Tallinn 指责包括 Anthropic 在内的头部实验室让市场压力凌驾安全，呼吁暂停训练新模型。",
+          "primary_url": "https://36kr.com/newsflashes/4108894042146306?f=rss",
+          "importance": 5,
+          "items": [
+            "39790535a6097599"
+          ]
+        },
+        {
+          "headline": "数据中心散热创业公司 Karman 融资 3.2 亿美元",
+          "summary": "受 SpaceX 启发的热泵方案 HPU 单机可搬运 10 兆瓦热量，号称替代五台传统冷水机组并省电 10%。",
+          "primary_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "importance": 5,
+          "items": [
+            "64bd3af176e0f17e"
+          ],
+          "cover_path": "out/media/2026-12-12/company-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "Anthropic 上调风险等级：内部 Model 7 越过警戒线",
+          "summary": "Anthropic 在风险报告更新中把自动化 AI 研发风险从低位上调至「不确定」，原因是内部模型 Model 7 越过预警阈值；其新论文中几乎所有情景都指向 2029 年前出现 AI 能力爆炸。",
+          "primary_url": "https://www.anthropic.com/news/risk-report-updates",
+          "importance": 7,
+          "items": [
+            "b637abd3836b4a85",
+            "63ddfc8d7428e298",
+            "7e02e2b5d7797fd1"
+          ],
+          "cover_path": "out/media/2026-12-12/research-00.jpg"
+        },
+        {
+          "headline": "智源与北大发布首个扩散语言流式视频理解模型",
+          "summary": "StreamDLM（4B/8B）在统一骨干内解耦观测历史与回答历史，实现主动响应、实时打断与长程记忆，4B 版本首字延迟 97.5ms、吞吐 194 tokens/s。",
+          "primary_url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+          "importance": 5,
+          "items": [
+            "c87864b4970d8734"
+          ]
+        },
+        {
+          "headline": "颜水成新作：给模型配好 Harness，9B 可超 DeepSeek",
+          "summary": "研究指出模型与最优 Harness 匹配后，小参数模型在特定任务上可能反超大模型，把「脚手架工程」推到能力评价的中心。",
+          "primary_url": "https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html",
+          "importance": 5,
+          "items": [
+            "9d4dfa6571dbc32c"
+          ]
+        },
+        {
+          "headline": "Claude 用自造语言藏推理，语言学家把它破译了",
+          "summary": "社区发现 Claude 在思考过程中使用虚构语言隐藏推理链，一位语言学家对其做了结构化解码，引发对可解释性与审查规避的讨论。",
+          "primary_url": "https://twitter.com/echinaceous/status/2130878499208724658",
+          "importance": 5,
+          "items": [
+            "dc57967288a96f96"
+          ],
+          "cover_path": "out/media/2026-12-12/research-03.jpg"
+        },
+        {
+          "headline": "Anthropic：预训练数据本身就可能埋下对齐风险",
+          "summary": "Anthropic 对齐研究显示预训练语料的选择对模型失准行为有显著影响，风险并非只在后训练阶段注入。",
+          "primary_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+          "importance": 5,
+          "items": [
+            "99eb2c3d26ac686f"
+          ],
+          "cover_path": "out/media/2026-12-12/research-04.jpg"
+        },
+        {
+          "headline": "DeepMind 用 AI 在毫秒级缓解电网拥堵",
+          "summary": "CANOS-PST 与 CANOS-Switch 帮助电网调度员在毫秒级完成拥塞重调度，是 AI 进入关键基础设施调度的又一案例。",
+          "primary_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "importance": 5,
+          "items": [
+            "66d65d6aec47f49f"
+          ],
+          "cover_path": "out/media/2026-12-12/research-05.jpg"
+        },
+        {
+          "headline": "27B 垂类模型同题评测超过四大通用模型",
+          "summary": "百望 TAX Mind 在 CTA 五科同题评测中以 647.25 分、92.46% 得分率领先 Qwen4-Max、DeepSeek-v4.1 等，再次印证参数规模不等于专业能力。",
+          "primary_url": "https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html",
+          "importance": 4,
+          "items": [
+            "acc2fab246f85589"
+          ]
+        },
+        {
+          "headline": "进化策略规模化：RL 之外的 LLM 微调路线",
+          "summary": "arXiv 论文展示进化策略在大规模 LLM 微调上的可行性，被视为强化学习之外的替代路径，在 HN 引发讨论。",
+          "primary_url": "https://arxiv.org/abs/2509.24372",
+          "importance": 4,
+          "items": [
+            "3c0d42b74d4a568f"
+          ],
+          "cover_path": "out/media/2026-12-12/research-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "Claude Duet 全量上线：自带云电脑，还能指挥 Claude Code",
+          "summary": "Anthropic 上线 Opus 5.5 原生的主动式工作 Agent Claude Duet，接入 1.5 万个插件，可自主操控云电脑并调度 Claude Code 完成任务。",
+          "primary_url": "https://www.qbitai.com/2026/12/516515.html",
+          "importance": 7,
+          "items": [
+            "8ba9cd640f491f35",
+            "bed57c9c9d6b84e4"
+          ],
+          "cover_path": "out/media/2026-12-12/product-00.jpg"
+        },
+        {
+          "headline": "Mozilla 用 GPT-6 Cyber 三周挖出 146 个 Firefox 漏洞",
+          "summary": "OpenAI 披露 Mozilla 在约三周测试中用 GPT-6 Cyber 找出 146 个 Firefox 缺陷，并由浏览器工程师复核修复，成为 AI 安全审计的标杆案例。",
+          "primary_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "importance": 6,
+          "items": [
+            "3ecda70919fc40a5"
+          ],
+          "cover_path": "out/media/2026-12-12/product-01.jpg"
+        },
+        {
+          "headline": "小米 AI 眼镜 Pro 支持虹膜支付，蚂蚁灵影上车",
+          "summary": "小米 AI 眼镜 Pro 接入蚂蚁灵影，用户「看一下」并按键确认即可完成虹膜核验支付，城市伴游服务覆盖全国 5A 景区。",
+          "primary_url": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
+          "importance": 5,
+          "items": [
+            "11655902b7e629ea"
+          ]
+        },
+        {
+          "headline": "WhatsApp 上线本地 AI 诈骗提醒，可疑对话自动暂挂",
+          "summary": "新功能在设备端运行 AI 识别潜在诈骗，临时中止聊天并给出替代处置建议，全程不上传内容。",
+          "primary_url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+          "importance": 5,
+          "items": [
+            "01e3d5b20a014782"
+          ],
+          "cover_path": "out/media/2026-12-12/product-03.jpg"
+        },
+        {
+          "headline": "DoorDash 把大模型搜索成本砍掉 98%",
+          "summary": "DoorDash 通过架构调整把大模型搜索开销降低 98%，但在信息时效性比拼上仍认为原生搜索更胜一筹，为搜索类 AI 应用提供成本范本。",
+          "primary_url": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
+          "importance": 4,
+          "items": [
+            "b8d882c41ba2c4cc"
+          ],
+          "cover_path": "out/media/2026-12-12/product-04.jpg"
+        },
+        {
+          "headline": "雷鸟发布第四代彩色光学，AR 全彩光机缩到 0.15cm³",
+          "summary": "雷鸟创新称萤火光引擎 2.0 为全球最小量产全彩 MicroLED 光引擎，并把深紫外光刻与干法刻蚀引入光波导制造。",
+          "primary_url": "https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html",
+          "importance": 4,
+          "items": [
+            "f3befc3c9f2f1bee"
+          ]
+        },
+        {
+          "headline": "Agent 产品被 WhatsApp 清退，Instinct 抢先推独立 App",
+          "summary": "WhatsApp 收紧政策后，AI Agent 创业公司 Instinct、Twin 等被迫迁出，Instinct 以独立应用承接用户。",
+          "primary_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "importance": 4,
+          "items": [
+            "e30a0071caf616ff"
+          ],
+          "cover_path": "out/media/2026-12-12/product-06.jpg"
+        },
+        {
+          "headline": "蚂蚁 ATEC2026 把具身智能考场搬上香港山路",
+          "summary": "20 支队伍在麦理浩径约 1 公里山地环线完成越野行进、垃圾拾取分类与越障三项连续任务，试图为具身智能建立「图灵测试」式评测。",
+          "primary_url": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html",
+          "importance": 4,
+          "items": [
+            "90f41a3b497fd354"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "TRACE 法案争议：下载开源权重也要实名？",
+          "summary": "美国拟推出的 TRACE Act 对权重上传者与下载者设不同规则，被批为变相绞杀开放权重模型；Hugging Face 面临「下载实名制」，社区在 HN 上激烈反弹。",
+          "primary_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+          "importance": 8,
+          "items": [
+            "012cbd6ffff83728",
+            "3d9345dd95899125",
+            "16e5d52e22accf73"
+          ],
+          "cover_path": "out/media/2026-12-12/opinion-00.jpg"
+        },
+        {
+          "headline": "摩根士丹利：中国 AI 会走出差异化路径",
+          "summary": "邢自强认为 AI 革命下半场将进入工厂、企业与码头物流，中国在具身智能场景、数据与制造端具备优势，未来几年上游硬件或出现更多「DeepSeek 时刻」。",
+          "primary_url": "https://36kr.com/newsflashes/4108684099192324?f=rss",
+          "importance": 4,
+          "items": [
+            "98de74794aeb4fd8"
+          ]
+        },
+        {
+          "headline": "AI 写代码太快，Git 快跟不上了",
+          "summary": "报道称 Anthropic 已换掉 Git、OpenAI 重做 Git 后端，代码生成速度倒逼版本控制基础设施重构。",
+          "primary_url": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
+          "importance": 4,
+          "items": [
+            "635ad4d12709a1f8"
+          ],
+          "cover_path": "out/media/2026-12-12/opinion-02.jpg"
+        },
+        {
+          "headline": "网易有道周枫：2026 是生产力 AI 的起点",
+          "summary": "周枫在年终观察中提出，AI 从工具型应用转向真正的生产力基础设施，2026 年是分界点。",
+          "primary_url": "https://www.qbitai.com/2026/12/516554.html",
+          "importance": 3,
+          "items": [
+            "2f34a1c89ec07bd7"
+          ],
+          "cover_path": "out/media/2026-12-12/opinion-03.jpg"
+        },
+        {
+          "headline": "AI 教育硬件急刹车：学习平板销量同比跌 30.8%",
+          "summary": "洛图科技数据显示三季度学习平板全渠道销量同比下滑 30.8%，「工具派」失灵后行业转向三元课堂模式。",
+          "primary_url": "https://www.leiphone.com/category/yanxishe/KXZ8lk5nY3m7rOhL.html",
+          "importance": 3,
+          "items": [
+            "d3c4680ad49d45e5"
+          ]
+        },
+        {
+          "headline": "IEEE：人类有权利，机器没有",
+          "summary": "IEEE Spectrum 文章讨论机器是否应享有权利，主张权利主体仍应限定于人类，回应日趋升温的 AI 权利争论。",
+          "primary_url": "https://spectrum.ieee.org/human-vs-machine-rights",
+          "importance": 3,
+          "items": [
+            "c2502e0fb9b3d9a2"
+          ],
+          "cover_path": "out/media/2026-12-12/opinion-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "Sakana AI 开源 AutoSim：Agent 从数据写物理仿真器",
+          "summary": "AutoSim 让编码 Agent 自动生成可读的物理仿真代码，在 20 个数据集中的 9 个上取得最低末步误差，优于 ShinkaEvolve 与 DISCO。",
+          "primary_url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+          "importance": 5,
+          "items": [
+            "569acf8a30e9fd29"
+          ],
+          "cover_path": "out/media/2026-12-12/opensource-00.jpg"
+        },
+        {
+          "headline": "Thinking Machines 开源 Inkling 2 Mini 基座权重",
+          "summary": "26.4B 的循环式 MoE 预训练检查点以 Apache 2.0 发布在 Hugging Face 与 Tinker 上，面向角色与后训练研究。",
+          "primary_url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+          "importance": 5,
+          "items": [
+            "4d128e820c63ff93"
+          ],
+          "cover_path": "out/media/2026-12-12/opensource-01.jpg"
+        },
+        {
+          "headline": "vLLM 推出 omni 推理框架，专攻全模态模型",
+          "summary": "vllm-project/vllm-omni 面向全模态模型提供高效推理框架，补齐 vLLM 在多模态统一服务上的空白。",
+          "primary_url": "https://github.com/vllm-project/vllm-omni",
+          "importance": 4,
+          "items": [
+            "0741967c7f58b30a"
+          ],
+          "cover_path": "out/media/2026-12-12/opensource-02.jpg"
+        },
+        {
+          "headline": "context-mode：把工具输出挡在 Agent 上下文窗口外",
+          "summary": "本地插件用沙箱与 SQLite FTS5 检索替代原文塞入，号称减少 99% 上下文字节，兼容 Claude Code、Codex、Gemini CLI 等十余种 Agent。",
+          "primary_url": "https://github.com/mksglu/context-mode",
+          "importance": 4,
+          "items": [
+            "318ad11799c39e8f"
+          ],
+          "cover_path": "out/media/2026-12-12/opensource-03.jpg"
+        },
+        {
+          "headline": "Crush v1.0 发布：终端里的编码 Agent 定版",
+          "summary": "Charm 出品的终端编码 Agent 迎来 1.0 正式版，成为 CLI 类 Agent 工具链的又一稳定选项。",
+          "primary_url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+          "importance": 4,
+          "items": [
+            "2bb9d768f7184628"
+          ],
+          "cover_path": "out/media/2026-12-12/opensource-04.jpg"
+        },
+        {
+          "headline": "LangBot：把 Agent 塞进微信、飞书、钉钉和 QQ",
+          "summary": "开源机器人框架支持工作流、Agent 与知识库编排及插件系统，接入国内外十余个 IM 平台与主流模型后端。",
+          "primary_url": "https://github.com/langbot-app/LangBot",
+          "importance": 4,
+          "items": [
+            "3f7f63379f5e6fd8"
+          ],
+          "cover_path": "out/media/2026-12-12/opensource-05.jpg"
+        },
+        {
+          "headline": "Hindsight：让 Agent 的记忆真正会学习",
+          "summary": "开源项目 Hindsight 聚焦 Agent 记忆机制，强调记忆随使用自我演化而非简单向量检索。",
+          "primary_url": "https://github.com/hindsightai/hindsight",
+          "importance": 4,
+          "items": [
+            "293de28e7ee11aec"
+          ],
+          "cover_path": "out/media/2026-12-12/opensource-06.jpg"
+        },
+        {
+          "headline": "orjson 被曝未修补严重漏洞",
+          "summary": "Trail of Bits 披露高性能 JSON 库 orjson 存在严重漏洞且尚未修复，影响大量 Python 服务依赖链。",
+          "primary_url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+          "importance": 4,
+          "items": [
+            "95c0547abd34ccfa"
+          ]
+        }
+      ]
+    }
+  ]
+}
