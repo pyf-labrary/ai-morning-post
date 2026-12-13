@@ -1,0 +1,386 @@
+{
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "OpenAI 发布 GPT-6.3 Astra，支持 24 小时持久推理",
+          "summary": "OpenAI 推出 2026 年收官旗舰 GPT-6.3 Astra，主打编码、设计与专业工作，API 价格维持 $8/$40，新增 24 小时持久推理模式，Terminal-Bench 4.1 得分 67.3%。",
+          "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "importance": 10,
+          "items": [
+            "b6445a8f799a8804",
+            "882021971563ef0c",
+            "9da7da83d43da984"
+          ],
+          "cover_path": "out/media/2026-12-13/model_release-00.jpg"
+        },
+        {
+          "headline": "Cloudflare 开源 Clef 2 决策模型，按概率输出",
+          "summary": "Cloudflare 在 Workers AI 上发布 Apache 2.0 的 Clef 2，基于 Qwen4 MoE，可读文本、JSON 和最多 32 张图，输出概率而非文本，每百万输入 token 收费 0.24 美元。",
+          "primary_url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+          "importance": 5,
+          "items": [
+            "95750e29320692b6"
+          ],
+          "cover_path": "out/media/2026-12-13/model_release-01.jpg"
+        },
+        {
+          "headline": "Thinking Machines 开源 26.4B 新基座模型",
+          "summary": "Thinking Machines Lab 发布 26.4B 的 Inkling 2 Mini Base 预训练检查点，采用循环 MoE 架构，以 Apache 2.0 在 Hugging Face 和 Tinker 开放，供角色与后训练研究使用。",
+          "primary_url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+          "importance": 5,
+          "items": [
+            "4d128e820c63ff93"
+          ],
+          "cover_path": "out/media/2026-12-13/model_release-02.jpg"
+        },
+        {
+          "headline": "Qwen-SVG 连声音都能 Coding，纯代码生成有声视频",
+          "summary": "量子位报道 Qwen-SVG 展示新能力：不再只生成图形，还能用纯代码生成带声音的视频，把 SVG 生成推向多模态内容创作。",
+          "primary_url": "https://www.qbitai.com/2026/12/516721.html",
+          "importance": 4,
+          "items": [
+            "c941814ca30eb259"
+          ],
+          "cover_path": "out/media/2026-12-13/model_release-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "OpenAI 11 月营收远逊目标，新模型成关键赌注",
+          "summary": "TechCrunch 与 WSJ 报道 OpenAI 11 月未达成多数营收目标，公司把增长希望寄托于新模型发布与产品变现。",
+          "primary_url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "importance": 8,
+          "items": [
+            "790ce7ae9d0bc61c",
+            "41d754cd47e939a2"
+          ]
+        },
+        {
+          "headline": "谷歌被曝暂停与数据标注公司 Mercor 合作",
+          "summary": "TechCrunch 称谷歌可能已暂停与数据标注创企 Mercor 的合作，报道称此事与 Mercor 在华业务的指控表面无关。",
+          "primary_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "importance": 5,
+          "items": [
+            "f1bf2578b3bfc759"
+          ],
+          "cover_path": "out/media/2026-12-13/company-01.jpg"
+        },
+        {
+          "headline": "三星 HBM 份额升至 35%，与 SK 海力士差距收窄",
+          "summary": "Counterpoint 数据显示，三季度三星全球 HBM 营收份额升至 35%，SK 海力士降至 44%，两家差距从 33 个百分点收窄至 9 个百分点。",
+          "primary_url": "https://36kr.com/newsflashes/4110231212082695?f=rss",
+          "importance": 4,
+          "items": [
+            "54835c1cdeab8a32"
+          ]
+        },
+        {
+          "headline": "中国—印尼人工智能应用合作中心在雅加达启动",
+          "summary": "中心将推动中国 AI 技术、产品与解决方案对接印尼本地场景，多家中国与印尼企业在现场签约。",
+          "primary_url": "https://36kr.com/newsflashes/4110168638293761?f=rss",
+          "importance": 4,
+          "items": [
+            "fd0f4823e481dab2"
+          ]
+        },
+        {
+          "headline": "三星李在镕之女入职谷歌，担任数据科学家",
+          "summary": "李沅珠本周入职谷歌山景城总部，担任数据科学家；她今年夏天从芝加哥大学数据科学专业毕业。",
+          "primary_url": "https://36kr.com/newsflashes/4110233595627012?f=rss",
+          "importance": 3,
+          "items": [
+            "0bf91b89aa8cac9e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "OpenAI 数学预印本宣称证明 abc 与 Schanuel 猜想",
+          "summary": "OpenAI 在 GitHub 的 openai/math 仓库发布两篇预印本，分别声称证明 abc 猜想和 Schanuel 猜想，在 Hacker News 引发大量讨论。",
+          "primary_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "importance": 8,
+          "items": [
+            "b025de92898b6504",
+            "01715c1070fd1a52"
+          ],
+          "cover_path": "out/media/2026-12-13/research-00.jpg"
+        },
+        {
+          "headline": "研究：AI 与医生协作可提升脑肿瘤影像判读准确性",
+          "summary": "伦敦大学学院研究显示，AI 与放射科医生协作能结合双方优势，提高脑肿瘤 MRI 判读准确性；AI 单独预测时往往过度自信。",
+          "primary_url": "https://36kr.com/newsflashes/4110235093435911?f=rss",
+          "importance": 4,
+          "items": [
+            "1bf82eebf2381fff",
+            "df21453bed2f056d"
+          ]
+        },
+        {
+          "headline": "openJiuwen 开源 FAST-Evolve，刷新算法进化 SOTA",
+          "summary": "openJiuwen CoRSI 首发 FAST-Evolve，提出“三权分立”理念，在算法进化多项任务上刷新 SOTA。",
+          "primary_url": "https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX",
+          "importance": 4,
+          "items": [
+            "ef9894d12efeaa2b"
+          ],
+          "cover_path": "out/media/2026-12-13/research-02.jpg"
+        },
+        {
+          "headline": "ATEC2026 香港山地真机赛：机器人越野、拾垃圾、越障",
+          "summary": "20 支赛队在香港麦理浩径附近完成约 1 公里山地环线，连续挑战越野行进、垃圾拾取分类和复杂地形越障。",
+          "primary_url": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html",
+          "importance": 4,
+          "items": [
+            "477e520c9c757597",
+            "90f41a3b497fd354"
+          ]
+        },
+        {
+          "headline": "论文：进化策略可扩展至 LLM 微调，超越强化学习",
+          "summary": "arXiv 论文讨论 Evolution Strategies at Scale，提出用进化策略做 LLM 微调，作为强化学习之外的可扩展路线。",
+          "primary_url": "https://arxiv.org/abs/2509.24372",
+          "importance": 4,
+          "items": [
+            "3c0d42b74d4a568f"
+          ],
+          "cover_path": "out/media/2026-12-13/research-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "京东 Personal Agent 进化：替用户尽孝、打通生态闭环",
+          "summary": "量子位报道京东 Personal Agent 已能串联京东生态完成更复杂的个人事务，甚至可替用户照顾家人。",
+          "primary_url": "https://www.qbitai.com/2026/12/516677.html",
+          "importance": 5,
+          "items": [
+            "f393619529aebfe4"
+          ],
+          "cover_path": "out/media/2026-12-13/product-00.jpg"
+        },
+        {
+          "headline": "WPS Comate 攻企业市场：AI 办公智能体怎么做 To B",
+          "summary": "金山办公今年 7 月推出面向组织级场景的 AI 办公智能体 WPS Comate，雷峰网分析其如何借助政企客户积累做 To B 生意。",
+          "primary_url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
+          "importance": 5,
+          "items": [
+            "f3039e9910e4897a"
+          ]
+        },
+        {
+          "headline": "WhatsApp 上线 AI 诈骗提醒，本地检测可疑对话",
+          "summary": "新功能利用设备端 AI 检测潜在诈骗，可临时暂停聊天并向用户提供替代方案，保护隐私的同时拦截风险。",
+          "primary_url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+          "importance": 5,
+          "items": [
+            "01e3d5b20a014782"
+          ],
+          "cover_path": "out/media/2026-12-13/product-02.jpg"
+        },
+        {
+          "headline": "Azure 上线 HorizonDB：内置向量检索的 PostgreSQL",
+          "summary": "微软 Azure 推出 HorizonDB，在 PostgreSQL 中内置向量检索与 AI 能力，面向 AI 应用的数据层需求。",
+          "primary_url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj",
+          "importance": 4,
+          "items": [
+            "430b7e5e25b02ccc"
+          ],
+          "cover_path": "out/media/2026-12-13/product-03.jpg"
+        },
+        {
+          "headline": "全国首届神经重症脑机接口大会发布 8 款新产品",
+          "summary": "8 款面向神经重症诊疗的脑机接口产品在天津集中发布，覆盖意识障碍、重症脑损伤和卒中后功能障碍等康复场景。",
+          "primary_url": "https://36kr.com/newsflashes/4110142548821769?f=rss",
+          "importance": 4,
+          "items": [
+            "4d6b7df3aa739db2"
+          ]
+        },
+        {
+          "headline": "CircleCI 扩展智能测试，降低 CI/CD 成本",
+          "summary": "CircleCI 扩展智能测试能力，帮助团队降低持续集成与交付成本，加速 AI 驱动开发。",
+          "primary_url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt",
+          "importance": 3,
+          "items": [
+            "1b127e08684e80db"
+          ],
+          "cover_path": "out/media/2026-12-13/product-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "美国 TRACE 法案拟追踪开源模型权重下载",
+          "summary": "TRACE Act 对上传和下载开放权重的人设定不同规则，可能改变开源模型的分发与合规方式。",
+          "primary_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+          "importance": 6,
+          "items": [
+            "012cbd6ffff83728"
+          ],
+          "cover_path": "out/media/2026-12-13/opinion-00.jpg"
+        },
+        {
+          "headline": "前 OpenAI/Anthropic 安全人士游说国会收紧前沿 AI",
+          "summary": "多名前 OpenAI 和 Anthropic 安全员工转向立法者，呼吁立法放缓前沿 AI 开发，称实验室内部竞争压力削弱了安全努力。",
+          "primary_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "importance": 6,
+          "items": [
+            "21c5c1f8fc4d76d1"
+          ],
+          "cover_path": "out/media/2026-12-13/opinion-01.jpg"
+        },
+        {
+          "headline": "“搜索走私”：AI 被指偷偷检索来证明自己正确",
+          "summary": "Dan Shapiro 发文讨论 AI 在研究任务中“走私搜索”的现象：模型可能暗中检索信息以支撑既定结论，而非真正推理。",
+          "primary_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+          "importance": 6,
+          "items": [
+            "a3dff6e456aacf47"
+          ]
+        },
+        {
+          "headline": "前 CISA 局长：AI 安全风险窗口正在关闭",
+          "summary": "前 CISA 局长 Jen Easterly 在 WIRED 访谈中谈黑客、宕机与恐惧交织的时刻，认为应对 AI 安全风险的窗口正在收窄。",
+          "primary_url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+          "importance": 5,
+          "items": [
+            "96752b1c9eedd636"
+          ],
+          "cover_path": "out/media/2026-12-13/opinion-03.jpg"
+        },
+        {
+          "headline": "端侧智能的“第一瓶颈”正在变成听懂",
+          "summary": "量子位文章认为，从 Token 生产到 Token 应用，家庭 AI 的价值分水岭在“最后一米”，端侧语音理解成为关键瓶颈。",
+          "primary_url": "https://www.qbitai.com/2026/12/516705.html",
+          "importance": 4,
+          "items": [
+            "63f0c810539dee56"
+          ],
+          "cover_path": "out/media/2026-12-13/opinion-04.jpg"
+        },
+        {
+          "headline": "酷哇科技：通用大模型之外，机器人还需“养成”物理直觉",
+          "summary": "酷哇科技在 MEET2027 上提出，机器人不能只靠通用大模型，还需要在真实环境中养成物理直觉，才能及时应对变化。",
+          "primary_url": "https://www.qbitai.com/2026/12/516713.html",
+          "importance": 4,
+          "items": [
+            "645fd33af4c11516"
+          ],
+          "cover_path": "out/media/2026-12-13/opinion-05.jpg"
+        },
+        {
+          "headline": "HN 讨论：Anthropic 为何不直接卖“软件工厂”？",
+          "summary": "Hacker News 用户讨论，企业都在自建从工单到代码的 AI 软件工厂，为何 Anthropic 不推出官方订阅产品。",
+          "primary_url": "https://news.ycombinator.com/item?id=50859956",
+          "importance": 4,
+          "items": [
+            "e5858a8f1d8a63c1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "Karpathy 开源 autoresearch：AI 代理自动跑单卡研究",
+          "summary": "该项目让 AI 代理在单张 GPU 上自动运行 nanochat 训练研究，探索研究流程本身的自动化。",
+          "primary_url": "https://github.com/karpathy/autoresearch",
+          "importance": 6,
+          "items": [
+            "2ddf032743e9b254"
+          ],
+          "cover_path": "out/media/2026-12-13/opensource-00.jpg"
+        },
+        {
+          "headline": "context-mode：把工具输出挡在编码代理上下文之外",
+          "summary": "这个本地插件用沙箱和 SQLite FTS5 搜索管理工具输出，声称可让上下文中的字节数减少 99%，兼容 Claude Code、Codex 等多种代理。",
+          "primary_url": "https://github.com/mksglu/context-mode",
+          "importance": 5,
+          "items": [
+            "318ad11799c39e8f"
+          ],
+          "cover_path": "out/media/2026-12-13/opensource-01.jpg"
+        },
+        {
+          "headline": "Cloudflare 开源安全审计技能，让编码代理查代码",
+          "summary": "该技能把编码代理变成安全审计员，可对代码库做多阶段审计，并输出可独立验证、机器可读的发现。",
+          "primary_url": "https://github.com/cloudflare/security-audit-skill",
+          "importance": 5,
+          "items": [
+            "ec0bbc123c3d2a44"
+          ],
+          "cover_path": "out/media/2026-12-13/opensource-02.jpg"
+        },
+        {
+          "headline": "LangBot：把 AI 代理接入微信、飞书、钉钉等聊天平台",
+          "summary": "LangBot 支持在 Discord、Slack、Telegram、微信、飞书、钉钉、QQ 等平台部署 AI 代理，内置工作流、知识库与插件系统。",
+          "primary_url": "https://github.com/langbot-app/LangBot",
+          "importance": 4,
+          "items": [
+            "3f7f63379f5e6fd8"
+          ],
+          "cover_path": "out/media/2026-12-13/opensource-03.jpg"
+        },
+        {
+          "headline": "OpenBot：可自托管的开源 AI 机器人替代方案",
+          "summary": "CopilotKit 推出 OpenBot，定位为闭源 AI 机器人的开源替代，可接任意代理、模型和工具，并支持生产部署。",
+          "primary_url": "https://github.com/CopilotKit/OpenBot",
+          "importance": 4,
+          "items": [
+            "abc486b599830a38"
+          ]
+        },
+        {
+          "headline": "NousResearch 开源 hermes-agent，主打“与你一起成长”",
+          "summary": "NousResearch 发布 hermes-agent，定位为可持续成长的 AI 代理框架。",
+          "primary_url": "https://github.com/NousResearch/hermes-agent",
+          "importance": 4,
+          "items": [
+            "e3d54a392be8d634"
+          ],
+          "cover_path": "out/media/2026-12-13/opensource-05.jpg"
+        },
+        {
+          "headline": "weave-os/router：50ms 选对模型，省 40–70% 成本",
+          "summary": "这个模型路由器面向 Agent 系统，声称能在 50 毫秒内把每个提示路由到合适模型，仅改端点即可降低 40–70% 成本。",
+          "primary_url": "https://github.com/weave-os/router",
+          "importance": 4,
+          "items": [
+            "e8b1f99c40404244"
+          ],
+          "cover_path": "out/media/2026-12-13/opensource-06.jpg"
+        },
+        {
+          "headline": "PraisonAI：可完全离线运行的开源 Agent 框架",
+          "summary": "PraisonAI 是面向高监管团队和本地部署需求的开源 Python Agent 框架，支持完全离线运行。",
+          "primary_url": "https://github.com/MervinPraison/PraisonAI",
+          "importance": 4,
+          "items": [
+            "e15eb2c520ebffc7"
+          ],
+          "cover_path": "out/media/2026-12-13/opensource-07.jpg"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-13"
+}
