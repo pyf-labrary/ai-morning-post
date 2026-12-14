@@ -1,0 +1,443 @@
+{
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "OpenAI 发布 GPT-6.3 Astra，同价刷新编码与终端基准",
+          "summary": "OpenAI 上线新旗舰 GPT-6.3 Astra，主打编码、设计与专业工作，API 维持 8/40 美元定价，新增 24 小时持久推理模式，Terminal-Bench 4.1 得分 67.3%。上线两天内已被开发者验证在视频创作、3D 建模乃至 20 分钟内接管机器人微缩胶片扫描仪等长程任务上表现突出。",
+          "importance": 10,
+          "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "items": [
+            "9da7da83d43da984",
+            "3073bef09e49f611",
+            "cd6e582eed992ad9"
+          ],
+          "cover_path": "out/media/2026-12-14/model_release-00.jpg"
+        },
+        {
+          "headline": "谷歌 Nano Banana 3 上手：修光、分层、改字进入精修时代",
+          "summary": "Wired 实测 Google 最新图像模型 Nano Banana 3，可在保持人物与场景一致的前提下精细调整光照、分离图层并精准改写图中文字，被认为标志 AI 图像编辑从「生成」转向「修图级」可用。",
+          "importance": 6,
+          "primary_url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+          "items": [
+            "a5c764b7b439a584"
+          ],
+          "cover_path": "out/media/2026-12-14/model_release-01.jpg"
+        },
+        {
+          "headline": "Aleph Alpha 开源英德双语 MoE：119 亿参数单卡可跑",
+          "summary": "Aleph Alpha 发布 Bienenelfe-Mini，11.9B 总参数、0.65B 激活参数的英德双语 MoE 模型，Apache 2.0 许可，单张 GPU 即可推理，并公开每个训练阶段的 checkpoint。",
+          "importance": 6,
+          "primary_url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+          "items": [
+            "d3eb9795f0ac652f"
+          ]
+        },
+        {
+          "headline": "Cloudflare 推出 Clef 2：输出概率而非文本的决策模型",
+          "summary": "Cloudflare 在 Workers AI 上线 Clef 2，基于 Qwen4 MoE 骨干的 Apache 2.0 开放权重决策模型，可读文本、JSON 与最多 32 张图，直接返回概率，每百万输入 token 仅 0.24 美元。",
+          "importance": 5,
+          "primary_url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+          "items": [
+            "95750e29320692b6"
+          ],
+          "cover_path": "out/media/2026-12-14/model_release-03.jpg"
+        },
+        {
+          "headline": "PixVerse V7 上线：主打快速精准的旗舰视频模型",
+          "summary": "PixVerse 发布 V7 视频生成模型，强调生成速度与镜头可控性，面向成片级生产场景，已在 Product Hunt 上线。",
+          "importance": 4,
+          "primary_url": "https://www.producthunt.com/products/pixverse",
+          "items": [
+            "a82ec9d4be3fdde4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "JetBrains 复盘败局：IDE 退居二线，Coding Agent 打不过 Claude Code",
+          "summary": "JetBrains 公开复盘其自研 Coding Agent 竞争失利的过程，承认在 agent 时代 IDE 正被推到二线，未来重心转向以 agent 为入口的开发者工具链。",
+          "importance": 6,
+          "primary_url": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh?utm_source=rss&utm_medium=article",
+          "items": [
+            "a3e6acf8298ad468"
+          ],
+          "cover_path": "out/media/2026-12-14/company-00.jpg"
+        },
+        {
+          "headline": "希捷明年硬盘产能售罄，AI 存储需求把毛利率推到 60%",
+          "summary": "希捷确认 2027 年 HDD 产能已全部售罄并继续提价试探需求上限，在持续 14 个季度的短缺中毛利率从 20% 升至 60%，反映 AI 数据中心对冷数据存储的强劲拉动。",
+          "importance": 6,
+          "primary_url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+          "items": [
+            "96b018283e944608"
+          ],
+          "cover_path": "out/media/2026-12-14/company-01.jpg"
+        },
+        {
+          "headline": "苹果 2027 年路线图：智能眼镜与 iPhone 二十周年齐发",
+          "summary": "报道称苹果计划在 iPhone 问世 20 周年之际密集发布新品，包括首款智能眼镜与多款 iPhone，AI 硬件入口成为下一阶段重点。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "items": [
+            "0c5bb168f01589f6"
+          ],
+          "cover_path": "out/media/2026-12-14/company-02.jpg"
+        },
+        {
+          "headline": "成立两月连融两轮，元材新界累计融资超亿元",
+          "summary": "材料物理智能引擎公司元材新界（MATARIA）完成近亿元种子+轮，鼎晖 VGC 与耀途资本联合领投，资金用于跨尺度材料基础模型迭代与产业试点，两个月内已连融两轮。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html",
+          "items": [
+            "645fc4110ff36959"
+          ]
+        },
+        {
+          "headline": "慧启动元再获产业方数千万元投资，押注具身智能基础设施",
+          "summary": "慧启动元获多家产业方新一轮数千万元融资，其中包括上海头部具身智能公司，公司定位不是机器人本体 Demo，而是让机器人完成完整作业的系统级基础设施。",
+          "importance": 4,
+          "primary_url": "https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html",
+          "items": [
+            "5e530258ea83b4f7"
+          ]
+        },
+        {
+          "headline": "IDC：追觅扫地机前三季度欧洲出货量与销额双第一",
+          "summary": "IDC 报告显示 2026 年前三季度追觅扫地机在欧洲出货量份额 34.1%、销售额份额 35.8%，均列第一。",
+          "importance": 3,
+          "primary_url": "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html",
+          "items": [
+            "cd490ccb563390f6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "数学家评 OpenAI 黎曼猜想新证明：超人类 AI 的迷幻梦",
+          "summary": "OpenAI 公布扩展黎曼猜想的新证明后，一位数学教授公开称其更像「超人类 AI 造出的迷幻梦境」，质疑其严格性与可验证性，引发对 AI 数学产出可信度的讨论。",
+          "importance": 7,
+          "primary_url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          "items": [
+            "5fc92d5bec4856d8"
+          ],
+          "cover_path": "out/media/2026-12-14/research-00.jpg"
+        },
+        {
+          "headline": "DeepMind 发布 AlphaFold Kinome：1.547 亿条激酶预测",
+          "summary": "基于 AlphaFold 3 的新模型 AlphaFold Kinome 用于判断哪种丝氨酸/苏氨酸激酶会磷酸化特定位点，已在 AlphaFold 数据库中放出覆盖 6 个物种的 1.547 亿条预测。",
+          "importance": 6,
+          "primary_url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+          "items": [
+            "4d2a45bdbc56e23a"
+          ]
+        },
+        {
+          "headline": "英伟达 Nanolize：用 AI Agent 从零重写臃肿代码库",
+          "summary": "英伟达研究院提出 Nanolize，让 AI agent 对历史包袱沉重的代码库做整体重建而非逐行修补，为大规模代码现代化提供新路径。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+          "items": [
+            "9b76eb6bdfd88236"
+          ],
+          "cover_path": "out/media/2026-12-14/research-02.jpg"
+        },
+        {
+          "headline": "微软亚研：Agent 时代人机协作有时不如 AI 单干",
+          "summary": "微软亚洲研究院重新审视 agent 场景下的人机分工，指出在部分任务中人机协作反而拖累表现，人类介入的时机与粒度需要重新设计。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article",
+          "items": [
+            "9032cdaefe46054b"
+          ],
+          "cover_path": "out/media/2026-12-14/research-03.jpg"
+        },
+        {
+          "headline": "openJiuwen CoRSI 首发 FAST-Evolve，算法进化刷新多项 SOTA",
+          "summary": "openJiuwen CoRSI 提出 FAST-Evolve，以「三权分立」理念重构算法进化流程，在多项基准上刷新 SOTA。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX?utm_source=rss&utm_medium=article",
+          "items": [
+            "ef9894d12efeaa2b"
+          ],
+          "cover_path": "out/media/2026-12-14/research-04.jpg"
+        },
+        {
+          "headline": "研究发现俄罗斯方块一类游戏能抑制 AI 网络攻击",
+          "summary": "研究者发现玩俄罗斯方块等游戏可作为一种非常规手段削弱 AI 驱动的网络攻击效果，为对抗自动化攻击提供新思路。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "items": [
+            "54fc773cbd70047b"
+          ],
+          "cover_path": "out/media/2026-12-14/research-05.jpg"
+        },
+        {
+          "headline": "开放式杂乱任务，未必是 AI 永远撞不破的墙",
+          "summary": "分析指出，可验证任务是近年 AI 进步最快的地方，但开放式、标准模糊的杂乱任务并非注定无法攻克，评测方式本身正在成为瓶颈。",
+          "importance": 5,
+          "primary_url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+          "items": [
+            "a170bd395fee4279"
+          ],
+          "cover_path": "out/media/2026-12-14/research-06.jpg"
+        },
+        {
+          "headline": "用几十年管理学研究来设计 AI Agent 团队",
+          "summary": "文章梳理人类组织管理研究中的分工、沟通与质量控制经验，指出这些结论可直接迁移到多 agent 团队的结构设计中。",
+          "importance": 5,
+          "primary_url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+          "items": [
+            "75878a04a353370c"
+          ],
+          "cover_path": "out/media/2026-12-14/research-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "AWS 推出 Greenlight：为 AI 智能体生成策略并形式化验证",
+          "summary": "亚马逊云科技发布 Greenlight，可自动为 AI agent 生成行动策略并做形式化验证，目标是让 agent 行为在上线前具备可证明的安全性。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
+          "items": [
+            "9e333cc6e5bfec21"
+          ],
+          "cover_path": "out/media/2026-12-14/product-00.jpg"
+        },
+        {
+          "headline": "光鉴科技发布 Nova：第一人称具身数据采集系统",
+          "summary": "光鉴科技推出 Nova 第一人称具身数据系统，从机器人本体需求反推采集方案，试图解决 VLA 模型训练中真实环境高质量数据稀缺的瓶颈。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html",
+          "items": [
+            "c7a7380ad0d8ec65"
+          ]
+        },
+        {
+          "headline": "不抽帧、不上云：多模态大模型如何实时看懂视频",
+          "summary": "技术方案讨论在不抽帧、不上传云端的前提下，让多模态大模型在本地实时理解视频流，兼顾时延、成本与隐私。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
+          "items": [
+            "1fdb02463a61edc7"
+          ],
+          "cover_path": "out/media/2026-12-14/product-02.jpg"
+        },
+        {
+          "headline": "Google Antigravity 更新：支持对话分叉与自带 Gemini Key",
+          "summary": "Google Antigravity 发布 v2.39.0，新增对话分叉能力和自带 Gemini API Key 模式，强化开发者侧的可控性。",
+          "importance": 4,
+          "primary_url": "https://www.producthunt.com/products/google-antigravity",
+          "items": [
+            "271ea18373cc992e"
+          ]
+        },
+        {
+          "headline": "Enio：在你自己电脑上干活的本地 AI Agent",
+          "summary": "Enio 是一款本地运行的 AI agent，可直接操作用户电脑上的应用与文件，主打隐私与离线可用。",
+          "importance": 4,
+          "primary_url": "https://www.producthunt.com/products/enio",
+          "items": [
+            "f87aeac3e44cad1a"
+          ]
+        },
+        {
+          "headline": "TDSQL-C 新架构 2.0：面向 AI 时代重做云数据库底座",
+          "summary": "腾讯云 TDSQL-C 发布 2.0 新架构，围绕 AI 负载在弹性、吞吐与成本上重构云数据库底座。",
+          "importance": 3,
+          "primary_url": "https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L?utm_source=rss&utm_medium=article",
+          "items": [
+            "c0448bc4859093ae"
+          ],
+          "cover_path": "out/media/2026-12-14/product-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "Anthropic 调查 49 万用户：最想要的是 AI 安全",
+          "summary": "Anthropic 向 490,074 名 Claude 与 Claude Code 用户调研 AI 对生活的影响与期待，结果显示用户最关心的是 AI 安全，并普遍担心自己会丧失独立思考能力。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "items": [
+            "facb360b2585be3a",
+            "a11a693262148334"
+          ],
+          "cover_path": "out/media/2026-12-14/opinion-00.jpg"
+        },
+        {
+          "headline": "研究称 AI 每 15 天写出的文本量相当于整个公开互联网",
+          "summary": "sid.ai 的研究测算称，当前 LLM 产出的文本规模约每 15 天就等于人类公开互联网的总量，引发对训练数据污染与互联网内容生态的担忧，在 HN 获 400+ 热度。",
+          "importance": 6,
+          "primary_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "items": [
+            "70f3ba3f9db8ed79"
+          ],
+          "cover_path": "out/media/2026-12-14/opinion-01.jpg"
+        },
+        {
+          "headline": "报告：年轻观众正在对 AI 生成内容失去兴趣",
+          "summary": "一项面向年轻受众的调查显示，AI 生成内容的吸引力明显下滑，「AI 味」正成为劝退因素，在 Hacker News 引发 500+ 讨论。",
+          "importance": 6,
+          "primary_url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+          "items": [
+            "219a32537757e4c3"
+          ],
+          "cover_path": "out/media/2026-12-14/opinion-02.jpg"
+        },
+        {
+          "headline": "安全团队警告：针对 AI Agent 的真实攻击正在扩散",
+          "summary": "Air Security 披露名为「AI Hulud」的活跃恶意活动，专门针对 AI agent 实施攻击并在环境中横向扩散，提示 agent 权限与工具调用已成新攻击面。",
+          "importance": 5,
+          "primary_url": "https://www.air.security/blog-posts/ai-hulud",
+          "items": [
+            "2881228ebf6dc9d9"
+          ],
+          "cover_path": "out/media/2026-12-14/opinion-03.jpg"
+        },
+        {
+          "headline": "证监会：完善 AI 在证券行业安全规范应用的制度规则",
+          "summary": "证监会传达中央经济工作会议精神，明确提出完善人工智能在行业安全规范应用的制度规则，并提升资本市场基础设施安全防护能力。",
+          "importance": 5,
+          "primary_url": "https://36kr.com/newsflashes/4111871227004673?f=rss",
+          "items": [
+            "a55f2fc2c0f9e898"
+          ]
+        },
+        {
+          "headline": "大晓机器人王晓刚：具身智能不存在卖模型的生意",
+          "summary": "大晓机器人董事长王晓刚认为机器人「ChatGPT 时刻」可能大幅提前，但具身智能不会走卖模型的老路，价值在场景与系统交付。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article",
+          "items": [
+            "faf111c3292439b0"
+          ],
+          "cover_path": "out/media/2026-12-14/opinion-05.jpg"
+        },
+        {
+          "headline": "刷屏的「AI 维京人」视频，背后不止是廉价内容",
+          "summary": "TechCrunch 分析网络流行的 AI 维京人视频，指出其视觉符号与极右翼政治意象存在关联，AI 垃圾内容正在承载意识形态传播。",
+          "importance": 4,
+          "primary_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+          "items": [
+            "a4588448befa53d1"
+          ],
+          "cover_path": "out/media/2026-12-14/opinion-06.jpg"
+        },
+        {
+          "headline": "开发者吐槽：Opus 和 Sonnet 在 skills 里反复违反明文规则",
+          "summary": "一篇广为传播的开发者博客记录 Claude 系列模型在 skill 定义中持续违反显式书面规则的问题，讨论如何在前沿模型上做可靠的指令约束。",
+          "importance": 4,
+          "primary_url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+          "items": [
+            "2a4845b43b4013c5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "OpenAI 开源 Codex Skills 目录，定义 agent 技能标准",
+          "summary": "openai/skills 仓库公开 Codex 的技能目录，为编码 agent 提供可复用的技能定义与组织方式。",
+          "importance": 5,
+          "primary_url": "https://github.com/openai/skills",
+          "items": [
+            "d13888914e3e505b"
+          ],
+          "cover_path": "out/media/2026-12-14/opensource-00.jpg"
+        },
+        {
+          "headline": "谷歌开源 ABFS，为超大 Git 仓库提速",
+          "summary": "谷歌开源 ABFS，针对大型 Git 仓库的读写与检出瓶颈做优化，助力超大规模代码库的开发效率。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo?utm_source=rss&utm_medium=article",
+          "items": [
+            "9f40d1399b6f9d6f"
+          ],
+          "cover_path": "out/media/2026-12-14/opensource-01.jpg"
+        },
+        {
+          "headline": "昇腾开源生态迈入原生共建：90+ 社区、3500 万行代码",
+          "summary": "昇腾披露其开源生态已覆盖 90 多个社区、3500 万行代码，从适配移植阶段进入原生共建阶段。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO?utm_source=rss&utm_medium=article",
+          "items": [
+            "b3c201f940d80da1"
+          ],
+          "cover_path": "out/media/2026-12-14/opensource-02.jpg"
+        },
+        {
+          "headline": "context-mode：把工具输出挡在编码 Agent 上下文之外",
+          "summary": "免费本地插件 context-mode 用沙箱和 SQLite FTS5 检索替代把工具输出塞进上下文，声称可减少 99% 的上下文字节，兼容 Claude Code、Codex、Gemini CLI 等十余种 agent。",
+          "importance": 5,
+          "primary_url": "https://github.com/mksglu/context-mode",
+          "items": [
+            "318ad11799c39e8f"
+          ],
+          "cover_path": "out/media/2026-12-14/opensource-03.jpg"
+        },
+        {
+          "headline": "Wan2.2 开源视频生成模型持续霸榜",
+          "summary": "Wan-Video 的 Wan2.2 作为开放的大规模视频生成模型，持续位列 GitHub 趋势榜，是当前开源视频生成的主要基线之一。",
+          "importance": 5,
+          "primary_url": "https://github.com/Wan-Video/Wan2.2",
+          "items": [
+            "0bc23121aa2c2797"
+          ],
+          "cover_path": "out/media/2026-12-14/opensource-04.jpg"
+        },
+        {
+          "headline": "Simon Willison 发布 shot-scraper video，让 Agent 自录演示",
+          "summary": "shot-scraper 新增 video 命令，可自动录制浏览器操作过程，方便编码 agent 为自己的工作产出演示视频。",
+          "importance": 4,
+          "primary_url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+          "items": [
+            "85e7ba649ed6ddc3"
+          ],
+          "cover_path": "out/media/2026-12-14/opensource-05.jpg"
+        },
+        {
+          "headline": "Shannon：会真打漏洞的 AI 渗透测试员",
+          "summary": "KeygraphHQ 开源 Shannon，分析源码定位攻击面并实际执行利用以验证漏洞，把 AI 渗透测试从建议推进到可复现证据。",
+          "importance": 4,
+          "primary_url": "https://github.com/KeygraphHQ/shannon",
+          "items": [
+            "629cc3aebd37be8d"
+          ],
+          "cover_path": "out/media/2026-12-14/opensource-06.jpg"
+        },
+        {
+          "headline": "NousResearch 开源 hermes-agent：可随使用成长的 Agent",
+          "summary": "NousResearch 发布 hermes-agent，主打随交互持续积累能力的 agent 框架，登上 GitHub 趋势榜。",
+          "importance": 4,
+          "primary_url": "https://github.com/NousResearch/hermes-agent",
+          "items": [
+            "e3d54a392be8d634"
+          ],
+          "cover_path": "out/media/2026-12-14/opensource-07.jpg"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-14"
+}
