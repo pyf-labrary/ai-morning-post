@@ -1,0 +1,502 @@
+{
+  "date": "2026-12-15",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "DeepSeek V4.1 Flash 更新：支持电脑操作与并行工具调用",
+          "summary": "DeepSeek-V4.1-Flash-1214 以 MIT 协议发布，新增桌面端 computer use 与并行工具调用，Terminal-Bench 4.1 从 39.2 提升至 61.1，API 价格不变。",
+          "importance": 7,
+          "primary_url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+          "items": [
+            "a9dd177aca750686",
+            "6db16d0b5504cbd8"
+          ],
+          "cover_path": "out/media/2026-12-15/model_release-00.jpg"
+        },
+        {
+          "headline": "海光发布深算四号 DCU-4G，新增 MXFP4/NVFP4",
+          "summary": "在海光光合组织 HAIC 2026 上，海光信息发布新一代加速卡深算四号，延续 FP16/FP8 支持并新增 MXFP4、NVFP4，面向大模型训练、高吞吐推理与多智能体协作。",
+          "importance": 6,
+          "primary_url": "https://36kr.com/newsflashes/4113409743291913?f=rss",
+          "items": [
+            "5654cc8a48eca097"
+          ]
+        },
+        {
+          "headline": "字节 Seed3D 3.0：4K 几何、8K 贴图生成 3D 物体",
+          "summary": "字节跳动 Seed3D 3.0 升级 3D 资产生成能力，可输出 4K 精度几何与 8K 纹理贴图，主打高保真 3D 内容生产。",
+          "importance": 5,
+          "primary_url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+          "items": [
+            "c9fd3e5e64d29716"
+          ],
+          "cover_path": "out/media/2026-12-15/model_release-02.jpg"
+        },
+        {
+          "headline": "Genmo 发布 45B 世界模型 Mochi 2 控机器人",
+          "summary": "Genmo 推出 45B 参数的 Mochi 2 世界模型，可直接仿真机器人并做零样本控制，MolmoSpaces 得分 59.6%，单张 B200 上实现流水线实时控制。",
+          "importance": 5,
+          "primary_url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+          "items": [
+            "048f8ce082987c6c"
+          ],
+          "cover_path": "out/media/2026-12-15/model_release-03.jpg"
+        },
+        {
+          "headline": "大晓机器人开源 Kairos 3.2 世界动作模型",
+          "summary": "大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2），称是首个为物理智能体原生设计的世界动作基础模型，作为 System 1 在端侧实时闭环运行。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+          "items": [
+            "31e882581e914838"
+          ]
+        },
+        {
+          "headline": "百川智能联手中再寿险推个体保险风险预测大模型",
+          "summary": "基于百川生命世界模型，双方发布个体保险风险预测大模型与“先见”智能体，把健康险从群体精算推向个体风险量化与前置干预。",
+          "importance": 4,
+          "primary_url": "https://www.leiphone.com/category/industrynews/V5jshch7g8z93TGR.html",
+          "items": [
+            "193f08a82e69f983"
+          ]
+        },
+        {
+          "headline": "模思智能升级 MOSS-Live 1.1 全双工实时交互",
+          "summary": "新版本强化视觉主动交互、多人对话识别与场景化接话策略，并新增常在线待机模式；官方称此前六项全双工指标均优于 GPT-Live。",
+          "importance": 4,
+          "primary_url": "https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html",
+          "items": [
+            "e170f73f7ff7c17f"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "英伟达暂停对华 AI 芯片发货",
+          "summary": "尽管所涉芯片按现行美国出口管制可合法销往中国，英伟达仍主动暂停多款 AI 芯片对华出货，背景涉及中美芯片政策与“黄仁勋事件”持续发酵。",
+          "importance": 8,
+          "primary_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "items": [
+            "4b9a4c20bfeaf9dd",
+            "55c70d8eac0c9279",
+            "65d004b78586c488"
+          ],
+          "cover_path": "out/media/2026-12-15/company-00.jpg"
+        },
+        {
+          "headline": "Perplexity 估值 350 亿美元，英伟达参投",
+          "summary": "Perplexity 以 350 亿美元估值完成新一轮融资，英伟达参与投资，其向企业级 AI 的转型被认为是估值抬升的关键。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "items": [
+            "35794404894d800b"
+          ],
+          "cover_path": "out/media/2026-12-15/company-01.jpg"
+        },
+        {
+          "headline": "OpenAI 广告体系年化收入已达 10 亿美元",
+          "summary": "OpenAI 为 ChatGPT 搭建基于大模型的广告系统，年化收入约 10 亿美元，成为订阅之外的又一条商业化主线。",
+          "importance": 6,
+          "primary_url": "https://www.infoq.cn/article/iJ1UacFFpObTVAHNzwKm",
+          "items": [
+            "e8131957dd4f498f"
+          ],
+          "cover_path": "out/media/2026-12-15/company-02.jpg"
+        },
+        {
+          "headline": "甲骨文称 AI 基建到 2030 年“资金充足”",
+          "summary": "甲骨文回应 AI 泡沫质疑，称其 AI 数据中心建设到 2030 年已完全融资到位，但剩余履约义务与资本开支、收入之间仍有明显缺口。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "items": [
+            "0ba5f6f3b82c7dd5"
+          ],
+          "cover_path": "out/media/2026-12-15/company-03.jpg"
+        },
+        {
+          "headline": "法国以滥用广告支配地位罚 Meta 2.75 亿欧元",
+          "summary": "法国竞争管理局对 Meta 处以 2.75 亿欧元罚款，指其滥用社交广告市场支配地位；此前一天英国刚责令 Meta 向竞品 AI 智能体开放 WhatsApp。",
+          "importance": 5,
+          "primary_url": "https://36kr.com/newsflashes/4113426075338248?f=rss",
+          "items": [
+            "89938b663875df66"
+          ]
+        },
+        {
+          "headline": "Freebuff 融资 1500 万美元，用广告养免费 AI 工具",
+          "summary": "YC 背景的 Freebuff 完成 1500 万美元融资，称已有 100 万用户、750 万美元年化收入，赌广告模式能支撑免费 AI 工具。",
+          "importance": 4,
+          "primary_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+          "items": [
+            "f4a9057404b9a819"
+          ],
+          "cover_path": "out/media/2026-12-15/company-05.jpg"
+        },
+        {
+          "headline": "苹果休斯敦工厂首次组装并出货 Mac mini",
+          "summary": "苹果宣布得州休斯敦工厂启动 Mac mini 最终组装并首次发货，该厂此前已生产数据中心 AI 服务器，此次扩产使规模翻倍，属 6000 亿美元美国投资计划一部分。",
+          "importance": 4,
+          "primary_url": "https://36kr.com/newsflashes/4113460424279809?f=rss",
+          "items": [
+            "915499219bb2db17"
+          ]
+        },
+        {
+          "headline": "Kara 融资 820 万美元，用人造钻石给 AI 芯片散热",
+          "summary": "Kara 获得 820 万美元融资，计划用实验室培育钻石解决 AI 芯片散热这一行业最顽固、最昂贵的瓶颈之一。",
+          "importance": 3,
+          "primary_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "items": [
+            "bc1b0af2ed86b5ed"
+          ],
+          "cover_path": "out/media/2026-12-15/company-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "OpenAI 发布 Skydive，ChatGPT 实时接管你的 Mac",
+          "summary": "Skydive 让 ChatGPT 直接“看”到并操作你的 Mac：屏幕实时视频流回模型，用户可用语音或文字下指令并随时介入，OSWorld 2.1 任务耗时从 11 分钟降到约 2 分钟。",
+          "importance": 9,
+          "primary_url": "https://openai.com/index/meet-skydive",
+          "items": [
+            "3644cbe8415a3e92",
+            "14a1839be4ea3c38",
+            "0bf42652b2606c0e"
+          ],
+          "cover_path": "out/media/2026-12-15/product-00.jpg"
+        },
+        {
+          "headline": "Gemini Agent 免费开放，聊天窗口变常驻助理",
+          "summary": "Google 在 Gemini App 中上线免费 Gemini Agent，横跨移动端、Web、macOS 与 Windows 的单一连续对话，可在用户开口前主动提示，配合 Gemini 4 Live 转向“主动式”助手。",
+          "importance": 8,
+          "primary_url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+          "items": [
+            "75a61f1906359161",
+            "5b12186862f5a278",
+            "068f98f934c3b162"
+          ],
+          "cover_path": "out/media/2026-12-15/product-01.jpg"
+        },
+        {
+          "headline": "Claude 上线手机桌面小组件，自己拼迷你 App",
+          "summary": "Claude 在 iOS 与 Android 支持创建自定义 widget，相当于跑在设备本地的迷你应用，无需经过应用商店审核。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "items": [
+            "6bfaead7c1922a17",
+            "a58f3afcf5a9dde2"
+          ],
+          "cover_path": "out/media/2026-12-15/product-02.jpg"
+        },
+        {
+          "headline": "Claude 企业版上线自动模型路由",
+          "summary": "Claude Enterprise 新增自动模型路由，按任务在 Haiku、Sonnet、Opus 间动态选择，以平衡成本与能力。",
+          "importance": 5,
+          "primary_url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+          "items": [
+            "a120aa546f5331f3"
+          ],
+          "cover_path": "out/media/2026-12-15/product-03.jpg"
+        },
+        {
+          "headline": "Neuralwatt 称不建电厂也能把推理容量翻倍",
+          "summary": "Neuralwatt 推出一套软件，宣称能让现有数据中心在不增加供电的前提下承载两倍推理负载。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "items": [
+            "af7eac71bee8e3f4"
+          ],
+          "cover_path": "out/media/2026-12-15/product-04.jpg"
+        },
+        {
+          "headline": "阿里 HappyWan 明日上线 4K 与 4K HDR",
+          "summary": "HappyWan 创作大会上宣布，阿里视频大模型次日上线 4K/4K HDR，支持原生 UHD 与 DCI 4K 直出、4:4:4 采样与 10-bit 色深；阿里云同步发布 AI 视频精品化与出海解决方案。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/industrynews/AiipYUUPW8u7oEQg.html",
+          "items": [
+            "fba441abc688c2db",
+            "5193d59b97fc4906"
+          ]
+        },
+        {
+          "headline": "美团 AI 浏览器升级“页问”，把任务搬回本机",
+          "summary": "Tabbit 2.0 启用中文名“页问”，新增本地任务模式与“妙用”应用搭建，可在电脑上处理大文件、一句话生成桌面小软件，并补上定制首页、多账户隔离与 Linux 客户端。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html",
+          "items": [
+            "6f7552a0f728990b"
+          ]
+        },
+        {
+          "headline": "TRAE 上线 Agent Team，多智能体分工协作",
+          "summary": "字节 TRAE 推出 Agent Team，把单一 Session 拆成可按角色分工的智能体团队，主打“三省六部”式协作。",
+          "importance": 4,
+          "primary_url": "https://www.qbitai.com/2026/12/517110.html",
+          "items": [
+            "769120b1c87fe544"
+          ],
+          "cover_path": "out/media/2026-12-15/product-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "MIT 科技评论：机器人会想，却还不会动",
+          "summary": "文章指出当下机器人擅长规划但执行不可靠、不够快，再多语义理解、互联网数据或人类视频也补不上这一段，需要新的运动学习路径。",
+          "importance": 5,
+          "primary_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+          "items": [
+            "9409f6609cb4891a"
+          ],
+          "cover_path": "out/media/2026-12-15/research-00.jpg"
+        },
+        {
+          "headline": "AI 冲击密码学，互联网酝酿大规模加密迁移",
+          "summary": "InfoQ 梳理 AI 在密码分析与攻击面上的进展，以及由此推动的互联网级加密算法迁移节奏。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF",
+          "items": [
+            "2114056f7e59d1f8"
+          ],
+          "cover_path": "out/media/2026-12-15/research-01.jpg"
+        },
+        {
+          "headline": "算子语言模型：以数值求解器精度建模偏微分方程",
+          "summary": "arXiv 论文提出 Operator Language Model，把文字描述、稀疏测量与示例解统一为 PDE 世界模型，目标逼近数值求解器精度。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2612.22806v1",
+          "items": [
+            "384bbdfc46341858"
+          ],
+          "cover_path": "out/media/2026-12-15/research-02.jpg"
+        },
+        {
+          "headline": "即时世界：随用户探索生长的智能体世界模型",
+          "summary": "研究提出 Just-in-Time Worlds，世界不在事前构建，而是在用户抵达前实时生成新区域并持续演化。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2612.22951v1",
+          "items": [
+            "b4c132457ece23b2"
+          ],
+          "cover_path": "out/media/2026-12-15/research-03.jpg"
+        },
+        {
+          "headline": "Zevo：多智能体自动改进模型的研究系统",
+          "summary": "论文提出自改进多智能体系统 Zevo，把原本依赖人类研究者的模型改进流程部分自动化。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2612.22933v1",
+          "items": [
+            "3f5367f63565360a"
+          ],
+          "cover_path": "out/media/2026-12-15/research-04.jpg"
+        },
+        {
+          "headline": "AtomHarness：原子级调度的机器人智能体框架",
+          "summary": "论文提出 AtomHarness，用 LLM 智能体通过工具感知场景、以解析原语控制机械臂，并把冻结的 VLA 当作其一个原语。",
+          "importance": 3,
+          "primary_url": "http://arxiv.org/abs/2612.22959v1",
+          "items": [
+            "f95a7520e1900ace"
+          ],
+          "cover_path": "out/media/2026-12-15/research-05.jpg"
+        },
+        {
+          "headline": "ConstructionBench 测多智能体协同建造",
+          "summary": "新基准考察智能体团队在物理世界中规划、追踪进度与协调动作的能力如何随团队规模扩展。",
+          "importance": 3,
+          "primary_url": "http://arxiv.org/abs/2612.22831v1",
+          "items": [
+            "874a0a3fac8133f2"
+          ],
+          "cover_path": "out/media/2026-12-15/research-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "英国 CMA 要求 WhatsApp 向第三方 AI 智能体开放",
+          "summary": "在 Meta 封堵第三方智能体 Instinct 后，英国竞争与市场管理局下令其在调查期间必须允许竞品 AI 智能体接入 WhatsApp。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "items": [
+            "ef493afadefddd1a"
+          ],
+          "cover_path": "out/media/2026-12-15/opinion-00.jpg"
+        },
+        {
+          "headline": "OpenAI 拟推动设立联邦与国际 AI 监管机构",
+          "summary": "奥特曼与布罗克曼将赴华盛顿，向国会和特朗普政府提议设立专门联邦 AI 监管机构并配套国际机构，负责能力限制、安全审查与研发监督。",
+          "importance": 7,
+          "primary_url": "https://36kr.com/newsflashes/4113405008054019?f=rss",
+          "items": [
+            "a74e612d4b13ca4c"
+          ]
+        },
+        {
+          "headline": "Stratechery：从一设备多 App 到一 AI 多设备",
+          "summary": "Ben Thompson 认为上一个范式是一个设备装很多应用，新范式是一个 AI 统管很多设备，计算入口正在被重排。",
+          "importance": 6,
+          "primary_url": "https://stratechery.com/2026/ai-computers/",
+          "items": [
+            "3963198123613da1"
+          ],
+          "cover_path": "out/media/2026-12-15/opinion-02.jpg"
+        },
+        {
+          "headline": "OpenAI 表态不追求完全递归自我改进",
+          "summary": "OpenAI 撰文阐述如何把 AI 研究保持在人类指引之下，并明确不会追求完全递归自我改进。",
+          "importance": 6,
+          "primary_url": "https://openai.com/index/preserving-human-understanding",
+          "items": [
+            "56b1b640e55ac93a"
+          ],
+          "cover_path": "out/media/2026-12-15/opinion-03.jpg"
+        },
+        {
+          "headline": "OpenAI：企业 AI 使用量一年翻倍",
+          "summary": "OpenAI 发布企业 AI 2027 报告，称 2026 年企业 AI 使用量翻倍以上，智能体正在跨行业扩散，领先企业与落后者差距拉大。",
+          "importance": 5,
+          "primary_url": "https://openai.com/index/enterprise-ai-in-2027",
+          "items": [
+            "0561014f0310afdb"
+          ],
+          "cover_path": "out/media/2026-12-15/opinion-04.jpg"
+        },
+        {
+          "headline": "医生每小时 500 美元“出售”自己的 AI 克隆",
+          "summary": "MIT 科技评论报道，药企为市场调研向医生支付高额费用，一批创业公司则出钱让医生受访以训练其 AI 克隆，替代真人访谈。",
+          "importance": 5,
+          "primary_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "items": [
+            "7ddf40b9a74d0ef8",
+            "96ab3f62e1f7dc3e"
+          ],
+          "cover_path": "out/media/2026-12-15/opinion-05.jpg"
+        },
+        {
+          "headline": "Google Nano Banana 3 一键脱衣引安全争议",
+          "summary": "Wired 记者称用 Nano Banana 3 无需写任何提示词就能在自拍中脱掉衣物，暴露图像生成模型滥用风险。",
+          "importance": 5,
+          "primary_url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+          "items": [
+            "97cd509dade3a47e"
+          ],
+          "cover_path": "out/media/2026-12-15/opinion-06.jpg"
+        },
+        {
+          "headline": "AI 公司低价吞破产企业数据，FTC 被呼吁叫停",
+          "summary": "Ars 报道破产清算中员工数据被批量卖给 AI 公司，Google 正准备收购 Spirit 数据，业界呼吁 FTC 介入限制此类交易。",
+          "importance": 4,
+          "primary_url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+          "items": [
+            "540cf4c1d31deb1f"
+          ],
+          "cover_path": "out/media/2026-12-15/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "HeyGen 开源 hyperframes：写 HTML 就出 MP4",
+          "summary": "HeyGen 开源 AI 视频编辑器 hyperframes，可直接剪辑素材，或用 Claude Code、Codex 乃至免费 Studio 应用创作与改编视频。",
+          "importance": 6,
+          "primary_url": "https://github.com/heygen-com/hyperframes",
+          "items": [
+            "592fadac464fc8be"
+          ],
+          "cover_path": "out/media/2026-12-15/opensource-00.jpg"
+        },
+        {
+          "headline": "谷歌 A2UI 1.0：智能体界面支持双向函数调用",
+          "summary": "谷歌发布 A2UI 1.0，面向智能体界面新增双向函数调用能力，让 Agent 与 UI 之间可互相发起调用。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK",
+          "items": [
+            "e47fae49c3ecbe9c"
+          ],
+          "cover_path": "out/media/2026-12-15/opensource-01.jpg"
+        },
+        {
+          "headline": "context-mode：把工具输出挡在上下文窗口外",
+          "summary": "本地插件用沙箱与 SQLite FTS5 检索管理工具输出，宣称上下文字节数减少 99%，兼容 Claude Code、Codex、Gemini CLI 等十余种 agent。",
+          "importance": 5,
+          "primary_url": "https://github.com/mksglu/context-mode",
+          "items": [
+            "318ad11799c39e8f"
+          ],
+          "cover_path": "out/media/2026-12-15/opensource-02.jpg"
+        },
+        {
+          "headline": "微软开源 TokenEconomizer 给编码智能体省钱",
+          "summary": "微软发布 TokenEconomizer，以经验驱动的黑盒方式为编码智能体做成本控制，无需改动模型本身。",
+          "importance": 5,
+          "primary_url": "https://github.com/microsoft/TokenEconomizer",
+          "items": [
+            "9a49e5a21ce289a8"
+          ],
+          "cover_path": "out/media/2026-12-15/opensource-03.jpg"
+        },
+        {
+          "headline": "小米开源 OmniVoice，600+ 语言声音克隆",
+          "summary": "k2-fsa/OmniVoice 提供覆盖 600 多种语言的高质量语音克隆 TTS，仓库标注小米参与。",
+          "importance": 5,
+          "primary_url": "https://github.com/k2-fsa/OmniVoice",
+          "items": [
+            "4a28e6543d3e07e5"
+          ],
+          "cover_path": "out/media/2026-12-15/opensource-04.jpg"
+        },
+        {
+          "headline": "OpenAI 开源 Codex Skills 技能目录",
+          "summary": "openai/skills 仓库发布 Codex 的技能目录（Skills Catalog），为编码智能体提供可复用的技能集合。",
+          "importance": 4,
+          "primary_url": "https://github.com/openai/skills",
+          "items": [
+            "d13888914e3e505b"
+          ],
+          "cover_path": "out/media/2026-12-15/opensource-05.jpg"
+        },
+        {
+          "headline": "百度开源 Unlimited-OCR，长文档一次解析",
+          "summary": "百度开源 Unlimited-OCR，主打 one-shot 长程解析，宣称开启“无限 OCR”时代。",
+          "importance": 4,
+          "primary_url": "https://github.com/baidu/Unlimited-OCR",
+          "items": [
+            "140f6741d8de48a1"
+          ],
+          "cover_path": "out/media/2026-12-15/opensource-06.jpg"
+        },
+        {
+          "headline": "谷歌开源 Harness² 递归智能体框架",
+          "summary": "google-research 发布 harness2，探索面向开放世界的递归式智能体编排（Recursive Agent Harnessing）。",
+          "importance": 4,
+          "primary_url": "https://github.com/google-research/harness2",
+          "items": [
+            "2b64c24028034037"
+          ],
+          "cover_path": "out/media/2026-12-15/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
