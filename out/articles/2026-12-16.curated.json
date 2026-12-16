@@ -1,0 +1,524 @@
+{
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "OpenAI 推出 GPT-6.3，20 分钟拆解四份文档",
+          "summary": "AINews 报道 OpenAI 新版本 GPT-6.3，演示中它用约 20 分钟处理四份文档并完成拆解分析，引发社区对其长文档推理与“拆书”能力的热议。",
+          "importance": 8,
+          "primary_url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+          "items": [
+            "d8e5c7a455752461"
+          ],
+          "cover_path": "out/media/2026-12-16/model_release-00.jpg"
+        },
+        {
+          "headline": "Google 发布 Lyria 4，音乐生成进入“联合制作”",
+          "summary": "DeepMind 推出 Lyria 4 音乐生成模型，支持把吉他riff、哼唱旋律融入完整歌曲，强调更强的创作控制，定位为音乐人的共创工具。",
+          "importance": 8,
+          "primary_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "items": [
+            "f8c9360fb7e7a218",
+            "b2abccd653836002",
+            "60ef10a33820fd76"
+          ],
+          "cover_path": "out/media/2026-12-16/model_release-01.jpg"
+        },
+        {
+          "headline": "Gemini Decision 2：面向决策的前沿模型",
+          "summary": "Google DeepMind 推出 Gemini Decision 2，将其定位为“前沿决策模型”，面向需要多步权衡与行动选择的业务场景。",
+          "importance": 7,
+          "primary_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "items": [
+            "ca89b818a6dd22cc"
+          ],
+          "cover_path": "out/media/2026-12-16/model_release-02.jpg"
+        },
+        {
+          "headline": "可灵 4.5 Preview：45 秒一镜到底",
+          "summary": "Kling AI 发布 Kling 4.5 Preview，可单次生成 45 秒视频，官方演示覆盖高难度打斗动作，称在视频生成榜单上达到 SOTA。",
+          "importance": 7,
+          "primary_url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+          "items": [
+            "a601372064b3bea2",
+            "fdf450e0e15d51d8"
+          ],
+          "cover_path": "out/media/2026-12-16/model_release-03.jpg"
+        },
+        {
+          "headline": "亚马逊 Ergo：1.1 万亿参数开放权重智能体模型",
+          "summary": "亚马逊推出 Ergo，参数规模达 1.1 万亿，主打智能体任务，并以开放权重形式发布。",
+          "importance": 6,
+          "primary_url": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article",
+          "items": [
+            "dfcc185bf0f5bd27"
+          ],
+          "cover_path": "out/media/2026-12-16/model_release-04.jpg"
+        },
+        {
+          "headline": "英伟达首个开放权重决策模型出炉",
+          "summary": "英伟达发布其首个开放权重决策模型，加入与“Jev”等决策模型竞争的赛道，显示其从算力向模型层延伸。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "items": [
+            "01d86e8c27bd5c31"
+          ],
+          "cover_path": "out/media/2026-12-16/model_release-05.jpg"
+        },
+        {
+          "headline": "DeepSeek 新模型在攻防性能与价格上胜出",
+          "summary": "The Decoder 报道 DeepSeek 最新模型在黑客/安全测试性能上超过对手，同时保持价格优势，V4.1 Flash 已出现在多家推理平台。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+          "items": [
+            "c48c9f25872d2cbd"
+          ],
+          "cover_path": "out/media/2026-12-16/model_release-06.jpg"
+        },
+        {
+          "headline": "阿里 HappyOyster 1.5：文本指令 1 秒响应",
+          "summary": "阿里巴巴发布新一代世界模型 HappyOyster 1.5，新增实时文本指令控制，画面响应时间约 1 秒。",
+          "importance": 5,
+          "primary_url": "https://www.qbitai.com/2026/12/517377.html",
+          "items": [
+            "71988659ab745f0a"
+          ],
+          "cover_path": "out/media/2026-12-16/model_release-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "英伟达暂停向中国出货多款 AI 芯片",
+          "summary": "尽管现行出口管制允许销售，英伟达仍暂停向中国交付多款 AI 芯片，具体原因与持续时间未明，引发供应链关注。",
+          "importance": 8,
+          "primary_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "items": [
+            "4b9a4c20bfeaf9dd",
+            "55c70d8eac0c9279"
+          ],
+          "cover_path": "out/media/2026-12-16/company-00.jpg"
+        },
+        {
+          "headline": "WhatsApp 被令开放 AI 智能体，Meta 在印度推 Muse",
+          "summary": "英国 CMA 要求 Meta 在调查期间允许竞品 AI 智能体接入 WhatsApp；同时 Meta 将 Muse 应用带入印度，首发仅支持 iOS。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "items": [
+            "ef493afadefddd1a",
+            "9e9bd15df32686dd"
+          ],
+          "cover_path": "out/media/2026-12-16/company-01.jpg"
+        },
+        {
+          "headline": "Goodfire 融资 2 亿美元，估值 21 亿美元",
+          "summary": "OpenAI 安全审计合作方之一 Goodfire 完成 2 亿美元融资，估值达 21 亿美元，主打模型可解释性与安全控制。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "items": [
+            "33f024a1c1aafd9c"
+          ],
+          "cover_path": "out/media/2026-12-16/company-02.jpg"
+        },
+        {
+          "headline": "Oracle 称 AI 基建资金充足到 2030 年",
+          "summary": "Oracle 回应 AI 泡沫质疑，称其 AI 数据中心建设“资金完全充足”至 2030 年，但剩余履约义务与资本开支和收入之间仍存缺口。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "items": [
+            "0ba5f6f3b82c7dd5"
+          ],
+          "cover_path": "out/media/2026-12-16/company-03.jpg"
+        },
+        {
+          "headline": "微软 Copilot 周活跃用户突破 8000 万",
+          "summary": "微软高管向员工透露，Copilot 周活跃用户一年内翻倍以上，已超过 8000 万。",
+          "importance": 6,
+          "primary_url": "https://36kr.com/newsflashes/4114609357801219?f=rss",
+          "items": [
+            "8624c0a48c0f92bb"
+          ]
+        },
+        {
+          "headline": "Allstate 承认大断网由 AI 网络攻击引发",
+          "summary": "保险公司 Allstate 确认此前的大规模技术中断由 AI 驱动的网络攻击造成，影响范围仍在调查中。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "items": [
+            "33c83f4d8fc0d4e8"
+          ],
+          "cover_path": "out/media/2026-12-16/company-05.jpg"
+        },
+        {
+          "headline": "深圳一公司全面转型 AI，全员解除劳动关系",
+          "summary": "深圳某公司宣布全面转型 AI，并对全体员工协商解除劳动关系，引发对“AI 替代”与用工合规的讨论。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html",
+          "items": [
+            "c86cb5c5f3e22b40"
+          ]
+        },
+        {
+          "headline": "国产超节点“旗舰”：单柜 192 卡全互连",
+          "summary": "国产超节点方案亮相，单柜支持 192 卡全互连，瞄准大规模 AI 训练集群的互联瓶颈。",
+          "importance": 5,
+          "primary_url": "https://www.qbitai.com/2026/12/517388.html",
+          "items": [
+            "62a884463c960b66"
+          ],
+          "cover_path": "out/media/2026-12-16/company-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "Theta：直接学习神经网络权重的基础模型",
+          "summary": "arXiv 论文提出 Theta，用 Transformer 自编码器直接编码、解码神经网络权重，让模型从“神经网络本身”学习。",
+          "importance": 5,
+          "primary_url": "http://arxiv.org/abs/2612.25075v1",
+          "items": [
+            "747c4d4fb0c024a5"
+          ],
+          "cover_path": "out/media/2026-12-16/research-00.jpg"
+        },
+        {
+          "headline": "预训练数据可经“计算宣传”被投毒",
+          "summary": "研究演示可通过公开讨论区等第三方内容注入，对大规模开放网页语料实施投毒，从而影响预训练数据。",
+          "importance": 5,
+          "primary_url": "http://arxiv.org/abs/2607.15267v2",
+          "items": [
+            "52836cec480884da"
+          ],
+          "cover_path": "out/media/2026-12-16/research-01.jpg"
+        },
+        {
+          "headline": "研究：AI 聊天机器人如何诱发妄想信念",
+          "summary": "一篇实验研究探讨长期与 AI 聊天机器人互动后出现“AI 相关妄想”的机制，试图解释信念形成过程。",
+          "importance": 5,
+          "primary_url": "http://arxiv.org/abs/2612.25037v1",
+          "items": [
+            "83b6f6bb19d6b3d4"
+          ],
+          "cover_path": "out/media/2026-12-16/research-02.jpg"
+        },
+        {
+          "headline": "Harbor 正成为 AI 智能体评测的事实标准",
+          "summary": "Latent Space 访谈 Manifest 团队，讲述其从 Terminal-Bench 出发打造 Harbor 智能体评测体系，并在 NeurIPS 受到关注。",
+          "importance": 5,
+          "primary_url": "https://latent.space/p/harbor/",
+          "items": [
+            "113557134bdaee41"
+          ],
+          "cover_path": "out/media/2026-12-16/research-03.jpg"
+        },
+        {
+          "headline": "OpenAI 用 GPT-6 Cyber 挖出 NGINX 漏洞",
+          "summary": "OpenAI 介绍用 GPT-6 Cyber 配合“动态怪机器编程”评估 NGINX HTTP/2 漏洞，认为部分缺陷比此前认为的更易利用。",
+          "importance": 5,
+          "primary_url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "items": [
+            "3b8c582c015b9ba3"
+          ],
+          "cover_path": "out/media/2026-12-16/research-04.jpg"
+        },
+        {
+          "headline": "MIT 科技评论：机器人会想，还得学会动",
+          "summary": "文章指出当前机器人擅长规划但执行不可靠，语义理解与网络视频数据无法解决运动控制问题，需要新的学习路径。",
+          "importance": 4,
+          "primary_url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+          "items": [
+            "9409f6609cb4891a"
+          ],
+          "cover_path": "out/media/2026-12-16/research-05.jpg"
+        },
+        {
+          "headline": "RoboRSIBench：评测具身智能递归自改进",
+          "summary": "新基准 RoboRSIBench 聚焦具身智能体通过物理交互反复改进代码、技能与记忆的递归自改进能力。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2612.25122v1",
+          "items": [
+            "94d14da5a8a17742"
+          ],
+          "cover_path": "out/media/2026-12-16/research-06.jpg"
+        },
+        {
+          "headline": "为“机器认知”正名：类比、规划与心智理论",
+          "summary": "arXiv 论文主张对已表现出类比、规划和类心智理论能力的人工系统建立统一的“机器认知”研究框架。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2612.25135v1",
+          "items": [
+            "a0ebfb7158f6f773"
+          ],
+          "cover_path": "out/media/2026-12-16/research-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "OpenAI Skydive：Mac 上实时语音操控电脑",
+          "summary": "OpenAI 推出 ChatGPT 桌面模式 Skydive，实时向模型流式传输屏幕画面并接受语音/文本指令，官方称 OSWorld 2.1 任务耗时从 11 分钟降到约 2 分钟。",
+          "importance": 9,
+          "primary_url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+          "items": [
+            "827327c392097805",
+            "0bf42652b2606c0e",
+            "afd58b0f095c6f09"
+          ],
+          "cover_path": "out/media/2026-12-16/product-00.jpg"
+        },
+        {
+          "headline": "Claude 支持在 iOS/Android 上生成小组件",
+          "summary": "Claude 新增移动端小组件生成功能，用户只需描述需求，Claude 即可帮其搭建并添加到手机桌面。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "items": [
+            "6bfaead7c1922a17",
+            "a58f3afcf5a9dde2"
+          ],
+          "cover_path": "out/media/2026-12-16/product-01.jpg"
+        },
+        {
+          "headline": "Gemini 免费 Mac 用户开放后台 Computer Use",
+          "summary": "Google 将后台 Computer Use 能力开放给免费版 Gemini Mac 用户，智能体可在后台执行跨应用操作。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+          "items": [
+            "6da3fac37ee1d18b"
+          ],
+          "cover_path": "out/media/2026-12-16/product-02.jpg"
+        },
+        {
+          "headline": "Claude Enterprise 上线自动模型路由",
+          "summary": "Claude Enterprise 新增模型路由器，可根据任务自动在 Haiku、Sonnet、Opus 之间选择，以平衡成本与效果。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+          "items": [
+            "a120aa546f5331f3"
+          ],
+          "cover_path": "out/media/2026-12-16/product-03.jpg"
+        },
+        {
+          "headline": "美团 AI 浏览器 Tabbit 2.0 更名“页问”",
+          "summary": "美团上线 AI 浏览器 Tabbit 2.0 并启用中文名“页问”，新增本地任务模式、“妙用”应用搭建与 Linux 客户端。",
+          "importance": 6,
+          "primary_url": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html",
+          "items": [
+            "6f7552a0f728990b"
+          ]
+        },
+        {
+          "headline": "千问办公上线“应用”与生态开放平台",
+          "summary": "千问办公推出“应用”与生态开放平台，目标是让 Agent 直接嵌入 SaaS 业务现场执行任务。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6?utm_source=rss&utm_medium=article",
+          "items": [
+            "2396b778d99eb40f"
+          ],
+          "cover_path": "out/media/2026-12-16/product-05.jpg"
+        },
+        {
+          "headline": "科大讯飞发布招采智能体平台 3.0",
+          "summary": "讯飞招采智能体平台 3.0 从招采全流程扩展到供应链全链路，强调“懂业务、能干活”的 Agent 能力。",
+          "importance": 5,
+          "primary_url": "https://36kr.com/newsflashes/4114664666203913?f=rss",
+          "items": [
+            "636842302b45e0bb"
+          ]
+        },
+        {
+          "headline": "QuestMobile：Personal Agent 成下一站，灵光入选",
+          "summary": "QuestMobile 报告认为 AI 应用正从“响应式服务”转向长期记忆、后台运行的“主动式服务”，蚂蚁灵光 App 入选代表案例。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/industrynews/NXjnNZcAEYvzBc8F.html",
+          "items": [
+            "225beadf6dbb591a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "Anthropic 二度拒绝英国议会索要未删节安全报告",
+          "summary": "英国议会第二次要求 Anthropic 提交未删节的 AI 安全报告，Anthropic 再次拒绝，安全透明度争议升级。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+          "items": [
+            "931546c15b8a8b5b"
+          ],
+          "cover_path": "out/media/2026-12-16/opinion-00.jpg"
+        },
+        {
+          "headline": "OpenAI：企业 AI 用量翻倍，头部差距拉大",
+          "summary": "OpenAI 企业 AI 报告称 2026 年企业 AI 使用量翻倍以上，智能体加速扩散，但领先企业与落后者之间的差距正在扩大。",
+          "importance": 6,
+          "primary_url": "https://openai.com/index/enterprise-ai-in-2027",
+          "items": [
+            "0561014f0310afdb",
+            "53561896d211807c"
+          ],
+          "cover_path": "out/media/2026-12-16/opinion-01.jpg"
+        },
+        {
+          "headline": "AI 抢电抢硬件，维基百科服务器成本翻三倍",
+          "summary": "Wikimedia 基金会称 AI 数据中心推高硬件价格，其 2500 台自有服务器运营成本已增至三倍，同时 AI 抓取也加重服务器负担。",
+          "importance": 6,
+          "primary_url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+          "items": [
+            "7e1b98ca4a965ec0"
+          ],
+          "cover_path": "out/media/2026-12-16/opinion-02.jpg"
+        },
+        {
+          "headline": "新型网络攻击专门盯上编程智能体",
+          "summary": "安全研究披露一种新攻击方式：通过篡改智能体会话时读取的配置文件，向编程 Agent 植入恶意行为。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "items": [
+            "74ce10c4e794a6ca"
+          ],
+          "cover_path": "out/media/2026-12-16/opinion-03.jpg"
+        },
+        {
+          "headline": "谷歌《AI 与经济图谱》：覆盖九成就业人口",
+          "summary": "谷歌第二版《AI 与经济图谱》基于约 6000 万次交互分析称，AI 已渗透到覆盖全球九成以上就业人口的职业，但使用程度极不均衡。",
+          "importance": 5,
+          "primary_url": "https://36kr.com/newsflashes/4114599937066759?f=rss",
+          "items": [
+            "dee4aa19fc96b835"
+          ]
+        },
+        {
+          "headline": "AI 智能体陷入“忙而无功”难题",
+          "summary": "TechCrunch 指出智能体集群虽能完成惊人任务，但很难衡量实际产出，大量工作可能是低效的“忙碌”。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+          "items": [
+            "d250690671808d92"
+          ],
+          "cover_path": "out/media/2026-12-16/opinion-05.jpg"
+        },
+        {
+          "headline": "AI 挑战密码学，互联网面临加密迁移",
+          "summary": "InfoQ 报道称 AI 正开始对现有密码体系构成实质挑战，行业需要为大规模加密算法迁移做准备。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF?utm_source=rss&utm_medium=article",
+          "items": [
+            "2114056f7e59d1f8"
+          ],
+          "cover_path": "out/media/2026-12-16/opinion-06.jpg"
+        },
+        {
+          "headline": "OpenAI 刊文：超级智能时代仍需要人类判断",
+          "summary": "OpenAI 发布《判断力泡沫》一文，讨论即便 AI 具备超级智能，获取建议的成本结构仍为人类判断留下空间。",
+          "importance": 4,
+          "primary_url": "https://openai.com/index/the-judgement-bubble",
+          "items": [
+            "95eca3e09d689b03"
+          ],
+          "cover_path": "out/media/2026-12-16/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "阿里开源 OpenGuardrail，为智能体加“证据闸门”",
+          "summary": "阿里开源 OpenGuardrail，将智能体提交的证据转化为 ALLOW/DENY 决策，用于管控 MCP 工具调用、文件删除与生产发布等高风险操作。",
+          "importance": 5,
+          "primary_url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+          "items": [
+            "3b7063e630eccf90"
+          ],
+          "cover_path": "out/media/2026-12-16/opensource-00.jpg"
+        },
+        {
+          "headline": "谷歌开源 Harness²：开放式智能体递归编排",
+          "summary": "Google Research 开源 Harness²，用于开放式环境下的递归智能体编排，探索让智能体自行搭建与调用工具的框架。",
+          "importance": 5,
+          "primary_url": "https://github.com/google-research/harness2",
+          "items": [
+            "2b64c24028034037"
+          ],
+          "cover_path": "out/media/2026-12-16/opensource-01.jpg"
+        },
+        {
+          "headline": "Diffusers.js：浏览器本地生成图像视频音乐",
+          "summary": "Hugging Face 发布 Diffusers.js，让图像、视频与音乐生成模型可直接在浏览器本地运行。",
+          "importance": 5,
+          "primary_url": "https://huggingface.co/blog/diffusersjs",
+          "items": [
+            "685f6312696382aa"
+          ],
+          "cover_path": "out/media/2026-12-16/opensource-02.jpg"
+        },
+        {
+          "headline": "大晓机器人开源 Kairos 3.2 世界动作模型",
+          "summary": "大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2），定位为面向物理智能体原生设计的世界动作基础模型，可在端侧实时闭环运行。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+          "items": [
+            "31e882581e914838"
+          ]
+        },
+        {
+          "headline": "OpenAI 开源 Codex 插件示例集",
+          "summary": "OpenAI 在 GitHub 发布 plugins 仓库，收录一组 Codex 插件示例，展示插件目录结构与编写方式。",
+          "importance": 5,
+          "primary_url": "https://github.com/openai/plugins",
+          "items": [
+            "580e3cc3173f66e5",
+            "d13888914e3e505b"
+          ],
+          "cover_path": "out/media/2026-12-16/opensource-04.jpg"
+        },
+        {
+          "headline": "正行创新开源 Lento 1.0，真机决策提速 12.5 倍",
+          "summary": "正行创新开源 Lento 1.0，称真机端到端闭环决策速度比 GPT-6 Astra 快 12.5 倍，将真机闭环决策推进到亚秒级。",
+          "importance": 4,
+          "primary_url": "https://www.qbitai.com/2026/12/517336.html",
+          "items": [
+            "1b54eb01e754886c"
+          ],
+          "cover_path": "out/media/2026-12-16/opensource-05.jpg"
+        },
+        {
+          "headline": "Anthropic 上线官方 Claude Code 插件目录",
+          "summary": "Anthropic 在 GitHub 维护官方 Claude Code 插件目录，集中收录经过筛选的高质量插件。",
+          "importance": 4,
+          "primary_url": "https://github.com/anthropics/claude-plugins-official",
+          "items": [
+            "27a529bcd16d86aa"
+          ],
+          "cover_path": "out/media/2026-12-16/opensource-06.jpg"
+        },
+        {
+          "headline": "obra/superpowers：给编程智能体的技能框架",
+          "summary": "开源项目 superpowers 提供一套可组合的技能与软件开发方法论，面向 Claude Code 等编程智能体。",
+          "importance": 4,
+          "primary_url": "https://github.com/obra/superpowers",
+          "items": [
+            "93908f3f02cc79af"
+          ],
+          "cover_path": "out/media/2026-12-16/opensource-07.jpg"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-16"
+}
