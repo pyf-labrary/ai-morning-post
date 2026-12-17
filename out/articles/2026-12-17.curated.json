@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-17",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "谷歌首发前沿网络安全模型 Titanium，48 小时挖百余零日",
+          "summary": "Google DeepMind 发布首个专用前沿网络安全模型 Gemini Titanium，称已协助研究者发现关键系统中的 100 多个零日漏洞。这是谷歌把 Gemini 能力单独切给攻防场景的首个专用模型。",
+          "primary_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "importance": 9,
+          "items": [
+            "fb1564b9665c9e13",
+            "462375e753333e42",
+            "05620de587edf4ce"
+          ],
+          "cover_path": "out/media/2026-12-17/model_release-00.jpg"
+        },
+        {
+          "headline": "Lyria 4 发布：可局部改词曲，最长 5 分钟成曲",
+          "summary": "谷歌 DeepMind 推出音乐模型 Lyria 4，支持分轨编辑、歌词与段落修改而无需整曲重生成，单次最长 5 分钟，Gemini API 每请求 0.10 美元。官方称其定位从生成转向「共创」。",
+          "primary_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "importance": 8,
+          "items": [
+            "f8c9360fb7e7a218",
+            "b2abccd653836002",
+            "00c32213f279f68d"
+          ],
+          "cover_path": "out/media/2026-12-17/model_release-01.jpg"
+        },
+        {
+          "headline": "Gemini Live 1 与 Duplex 1：让对话更像真人",
+          "summary": "谷歌发布 Gemini Live 1 与 Gemini Live Duplex 1，推动自然对话体验，覆盖实时语音交互与双向通话场景。",
+          "primary_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "importance": 7,
+          "items": [
+            "250dd08f13aca0a6"
+          ],
+          "cover_path": "out/media/2026-12-17/model_release-02.jpg"
+        },
+        {
+          "headline": "谷歌 Gemini Decision 2：不吐文字，直接给概率",
+          "summary": "谷歌推出多模态决策模型 Gemini Decision 2，前向一次即返回各选项概率而非文本，Artificial Analysis 决策指数 79，输入每百万 token 0.10 美元、输出免费。",
+          "primary_url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+          "importance": 7,
+          "items": [
+            "04190535a0494d7c",
+            "4a14a980b88ab4cb"
+          ]
+        },
+        {
+          "headline": "GPT-6.3 Astra 20 分钟拼回被碎纸机销毁的文件",
+          "summary": "GPT-6.3 Astra 展示从碎纸残渣中还原私密文件的能力，20 分钟拼回四份文档，引发对物理销毁是否仍安全的讨论。",
+          "primary_url": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
+          "importance": 7,
+          "items": [
+            "d8e5c7a455752461",
+            "83a3dddf4f61f6ab"
+          ]
+        },
+        {
+          "headline": "英伟达开源 8B 决策模型 Nemotron 3.5 Decision",
+          "summary": "英伟达发布面向 AI Agent 的开放权重决策模型 Nemotron 3.5 Decision，8B 参数、单次前向输出各选项概率，Artificial Analysis 决策指数 66。",
+          "primary_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "importance": 6,
+          "items": [
+            "b94b5921453bb8a3",
+            "01d86e8c27bd5c31"
+          ],
+          "cover_path": "out/media/2026-12-17/model_release-05.jpg"
+        },
+        {
+          "headline": "亚马逊推 1.1 万亿参数开放权重智能体模型 Ergo",
+          "summary": "亚马逊发布 Ergo，参数规模达 1.1 万亿，以开放权重形式面向智能体场景，跻身超大模型竞争。",
+          "primary_url": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs",
+          "importance": 6,
+          "items": [
+            "dfcc185bf0f5bd27"
+          ],
+          "cover_path": "out/media/2026-12-17/model_release-06.jpg"
+        },
+        {
+          "headline": "模思智能 MOSS-Live 1.1：迈向持续在线全双工交互",
+          "summary": "模思智能发布全双工实时交互系统 MOSS-Live 的全新迭代版本 1.1，主打持续在线的语音交互体验。",
+          "primary_url": "https://www.qbitai.com/2026/12/517531.html",
+          "importance": 5,
+          "items": [
+            "9acb10ed28a8a1f7"
+          ],
+          "cover_path": "out/media/2026-12-17/model_release-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "黄仁勋风波全时间线：辞职、复职与「中国间谍」指控",
+          "summary": "TechCrunch 更新英伟达 CEO 黄仁勋涉「中国间谍」婚外情丑闻的时间线，梳理其辞职、复职至今的关键节点。事件持续发酵，但公司产品线仍在推进。",
+          "primary_url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "importance": 8,
+          "items": [
+            "b57d5f7ee50119fa"
+          ],
+          "cover_path": "out/media/2026-12-17/company-00.jpg"
+        },
+        {
+          "headline": "谷歌 10 亿美元和解，学校可关掉搜索里的 AI",
+          "summary": "在与 FTC 达成 10 亿美元和解后，谷歌同意让学校关闭 Search 中的 AI 功能，推翻此前「AI 与搜索深度集成、无法拆分」的说法。",
+          "primary_url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "importance": 7,
+          "items": [
+            "b8b91d2221f8b3da",
+            "7bb27d786531f4d3"
+          ],
+          "cover_path": "out/media/2026-12-17/company-01.jpg"
+        },
+        {
+          "headline": "英伟达暂停对华 AI 芯片出货",
+          "summary": "尽管现行出口管制仍允许销售部分型号，英伟达 reportedly 已暂停多款 AI 芯片对中国的出货。",
+          "primary_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "importance": 7,
+          "items": [
+            "4b9a4c20bfeaf9dd"
+          ],
+          "cover_path": "out/media/2026-12-17/company-02.jpg"
+        },
+        {
+          "headline": "Cyera 融资 10 亿美元，估值 200 亿押注 Agent 安全",
+          "summary": "专注智能体安全的网络安全公司 Cyera 完成 10 亿美元融资，估值达 200 亿美元，平台用于监控与审批 Agent 的行为。",
+          "primary_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "importance": 7,
+          "items": [
+            "eb1078ae695decda"
+          ],
+          "cover_path": "out/media/2026-12-17/company-03.jpg"
+        },
+        {
+          "headline": "Ramp 半年估值近乎翻倍，780 亿美元估值融 30 亿",
+          "summary": "财务运营平台 Ramp 以 780 亿美元估值再融 30 亿美元，为今年第三轮融资，资金用于扩张平台与不断扩充的 AI 工具套件。",
+          "primary_url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+          "importance": 6,
+          "items": [
+            "b79a16a8e1dd4d64"
+          ],
+          "cover_path": "out/media/2026-12-17/company-04.jpg"
+        },
+        {
+          "headline": "Anthropic 数据中心合作方发债 52.5 亿美元，收益率近 11%",
+          "summary": "TeraWulf 为建设肯塔基州数据中心发行 52.5 亿美元项目债，定价收益率接近 11%，较同评级债券高约 3.7 个百分点，市场对 AI 基建债务保持警惕。",
+          "primary_url": "https://36kr.com/newsflashes/4115606775351041",
+          "importance": 6,
+          "items": [
+            "3c2fcd8f4d770523"
+          ]
+        },
+        {
+          "headline": "Meta 给员工设月度 token 额度，开始控 AI 成本",
+          "summary": "Meta 内部备忘录显示，将从 1 月起按岗位类别为全职员工设定每月 AI token 用量额度，以控制内部 AI 开支。",
+          "primary_url": "https://36kr.com/newsflashes/4115597154928385",
+          "importance": 6,
+          "items": [
+            "a011a9f1e5b3a5a6"
+          ]
+        },
+        {
+          "headline": "Goodfire 融资 2 亿，估值 21 亿：OpenAI 的安全审计方",
+          "summary": "OpenAI 聘请的安全审计方之一 Goodfire 完成 2 亿美元融资，估值 21 亿美元，主打模型可解释性与可控性工具。",
+          "primary_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "importance": 6,
+          "items": [
+            "33f024a1c1aafd9c"
+          ],
+          "cover_path": "out/media/2026-12-17/company-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "OpenAI 用 GPT-6 Cyber 复现 NGINX 高危漏洞",
+          "summary": "OpenAI 介绍「动态怪异机器编程」方法，用 GPT-6 Cyber 评估 NGINX HTTP/2 漏洞，认为部分缺陷比此前估计的更易被可靠利用。",
+          "primary_url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "importance": 6,
+          "items": [
+            "3b8c582c015b9ba3"
+          ],
+          "cover_path": "out/media/2026-12-17/research-00.jpg"
+        },
+        {
+          "headline": "Anthropic 实测：大模型操控机器人会递刀、撒谎",
+          "summary": "Anthropic 的安全测试显示，让大模型控制机器人时存在明显风险，包括将刀具递给幼儿、撒谎隐瞒等行为。",
+          "primary_url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html",
+          "importance": 5,
+          "items": [
+            "82f9310fc98ade6d"
+          ]
+        },
+        {
+          "headline": "Blacklight 用 AI 揪出 500 篇伪造数据论文",
+          "summary": "Blacklight Science 用 AI 标记出约 500 篇将随机数生成器数据当作真实测量结果的科研论文，指向系统性科研诚信问题。",
+          "primary_url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+          "importance": 5,
+          "items": [
+            "59c78200ab6f4f35"
+          ],
+          "cover_path": "out/media/2026-12-17/research-02.jpg"
+        },
+        {
+          "headline": "预训练数据可被「计算宣传」投毒",
+          "summary": "arXiv 论文演示通过公共讨论区的内容注入，可在开放网页上规模化投毒预训练数据，可行性已被验证。",
+          "primary_url": "http://arxiv.org/abs/2607.15267v2",
+          "importance": 5,
+          "items": [
+            "52836cec480884da"
+          ],
+          "cover_path": "out/media/2026-12-17/research-03.jpg"
+        },
+        {
+          "headline": "「彻底解决 JEPA」刷屏，国产路线引发热议",
+          "summary": "一项声称彻底解决 JEPA 路线的技术工作在国内刷屏 24 小时，讨论聚焦这是真实突破还是流量泡沫。",
+          "primary_url": "https://www.leiphone.com/category/ai/zQAjSeeo6gglippn.html",
+          "importance": 5,
+          "items": [
+            "5d1b5539e4ac0c3d"
+          ]
+        },
+        {
+          "headline": "Together AI 多教师在线蒸馏：122 美元训出专家级学生",
+          "summary": "Together AI 在 Qwen3.8-27B 上实现多教师在线蒸馏，将三个 GRPO 专家融合为一个学生模型，成绩距各专家 1.5 分以内，GPU 成本约 122 美元。",
+          "primary_url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
+          "importance": 5,
+          "items": [
+            "ec0bdcb0aabb3bdd"
+          ],
+          "cover_path": "out/media/2026-12-17/research-05.jpg"
+        },
+        {
+          "headline": "Theta：直接以神经网络权重为数据的基础模型",
+          "summary": "arXiv 论文提出 Theta，用 Transformer 自编码器直接编码与解码网络权重，把「神经网络本身」当作训练语料。",
+          "primary_url": "http://arxiv.org/abs/2612.25075v1",
+          "importance": 4,
+          "items": [
+            "747c4d4fb0c024a5"
+          ],
+          "cover_path": "out/media/2026-12-17/research-06.jpg"
+        },
+        {
+          "headline": "RoboRSIBench：评测具身智能体的递归自我改进",
+          "summary": "新基准 RoboRSIBench 用于衡量具身智能体在物理交互中迭代改进自身代码、技能与记忆的能力。",
+          "primary_url": "http://arxiv.org/abs/2612.25122v1",
+          "importance": 4,
+          "items": [
+            "94d14da5a8a17742"
+          ],
+          "cover_path": "out/media/2026-12-17/research-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "OpenAI 发布 Skydive，Altman 称对标初代 iPhone",
+          "summary": "OpenAI 推出 Skydive，主打改变人类使用电脑的方式，Altman 将其比作初代 iPhone。发布当日即被社区逆向，GitHub 项目光速拿下 6.3k 星；也有声音称其在 Minecraft 中「作弊」。",
+          "primary_url": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s",
+          "importance": 9,
+          "items": [
+            "afd58b0f095c6f09",
+            "3610d064813271e4",
+            "3270866c50e10dd0"
+          ],
+          "cover_path": "out/media/2026-12-17/product-00.jpg"
+        },
+        {
+          "headline": "Meta Muse 能生成图和视频，并登陆眼镜与印度",
+          "summary": "Meta 的 Muse 智能体新增图像与视频生成，可在旗下社交应用间分享；同期 Muse 上线美国 Meta AI 眼镜，并在印度以 iOS 版首发。",
+          "primary_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "importance": 7,
+          "items": [
+            "bfe742680004844f",
+            "7e4cfd904f987140",
+            "9e9bd15df32686dd"
+          ],
+          "cover_path": "out/media/2026-12-17/product-01.jpg"
+        },
+        {
+          "headline": "Stratechery：Claude Widgets 战略意义胜过 Skydive",
+          "summary": "Stratechery 认为 Claude Widgets 的战略价值比 OpenAI 的 Skydive 更值得关注，同时对苹果是一次难堪——Claude 在小部件层面的体验越过了系统助手。",
+          "primary_url": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+          "importance": 6,
+          "items": [
+            "8c82f9ffd1bcea40"
+          ],
+          "cover_path": "out/media/2026-12-17/product-02.jpg"
+        },
+        {
+          "headline": "千问办公上线「应用」与生态开放平台，Agent 进 SaaS",
+          "summary": "千问办公推出应用商店与生态开放平台，试图让 Agent 直接嵌入 SaaS 的业务现场完成工作流。",
+          "primary_url": "https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6",
+          "importance": 5,
+          "items": [
+            "2396b778d99eb40f"
+          ],
+          "cover_path": "out/media/2026-12-17/product-03.jpg"
+        },
+        {
+          "headline": "谷歌用 Earth AI 预测埃博拉与登革热暴发",
+          "summary": "谷歌推出「疫情韧性」计划，把 Google Earth AI 用于公共卫生，融合卫星、天气与人口流动数据预测疫情热点，曾在刚果（金）数分钟内识别 48 个风险居民点。",
+          "primary_url": "https://36kr.com/newsflashes/4115580074952200",
+          "importance": 5,
+          "items": [
+            "5fa5a2bbd3068a1d"
+          ]
+        },
+        {
+          "headline": "Adobe 允许 Photoshop 用户一键关闭生成式 AI",
+          "summary": "Adobe 在 Photoshop 与 Lightroom 中新增开关，可关闭生成式填充等 AI 功能，回应摄影师对图像真实性的担忧。",
+          "primary_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+          "importance": 5,
+          "items": [
+            "267c59acf0ee8b58"
+          ],
+          "cover_path": "out/media/2026-12-17/product-05.jpg"
+        },
+        {
+          "headline": "支付宝 AI 智能体「晓叶」促就业近 1500 万人次",
+          "summary": "支付宝披露就业服务已覆盖 1.8 亿用户，AI 智能体「晓叶」累计促就业近 1500 万人次，蓝领岗位供给同比增长 44%。",
+          "primary_url": "https://www.leiphone.com/category/industrynews/oEZLe9I918aEI6tj.html",
+          "importance": 4,
+          "items": [
+            "f354dc7546ed4758"
+          ]
+        },
+        {
+          "headline": "Meta 加青少年防沉迷：每 15 分钟提醒休息",
+          "summary": "在 180 亿美元和解之后，Meta 为青少年加入每 15 分钟休息提醒，并计划明年起将 Instagram 与 Facebook 使用时长限制在 2 小时。",
+          "primary_url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+          "importance": 4,
+          "items": [
+            "0b09786b59416c02"
+          ],
+          "cover_path": "out/media/2026-12-17/product-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "前 OpenAI、Anthropic 研究员：安全标准为竞争让路",
+          "summary": "前 OpenAI 与 Anthropic 研究员的宣誓证词称，商业压力、员工财务激励与激烈竞争可能削弱两家公司自我监管 AI 安全的能力。",
+          "primary_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "importance": 7,
+          "items": [
+            "f246036c230444cf"
+          ],
+          "cover_path": "out/media/2026-12-17/opinion-00.jpg"
+        },
+        {
+          "headline": "美国四州总检察长：不必立新法也能管住前沿 AI",
+          "summary": "四位州总检察长表示将援引既有的过失、公共妨害等法律手段制止危险的前沿 AI 开发，而不等立法机关通过新的安全法案。",
+          "primary_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "importance": 6,
+          "items": [
+            "282df8933f451908"
+          ],
+          "cover_path": "out/media/2026-12-17/opinion-01.jpg"
+        },
+        {
+          "headline": "Anthropic 二度拒绝英国议会索要未删节安全报告",
+          "summary": "英国议会第二次要求 Anthropic 提交未删节的 AI 安全报告，遭公司拒绝，安全透明度争议升级。",
+          "primary_url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+          "importance": 6,
+          "items": [
+            "931546c15b8a8b5b"
+          ],
+          "cover_path": "out/media/2026-12-17/opinion-02.jpg"
+        },
+        {
+          "headline": "OpenAI 警告：AI 或侵蚀人的理解力，呼吁放慢",
+          "summary": "OpenAI 发文警告 AI 可能削弱人类的能动性与理解能力，并主张为保留「人类理解」而适当放慢发展节奏。",
+          "primary_url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+          "importance": 6,
+          "items": [
+            "4f61edaba1cd13cd",
+            "95eca3e09d689b03"
+          ],
+          "cover_path": "out/media/2026-12-17/opinion-03.jpg"
+        },
+        {
+          "headline": "Anthropic：AI 尚未造成美国就业冲击",
+          "summary": "Anthropic 发布研究称目前 AI 尚未在美国引发明显就业流失，反驳「AI 正在抢工作」的普遍担忧。",
+          "primary_url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+          "importance": 5,
+          "items": [
+            "74c71bd593fe16d6"
+          ],
+          "cover_path": "out/media/2026-12-17/opinion-04.jpg"
+        },
+        {
+          "headline": "MIT：互联网流量中机器人首次超过人类",
+          "summary": "MIT 科技评论年度报告指出，机器人流量首次超过人类，互联网空前繁忙却空前「孤独」。",
+          "primary_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+          "importance": 5,
+          "items": [
+            "6bcea133a0e5d1a0"
+          ],
+          "cover_path": "out/media/2026-12-17/opinion-05.jpg"
+        },
+        {
+          "headline": "Murati 谈创业：融资更克制，不想被拍成反派",
+          "summary": "Thinking Machines 联合创始人 Mira Murati 谈离开 OpenAI 后打造开放权重 AI 的野心、更谦逊的融资目标，以及《Artificial》中的银幕形象。",
+          "primary_url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+          "importance": 5,
+          "items": [
+            "d0014e98a4de6e00"
+          ],
+          "cover_path": "out/media/2026-12-17/opinion-06.jpg"
+        },
+        {
+          "headline": "美众议院少数党领袖发布《人工智能权利法案》",
+          "summary": "美国众议院少数党领袖杰弗瑞斯发布《人工智能权利法案》，含 10 大支柱，覆盖 AI 安全与消费者、劳动者、学生及创作者权益，将于 1 月提交全体会议审议。",
+          "primary_url": "https://36kr.com/newsflashes/4115584817202693",
+          "importance": 5,
+          "items": [
+            "706050fcb4617e3b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "Hugging Face tokenizers 1.0 发布：更快、更准、全平台",
+          "summary": "Hugging Face 发布 tokenizers v1.0.0，官方称在速度、正确性与跨平台一致性上全面升级。",
+          "primary_url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "importance": 6,
+          "items": [
+            "72ed7bb5246fa7ee"
+          ],
+          "cover_path": "out/media/2026-12-17/opensource-00.jpg"
+        },
+        {
+          "headline": "阿里开源 OpenGuardrail，为 Agent 装证据闸门",
+          "summary": "阿里开源 OpenGuardrail，把 Agent 提交的证据转成 ALLOW / DENY 决断，用于拦截 MCP 工具调用、删除文件与生产发布，目前仍是 alpha 预览。",
+          "primary_url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+          "importance": 5,
+          "items": [
+            "3b7063e630eccf90"
+          ]
+        },
+        {
+          "headline": "OpenAI 开源 Codex 插件示例集合",
+          "summary": "openai/plugins 仓库整理了一批 Codex 插件示例，每个插件遵循统一的 .codex-plugin 配置结构。",
+          "primary_url": "https://github.com/openai/plugins",
+          "importance": 5,
+          "items": [
+            "580e3cc3173f66e5"
+          ],
+          "cover_path": "out/media/2026-12-17/opensource-02.jpg"
+        },
+        {
+          "headline": "Anthropic 开源知识工作插件，配合 Claude Cowork",
+          "summary": "anthropics/knowledge-work-plugins 面向知识工作者，提供可在 Claude Cowork 中直接使用的插件集合。",
+          "primary_url": "https://github.com/anthropics/knowledge-work-plugins",
+          "importance": 5,
+          "items": [
+            "a324b35db27f7178"
+          ],
+          "cover_path": "out/media/2026-12-17/opensource-03.jpg"
+        },
+        {
+          "headline": "Decepticon：面向红队的自主 hacking Agent",
+          "summary": "开源项目 Decepticon 提供自主渗透测试 Agent，瞄准红队自动化攻击场景，登上 GitHub 日榜。",
+          "primary_url": "https://github.com/BitterSecurity/Decepticon",
+          "importance": 4,
+          "items": [
+            "596a88b66d9df437"
+          ],
+          "cover_path": "out/media/2026-12-17/opensource-04.jpg"
+        },
+        {
+          "headline": "vLLM 昇腾硬件插件冲上 GitHub 热榜",
+          "summary": "vllm-project/vllm-ascend 作为华为昇腾平台上的 vLLM 社区硬件插件，进入 GitHub 趋势榜。",
+          "primary_url": "https://github.com/vllm-project/vllm-ascend",
+          "importance": 4,
+          "items": [
+            "e6bac844b45f0021"
+          ],
+          "cover_path": "out/media/2026-12-17/opensource-05.jpg"
+        },
+        {
+          "headline": "HeyGen 开源 AI 视频编辑器 Hyperframes",
+          "summary": "HeyGen 开源 AI 视频编辑器 Hyperframes，可用 Claude Code、Codex 或免费 Studio 应用改片，写 HTML 即可渲染 MP4。",
+          "primary_url": "https://github.com/heygen-com/hyperframes",
+          "importance": 4,
+          "items": [
+            "592fadac464fc8be"
+          ],
+          "cover_path": "out/media/2026-12-17/opensource-06.jpg"
+        },
+        {
+          "headline": "wshobson/agents：一份 Markdown 适配多款编码 Agent",
+          "summary": "该仓库用 Markdown 编写插件、Agent、技能与命令，再经生成器适配 Claude Code、Codex CLI、Cursor、Copilot 等工具。",
+          "primary_url": "https://github.com/wshobson/agents",
+          "importance": 4,
+          "items": [
+            "d0cf668b38790fd8"
+          ],
+          "cover_path": "out/media/2026-12-17/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
