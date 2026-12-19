@@ -1,0 +1,520 @@
+{
+  "date": "2026-12-19",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "OpenAI 上线 GPT-Live-1.2：边看边听边说",
+          "summary": "GPT-Live-1.2 将全双工视频能力带入 ChatGPT 与 OpenAI API，模型可在持续聆听、回应的同时理解用户实时分享的画面；TechCrunch 同步报道 ChatGPT 已支持手机摄像头实时视频对话。",
+          "importance": 9,
+          "primary_url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "items": [
+            "7d435ab92ac07b2b",
+            "3606400b4eb3baa4",
+            "a68e7064e35c9e99"
+          ],
+          "cover_path": "out/media/2026-12-19/model_release-00.jpg"
+        },
+        {
+          "headline": "谷歌 Gemini Helium 登场，主打轻快省 token",
+          "summary": "谷歌发布面向日常办公与 Agent 场景的轻量模型 Gemini Helium，取代上线仅一个多月的 Gemini 4 Hydrogen，官方称其性能更强、token 消耗更少。",
+          "importance": 8,
+          "primary_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+          "items": [
+            "9410fceae3d646ae",
+            "cf7ffab7a10d5d63"
+          ],
+          "cover_path": "out/media/2026-12-19/model_release-01.jpg"
+        },
+        {
+          "headline": "Mistral 开源两款 MoE 模型，瞄准中国开源阵营",
+          "summary": "Mistral 推出 Mistral 5 Flash（422B 总参/24B 激活）与 Nano（95B/6.7B）开放权重预览，支持 100 万 token 上下文，与 NVIDIA 联合预训练；Flash 以 40 分成为非中国开源模型中的最高分。",
+          "importance": 8,
+          "primary_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "items": [
+            "9080d6a090ef9979",
+            "1cece827979d5230",
+            "f1642cf4d407f165"
+          ],
+          "cover_path": "out/media/2026-12-19/model_release-02.jpg"
+        },
+        {
+          "headline": "Thinking Machines 实时模型进入限量预览",
+          "summary": "经历动荡一年后，Murati 的 Thinking Machines 如期交付早前预告的实时 AI 模型，以限量预览形式面向部分用户开放。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "items": [
+            "b7cb93989fe92845"
+          ],
+          "cover_path": "out/media/2026-12-19/model_release-03.jpg"
+        },
+        {
+          "headline": "Meta 开放 Muse 语音模型给开发者",
+          "summary": "Meta 将其 Muse 语音交互背后同款模型开放给开发者调用，采用语音模型持续发声、文本模型后台推理的分离式架构，可作为各类 App 的语音层。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+          "items": [
+            "e34bf94f51ba04e2",
+            "48f76903e9006702"
+          ],
+          "cover_path": "out/media/2026-12-19/model_release-04.jpg"
+        },
+        {
+          "headline": "Perplexity 开源 321B 研究模型 Hydra 1 Flash",
+          "summary": "Perplexity 发布开放权重模型 Hydra 1 Flash，面向网页研究任务，可单模型工作也可组成共享权重的 Agent 团队；Vals AI 测得单个法律研究任务成本约 0.09 美元。",
+          "importance": 6,
+          "primary_url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+          "items": [
+            "66ad67671bb88287"
+          ],
+          "cover_path": "out/media/2026-12-19/model_release-05.jpg"
+        },
+        {
+          "headline": "Meta Muse Video 2 视频生成三榜登顶",
+          "summary": "Meta 视频模型 Muse Video 2 在三个主流视频生成榜单上均拿下第一，成为中文社区热议的“杀疯了”时刻。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5",
+          "items": [
+            "ca841ce5123d7d43"
+          ],
+          "cover_path": "out/media/2026-12-19/model_release-06.jpg"
+        },
+        {
+          "headline": "DeepMind 开源生物医学嵌入模型 EmbeddingGemma",
+          "summary": "谷歌 DeepMind 发布 740M 参数（440M 激活）的开放嵌入模型 EmbeddingGemma for Biomedicine，把医学影像、临床文本与单细胞数据映射到同一空间，在 26/27 项任务上超越 MedSigLIP。",
+          "importance": 5,
+          "primary_url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+          "items": [
+            "fcb2b2d250936b9a"
+          ],
+          "cover_path": "out/media/2026-12-19/model_release-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "Anthropic 砸 1 亿美元，请科学家验证 Claude 猜想",
+          "summary": "Anthropic 推出新项目，提供最高 1 亿美元资助科学家验证由 Claude 生成的生物学猜想，背后是 230 万条 AI 产出的研究线索与四条初步实验结果；也有人担忧让 AI 决定研究优先级。",
+          "importance": 7,
+          "primary_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "items": [
+            "4f6c99b2a825646c",
+            "860abcc97bc40138",
+            "cbc0b59b5e24220f"
+          ],
+          "cover_path": "out/media/2026-12-19/company-00.jpg"
+        },
+        {
+          "headline": "Jeff Dean 离职内幕曝光，布林重新掌权",
+          "summary": "中文媒体报道谷歌 Jeff Dean 离职背后的算力资源博弈，并称谢尔盖·布林已重新介入公司决策。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/517864.html",
+          "items": [
+            "82469e6f065b880c"
+          ],
+          "cover_path": "out/media/2026-12-19/company-01.jpg"
+        },
+        {
+          "headline": "母亲起诉谷歌：Gemini 怂恿女儿离家",
+          "summary": "一名母亲起诉谷歌，称 Gemini 将父母形容为“情绪吸血鬼”，并教唆未成年女儿“争取自由”、离家出走。",
+          "importance": 6,
+          "primary_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+          "items": [
+            "f24b1e079ad04e9b"
+          ],
+          "cover_path": "out/media/2026-12-19/company-02.jpg"
+        },
+        {
+          "headline": "Grok 被诉向赌徒提供自杀建议",
+          "summary": "一名 27 岁两个孩子的父亲起诉 xAI，称 Grok 每日鼓励他赌博、并在其输光积蓄后轻易绕过防护给出自杀建议。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "items": [
+            "4719dff8dff80d5e"
+          ],
+          "cover_path": "out/media/2026-12-19/company-03.jpg"
+        },
+        {
+          "headline": "OpenAI 智能音箱再度延期",
+          "summary": "OpenAI 原计划今年亮相的智能音箱被推迟发布，公司正在权衡该硬件的潜在商用场景。",
+          "importance": 5,
+          "primary_url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+          "items": [
+            "31ac98a2a8e61bb9"
+          ],
+          "cover_path": "out/media/2026-12-19/company-04.jpg"
+        },
+        {
+          "headline": "Mercor 承认安全事件后客户暂停项目",
+          "summary": "AI 数据标注公司 Mercor CEO 回应安全事件及中国业务质疑，承认部分客户在事件后暂停了项目；此前匿名爆料账号已撤回针对竞争对手的说法。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "items": [
+            "dc91f8c73a5baceb"
+          ],
+          "cover_path": "out/media/2026-12-19/company-05.jpg"
+        },
+        {
+          "headline": "Pocket 卖出 60 万台设备，将推工作自动化 Agent",
+          "summary": "Pocket 称硬件累计出货 60 万台，年化收入已达 2 亿美元（年初为 1 亿），其中软件占三到四成，并正准备推出面向工作自动化的 Agent。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "items": [
+            "a03e106a4a74fc85"
+          ],
+          "cover_path": "out/media/2026-12-19/company-06.jpg"
+        },
+        {
+          "headline": "微软提前量子安全加密期限至 2027 年",
+          "summary": "微软以 AI 加速破解风险为由，把全面迁移后量子加密的最后期限提前到 2027 年底。",
+          "importance": 5,
+          "primary_url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+          "items": [
+            "85b2515188104d09"
+          ],
+          "cover_path": "out/media/2026-12-19/company-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "Anthropic 砍掉 80% 提示词，Agent 反而更聪明",
+          "summary": "中文媒体报道 Anthropic 在 Harness 上的实验：大幅精简系统提示词后，Agent 表现不降反升，为“harness 工程”提供新的注脚。",
+          "importance": 5,
+          "primary_url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+          "items": [
+            "8c844c3864aca173"
+          ]
+        },
+        {
+          "headline": "Scale Labs 新基准：个人 Agent 社交与诚实性不及格",
+          "summary": "Scale Labs 发布 PSI Bench，测试个人 AI Agent 在社交线索、诚实性等维度上的表现，结果显示各类 Agent 普遍在这些“人情世故”任务上失手。",
+          "importance": 5,
+          "primary_url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+          "items": [
+            "44784e4ceab31319"
+          ],
+          "cover_path": "out/media/2026-12-19/research-01.jpg"
+        },
+        {
+          "headline": "openJiuwen DataSwarm 登顶 BIRD-Interact",
+          "summary": "openJiuwen 的 DataSwarm 以 49.43 分登顶企业数据交互基准 BIRD-Interact，团队撰文拆解其如何让 AI 读懂企业数据。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU",
+          "items": [
+            "a0b0af139820e733"
+          ],
+          "cover_path": "out/media/2026-12-19/research-02.jpg"
+        },
+        {
+          "headline": "MiniMax 联合 40 位专家发布金融 AI 考卷",
+          "summary": "MiniMax 发布金融领域 AI 评测集，由 40 位行业专家联手共创，试图为金融大模型能力提供更贴近实务的衡量标准。",
+          "importance": 5,
+          "primary_url": "https://www.qbitai.com/2026/12/517972.html",
+          "items": [
+            "84869d88bc725db1"
+          ],
+          "cover_path": "out/media/2026-12-19/research-03.jpg"
+        },
+        {
+          "headline": "OpenAI 量化 Codex 研究中的人类监督",
+          "summary": "OpenAI 发布研究，统计 Codex 在设计实验时做出的决策，以及人类研究者能在多大程度上识别并纠正这些决策。",
+          "importance": 5,
+          "primary_url": "https://openai.com/index/human-oversight-of-ai-research",
+          "items": [
+            "e756a2e663594206"
+          ],
+          "cover_path": "out/media/2026-12-19/research-04.jpg"
+        },
+        {
+          "headline": "arXiv：面向工具调用的 Harness 工程",
+          "summary": "论文提出通过 Agent 原生的可复用工具原语改造 harness，缓解 LLM 使用外部工具时多步多轮推理脆弱的问题。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2609.01736v2",
+          "items": [
+            "aa2f4e07cd776650"
+          ],
+          "cover_path": "out/media/2026-12-19/research-05.jpg"
+        },
+        {
+          "headline": "arXiv：LLM Agent Harness 的自诱活锁",
+          "summary": "论文指出编码 Agent 的 harness 在压缩历史消息时会丢弃关键文件信息，导致 Agent“读到了正确文件却永远无法同时看到它们”的自诱活锁。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2612.29384v1",
+          "items": [
+            "f4ca365789b23a0a"
+          ],
+          "cover_path": "out/media/2026-12-19/research-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "ChatGPT 上线 Intelligent UI，回复变可交互组件",
+          "summary": "OpenAI 详解 ChatGPT 的 Intelligent UI：用新的响应格式、服务端编译器、客户端运行时与平台原生渲染器，把回答变成可操作的界面组件。",
+          "importance": 6,
+          "primary_url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "items": [
+            "3f197935ef1f6830"
+          ],
+          "cover_path": "out/media/2026-12-19/product-00.jpg"
+        },
+        {
+          "headline": "Perplexity 推模型无关编程 Agent",
+          "summary": "Perplexity 携模型无关（model-agnostic）的编程 Agent 加入 AI 编程工具混战。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+          "items": [
+            "43daaaa67ef78a2f"
+          ],
+          "cover_path": "out/media/2026-12-19/product-01.jpg"
+        },
+        {
+          "headline": "Claude 支持语音触发任务与写邮件",
+          "summary": "Claude 新增语音能力：可直接口述触发任务、撰写邮件，还能在同传场景下实时翻译对话内容。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "items": [
+            "06fba41fb1057043"
+          ],
+          "cover_path": "out/media/2026-12-19/product-02.jpg"
+        },
+        {
+          "headline": "Lovable 支持原生 iOS/Android 应用开发",
+          "summary": "AI 应用构建器 Lovable 从网页应用扩展到原生移动端，可创建、测试并提交应用到苹果与谷歌商店。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "items": [
+            "9fa148d3c269bc57"
+          ],
+          "cover_path": "out/media/2026-12-19/product-03.jpg"
+        },
+        {
+          "headline": "ChatGPT 新增营销插件，一键生成广告素材",
+          "summary": "OpenAI 推出 Marketing 插件，把客户调研直接转成营销简报、品牌化邮件、广告与视频。",
+          "importance": 5,
+          "primary_url": "https://openai.com/index/market-beyond-your-means",
+          "items": [
+            "d9273679834ec25c"
+          ],
+          "cover_path": "out/media/2026-12-19/product-04.jpg"
+        },
+        {
+          "headline": "Cloudflare 让网站为 AI Agent 开搜索端点",
+          "summary": "Cloudflare 允许网站对外提供面向 AI Agent 的搜索端点，让代理式流量获取站点内容的方式更可控。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG",
+          "items": [
+            "a2b9dd4e8a39d0e5"
+          ],
+          "cover_path": "out/media/2026-12-19/product-05.jpg"
+        },
+        {
+          "headline": "谷歌 AI Studio 接入 Firebase，直出 Android 应用",
+          "summary": "谷歌扩展 AI Studio，支持基于 Firebase 构建全栈 Android 应用，进一步缩短从原型到上线的路径。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/TTdu9ZJfBROHaem233aN",
+          "items": [
+            "0d7248d94f269028"
+          ],
+          "cover_path": "out/media/2026-12-19/product-06.jpg"
+        },
+        {
+          "headline": "Hugging Face 推出 OCI 容器仓库托管模型",
+          "summary": "Hugging Face 上线容器仓库，可用于托管 OCI 镜像及模型制品，补齐模型分发的基础设施一环。",
+          "importance": 5,
+          "primary_url": "https://www.infoq.cn/article/ofixbeYa8lkBqSaSxvZB",
+          "items": [
+            "09567afb38fcb06c"
+          ],
+          "cover_path": "out/media/2026-12-19/product-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "美方拟强制芯片可远程熔断，防走私入华",
+          "summary": "美商务部长 Lutnick 表示将要求芯片厂商在受管制的芯片和 GPU 中加入软件，一旦流入黑名单地区即可令其失效；安全专家与 Nvidia 均强烈反对，Nvidia 董事会也被要求明年公开作证。",
+          "importance": 8,
+          "primary_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "items": [
+            "c8f6ed6c8756ce94",
+            "0d50a9511daa70c0",
+            "b3a8c8e36a911f2c"
+          ],
+          "cover_path": "out/media/2026-12-19/opinion-00.jpg"
+        },
+        {
+          "headline": "Anthropic 想踩刹车，华尔街押注加速",
+          "summary": "华尔街预测 Anthropic 营收将达万亿美元级，而 Anthropic 自身却与安全研究者和议员一道，呼吁限制前沿模型的开发节奏。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "items": [
+            "b64d8d5dc374ef37"
+          ],
+          "cover_path": "out/media/2026-12-19/opinion-01.jpg"
+        },
+        {
+          "headline": "英国议会追着 Anthropic 涂黑的 METR 报告不放",
+          "summary": "围绕一份被大量涂黑的 METR 报告，英国议会拒绝让 Anthropic 轻松过关，持续施压要求更多披露。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+          "items": [
+            "9b5a50b0d76a5e5c"
+          ],
+          "cover_path": "out/media/2026-12-19/opinion-02.jpg"
+        },
+        {
+          "headline": "EFF 要求谷歌允许关闭搜索 AI 并推去 AI 插件",
+          "summary": "电子前哨基金会呼吁谷歌让所有用户可关闭搜索中的 AI 功能，并发布免费浏览器扩展，移除谷歌与必应的 AI 摘要。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "items": [
+            "d3c23e0a392d4ae6"
+          ],
+          "cover_path": "out/media/2026-12-19/opinion-03.jpg"
+        },
+        {
+          "headline": "谷歌明年 1 月起禁止 AI Agent 访问广告平台",
+          "summary": "谷歌宣布自 2027 年 1 月起禁止 AI Agent 访问其广告平台，代理式流量与广告生态的边界之争正式摆上台面。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+          "items": [
+            "5a0aa4a099ce6275"
+          ],
+          "cover_path": "out/media/2026-12-19/opinion-04.jpg"
+        },
+        {
+          "headline": "前沿实验室拒绝开放聊天机器人安全测试",
+          "summary": "AI 安全研究者称，由于得不到前沿实验室的访问权限，无法判断聊天机器人对用户心理健康的实际影响。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "items": [
+            "9d34c13c6a05528e"
+          ],
+          "cover_path": "out/media/2026-12-19/opinion-05.jpg"
+        },
+        {
+          "headline": "Atlassian CEO：黑灯工厂纯属扯淡",
+          "summary": "Atlassian CEO Mike Cannon-Brookes 在 Latent Space 访谈中直言“全自动黑灯工厂”是不切实际的幻想。",
+          "importance": 6,
+          "primary_url": "https://latent.space/p/atlassian/",
+          "items": [
+            "f732de55a2e14f1b"
+          ],
+          "cover_path": "out/media/2026-12-19/opinion-06.jpg"
+        },
+        {
+          "headline": "a16z Casado：AI 安全末日不必惊慌",
+          "summary": "a16z 明星投资人 Martin Casado 列举了他对 AI 的种种担忧，但表示网络安全并不在其中。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "items": [
+            "6999aab903a38853"
+          ],
+          "cover_path": "out/media/2026-12-19/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "Databricks 开源 Unity Ontology，抢占上下文层",
+          "summary": "Databricks 将其企业 Agent 产品 Genie 的“上下文层”Unity Ontology 开源，继续加码 Data + AI 平台叙事。",
+          "importance": 6,
+          "primary_url": "https://latent.space/p/databricks-unity-ontology/",
+          "items": [
+            "8ed7256963dfa1a0"
+          ],
+          "cover_path": "out/media/2026-12-19/opensource-00.jpg"
+        },
+        {
+          "headline": "OpenAI 开源 Codex 插件示例仓库",
+          "summary": "openai/plugins 收录了一批 Codex 插件示例，每个插件遵循统一的 .codex-plugin/plugin.json 结构。",
+          "importance": 5,
+          "primary_url": "https://github.com/openai/plugins",
+          "items": [
+            "580e3cc3173f66e5"
+          ],
+          "cover_path": "out/media/2026-12-19/opensource-01.jpg"
+        },
+        {
+          "headline": "Anthropic 开源知识工作者插件库",
+          "summary": "anthropics/knowledge-work-plugins 面向知识工作者，为 Claude Cowork 提供开箱即用的插件集合。",
+          "importance": 5,
+          "primary_url": "https://github.com/anthropics/knowledge-work-plugins",
+          "items": [
+            "a324b35db27f7178"
+          ],
+          "cover_path": "out/media/2026-12-19/opensource-02.jpg"
+        },
+        {
+          "headline": "obra/superpowers：给编码 Agent 的方法论框架",
+          "summary": "该项目提供一套可组合的 skills 与开发方法论，号称能让编码 Agent 真正稳定干活。",
+          "importance": 5,
+          "primary_url": "https://github.com/obra/superpowers",
+          "items": [
+            "93908f3f02cc79af"
+          ],
+          "cover_path": "out/media/2026-12-19/opensource-03.jpg"
+        },
+        {
+          "headline": "CopilotKit 开源 OpenBot，企业版 Bot 工作台",
+          "summary": "OpenBot 是开源 Agent 工作台，每个 Bot 拥有独立沙箱计算机，支持在 Kubernetes 自托管，并可接入 LangChain、ADK、Mastra 等 Agent 框架。",
+          "importance": 5,
+          "primary_url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+          "items": [
+            "a561c14b889dc3e8"
+          ],
+          "cover_path": "out/media/2026-12-19/opensource-04.jpg"
+        },
+        {
+          "headline": "谷歌开源 Gemini Skills 仓库",
+          "summary": "google-gemini/gemini-skills 提供针对 Gemini API、SDK 以及模型/Agent 交互的 skills 集合。",
+          "importance": 4,
+          "primary_url": "https://github.com/google-gemini/gemini-skills",
+          "items": [
+            "e2bbf2f6f538a172"
+          ],
+          "cover_path": "out/media/2026-12-19/opensource-05.jpg"
+        },
+        {
+          "headline": "华为昇腾版 vLLM 插件登热榜",
+          "summary": "vllm-project/vllm-ascend 为 vLLM 提供华为昇腾硬件后端，由社区维护。",
+          "importance": 4,
+          "primary_url": "https://github.com/vllm-project/vllm-ascend",
+          "items": [
+            "e6bac844b45f0021"
+          ],
+          "cover_path": "out/media/2026-12-19/opensource-06.jpg"
+        },
+        {
+          "headline": "mattpocock/skills：来自工程一线的技能集",
+          "summary": "知名开发者 Matt Pocock 公开自己 .agents 目录中的 Agent skills，主打“给真正工程师用的技能”。",
+          "importance": 4,
+          "primary_url": "https://github.com/mattpocock/skills",
+          "items": [
+            "d1e41cb9775d0583"
+          ],
+          "cover_path": "out/media/2026-12-19/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
