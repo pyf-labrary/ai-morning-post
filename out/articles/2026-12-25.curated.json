@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-25",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "谷歌发布 Gemini Helium：百万上下文，主打编码与子代理",
+          "summary": "Google DeepMind 推出 Gemini Helium，支持 1M 上下文，在 Artificial Analysis Index 上得分 55，沿用 Hydrogen 的 $1.50/$7.50 定价；另有面向网络防御的 Gemini Helium for Cyber 版本。",
+          "importance": 8,
+          "primary_url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+          "items": [
+            "ccbca7a23f8d26ae",
+            "c3cd8109bbd0d941"
+          ],
+          "cover_path": "out/media/2026-12-25/model_release-00.jpg"
+        },
+        {
+          "headline": "OpenAI 推出安全模型 GPT-6.2 Cyber，漏洞挖掘得分 82.7%",
+          "summary": "该模型能自动寻找漏洞、修补二进制文件，并测试自己的修复结果，在 ExploitBench Plus 上拿到 82.7%，定价 $40/$200 每百万 token，仅向 Daybreak Red 精选客户开放。",
+          "importance": 7,
+          "primary_url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+          "items": [
+            "fcde314c609b9466"
+          ],
+          "cover_path": "out/media/2026-12-25/model_release-01.jpg"
+        },
+        {
+          "headline": "阿里开源 Qwen3-TTS：流式语音与自由音色设计",
+          "summary": "Qwen 团队开源 Qwen3-TTS 系列，支持稳定、富有表现力的流式语音生成、自由形式音色设计和逼真的声音克隆。",
+          "importance": 6,
+          "primary_url": "https://github.com/QwenLM/Qwen3-TTS",
+          "items": [
+            "b92253ef2dc96660"
+          ],
+          "cover_path": "out/media/2026-12-25/model_release-02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "Cloudflare：12 月攻击应急电话暴涨 3000%，AI 黑客来了",
+          "summary": "Cloudflare 称，由 AI 驱动的攻击工具让攻击者（包括国家级行为体）加快行动节奏，专门利用被忽视的安全弱点。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "items": [
+            "bd9a7c999fa0bdce"
+          ],
+          "cover_path": "out/media/2026-12-25/company-00.jpg"
+        },
+        {
+          "headline": "Palo Alto Networks 收购 Terra Security，抢在 AI 攻击前打补丁",
+          "summary": "Palo Alto Networks 表示，这笔收购将帮助企业在 AI 攻击者利用漏洞之前完成修补。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "items": [
+            "fa2bb57707e59f4e"
+          ],
+          "cover_path": "out/media/2026-12-25/company-01.jpg"
+        },
+        {
+          "headline": "OpenAI 要办「人工智能转型学院」，年薪开到 40.5 万美元",
+          "summary": "招聘启事显示，OpenAI 正在筹建一个研究、教学并推动政府、学校、医院和企业借助 AI 实现代际变革的全球中心。",
+          "importance": 5,
+          "primary_url": "https://36kr.com/newsflashes/4126907238324743?f=rss",
+          "items": [
+            "9f6dbe5870c8bed7"
+          ]
+        },
+        {
+          "headline": "Anthropic 要求资助申请人放弃相似独立研究的索赔",
+          "summary": "Claude 资助计划的申请条款要求申请人放弃对相似独立研究成果的索赔，引发研究界对该条款公平性的质疑。",
+          "importance": 4,
+          "primary_url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+          "items": [
+            "833b6bb08880f9ec"
+          ],
+          "cover_path": "out/media/2026-12-25/company-03.jpg"
+        },
+        {
+          "headline": "曹操出行拿下天津首张智能网联汽车路测牌照",
+          "summary": "曹操出行成为天津相关条例发布后首家获批企业，计划在滨海新区启动 L4 级 Robotaxi 道路测试。",
+          "importance": 4,
+          "primary_url": "https://36kr.com/newsflashes/4126951910365959?f=rss",
+          "items": [
+            "05d7bc93bd1e835e"
+          ]
+        },
+        {
+          "headline": "OpenAI 算法专家离职具身创业，2 个月实现跨本体泛化",
+          "summary": "这位创业者把大语言模型领域的强化学习方法迁移到机器人操作上，试图突破传统对齐范式。",
+          "importance": 4,
+          "primary_url": "https://www.qbitai.com/2026/12/519232.html",
+          "items": [
+            "e52845637b539018"
+          ],
+          "cover_path": "out/media/2026-12-25/company-05.jpg"
+        },
+        {
+          "headline": "丁磊卸任网易有道董事长，周枫接任",
+          "summary": "网易有道称这是国内运营主体的常规工商变更，目的是让治理权责与实际经营角色更一致。",
+          "importance": 3,
+          "primary_url": "https://36kr.com/newsflashes/4126953242024451?f=rss",
+          "items": [
+            "d0000042af441c46"
+          ]
+        },
+        {
+          "headline": "国家算力互联互通区域（福建）节点启动试运行",
+          "summary": "该节点已实现通算、智算、超算异构算力统一接入，具备省内互通与跨省协同调度能力，闽台直连时延低至 3.496 毫秒。",
+          "importance": 3,
+          "primary_url": "https://36kr.com/newsflashes/4126984225724936?f=rss",
+          "items": [
+            "45bfc60a2cf1b5bc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "国产 AI 新药结构预测首选成功率 82%，宣称全球第一",
+          "summary": "一支国内团队在药物结构预测上宣称达到全球最佳水平，首选成功率达 82%，并展示了“AI 联合科学家”式的多智能体协作路线。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/519324.html",
+          "items": [
+            "47030ed1b8d3c2a2"
+          ],
+          "cover_path": "out/media/2026-12-25/research-00.jpg"
+        },
+        {
+          "headline": "北大系团队推科研 Agent「Fili」，并开源 RSI4S-Bench",
+          "summary": "Fili 从论文追踪一路做到实验台操作，团队同时开源 RSI4S-Bench，用于实测科研智能体的递归自我改进能力。",
+          "importance": 5,
+          "primary_url": "https://www.qbitai.com/2026/12/519301.html",
+          "items": [
+            "cc2c73e59b125415"
+          ],
+          "cover_path": "out/media/2026-12-25/research-01.jpg"
+        },
+        {
+          "headline": "AI 智能体为 FeMoCo 刷新变分能量上界纪录",
+          "summary": "两组 AI 智能体自动搜索轨道基组后，收紧了固氮酶铁钼辅因子 76 轨道模型的基态能量界，结果可验证。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2612.39749v1",
+          "items": [
+            "7dc3521df02f782a"
+          ],
+          "cover_path": "out/media/2026-12-25/research-02.jpg"
+        },
+        {
+          "headline": "WebsiteBench：让智能体只看浏览器就把网站重建出来",
+          "summary": "该基准包含 70 个由专家构建并审核的全栈网站，每个任务给智能体 16 小时，让它们只通过浏览器探索来复刻网站。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2612.39766v1",
+          "items": [
+            "d8f037e877260cad"
+          ],
+          "cover_path": "out/media/2026-12-25/research-03.jpg"
+        },
+        {
+          "headline": "无标注原始视频也能做语言模型中期训练",
+          "summary": "研究尝试在没有字幕、不计算文本损失的情况下，用原始网络视频继续训练已有语言模型。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2610.11019v2",
+          "items": [
+            "b2d7c02c42e6280a"
+          ],
+          "cover_path": "out/media/2026-12-25/research-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "ChatGPT 和 Codex 能把文字直接变成分层立体声音轨",
+          "summary": "OpenAI 为 ChatGPT 与 Codex 加入音频生成能力，可根据文本提示输出分层的立体声轨道，覆盖配乐与音效场景。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+          "items": [
+            "3436bf512224c9a2",
+            "87e31f8f4aef8d1b"
+          ],
+          "cover_path": "out/media/2026-12-25/product-00.jpg"
+        },
+        {
+          "headline": "待办应用 Things 接入 ChatGPT 与 Claude",
+          "summary": "用户可以直接让 AI 助手在 Things 里创建待办、整理项目和管理日程。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "items": [
+            "980a0e2146cc69cc"
+          ],
+          "cover_path": "out/media/2026-12-25/product-01.jpg"
+        },
+        {
+          "headline": "OpenAI 公布智能体编码的三种新交互模式",
+          "summary": "OpenAI 开发者体验负责人介绍 Persistent Mode、Skydive 与 Dots 三种新的智能体编码交互方式。",
+          "importance": 5,
+          "primary_url": "https://latent.space/p/openai-agentic-modes/",
+          "items": [
+            "b53b2444040178ac"
+          ],
+          "cover_path": "out/media/2026-12-25/product-02.jpg"
+        },
+        {
+          "headline": "Claude Code 之父：已告别命令行，95% 任务跑在云端",
+          "summary": "Boris Cherny 谈自己如今 چگونه使用 Claude Code，并称自己使用该工具的方式已经完全改变。",
+          "importance": 5,
+          "primary_url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+          "items": [
+            "eb6e75f38f5c0cba",
+            "5e2bb2caa4c1d453"
+          ],
+          "cover_path": "out/media/2026-12-25/product-03.jpg"
+        },
+        {
+          "headline": "Greptile CEO：客户已经敢让机器人自动合并 PR",
+          "summary": "Greptile 客户在团队自己之前就给了机器人合并 PR 的权限，围绕“人类代码审查是否会消亡”的访谈展开。",
+          "importance": 5,
+          "primary_url": "https://latent.space/p/greptile/",
+          "items": [
+            "51b8b09ce1490448"
+          ],
+          "cover_path": "out/media/2026-12-25/product-04.jpg"
+        },
+        {
+          "headline": "WPS 把 AI 塞进年终汇报，办公四强格局浮现",
+          "summary": "WPS 推出面向打工人年终汇报的 AI 能力，文章认为 AI 办公赛道的四强格局正在形成。",
+          "importance": 4,
+          "primary_url": "https://www.qbitai.com/2026/12/519165.html",
+          "items": [
+            "580463d26ab2ce0b"
+          ],
+          "cover_path": "out/media/2026-12-25/product-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "Altman 提议设联邦 AI 安全机构：模型已比人聪明",
+          "summary": "Sam Altman 在 X 发文称，AI 安全“需要联邦政府关注”，并提出设立新的联邦机构；他还写道，“模型在某些重要方面已经比人更聪明”。",
+          "importance": 8,
+          "primary_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "items": [
+            "c7fce5ec0f1d94f3",
+            "866539ec298fddbe"
+          ],
+          "cover_path": "out/media/2026-12-25/opinion-00.jpg"
+        },
+        {
+          "headline": "Anthropic 内部：数万智能体在干活，人类在后面追",
+          "summary": "据员工和两名常驻该实验室的独立研究者报告，这家首家上市的 AI 公司内部有数万个智能体在运转，人类的监督能力已难以跟上。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "items": [
+            "4fe577ab85fc540b",
+            "405aec660bc4645f"
+          ],
+          "cover_path": "out/media/2026-12-25/opinion-01.jpg"
+        },
+        {
+          "headline": "OpenAI、Anthropic、Thinking Machines 如何监督自家智能体",
+          "summary": "三家前沿实验室各自采用不同的智能体监督机制，用于管理那些正在协助训练下一代模型的 AI 系统。",
+          "importance": 6,
+          "primary_url": "https://latent.space/p/ainews-agent-oversight/",
+          "items": [
+            "88c8d63c5aea23e5"
+          ],
+          "cover_path": "out/media/2026-12-25/opinion-02.jpg"
+        },
+        {
+          "headline": "数学家呼吁抵制 Anthropic 研究员：数百万美元换来「Leanslop」",
+          "summary": "数学界对这位研究员投入数百万美元产出的所谓“历史性证明”并不认可，呼吁抵制并批评这是形式化验证的堆砌。",
+          "importance": 6,
+          "primary_url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+          "items": [
+            "6c7d72941958771c"
+          ],
+          "cover_path": "out/media/2026-12-25/opinion-03.jpg"
+        },
+        {
+          "headline": "纽约州出台最严数据中心法，超大规模项目暂停审批",
+          "summary": "州长霍楚尔签署《负责任数据中心开发法》，要求开发商承担能源成本、使用可再生能源并补偿社区，新建超大规模数据中心暂停审批延至 2027 年。",
+          "importance": 5,
+          "primary_url": "https://36kr.com/newsflashes/4126919912217091?f=rss",
+          "items": [
+            "ffb051b417231111"
+          ]
+        },
+        {
+          "headline": "2027 芯片荒或加剧，特朗普警告“大规模贸易战”",
+          "summary": "Ars 报道称，对华稀土管控担忧可能拖慢全球芯片生产，行业预计 2027 年供应紧张进一步恶化。",
+          "importance": 5,
+          "primary_url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "items": [
+            "3345da1f1887cf55"
+          ],
+          "cover_path": "out/media/2026-12-25/opinion-05.jpg"
+        },
+        {
+          "headline": "谷歌亲自复盘 Gemini：拿到大结果我们做对了什么",
+          "summary": "Google 团队罕见公开复盘 Gemini 从落后到追上领先位置的路径与关键决策。",
+          "importance": 5,
+          "primary_url": "https://www.qbitai.com/2026/12/519214.html",
+          "items": [
+            "8964ee031362acfc"
+          ],
+          "cover_path": "out/media/2026-12-25/opinion-06.jpg"
+        },
+        {
+          "headline": "英国法官支招：把提示词写好，别用美式英语",
+          "summary": "面对大量由 AI 生成的劣质文书，英国法官建议律师改进提示词，并称 AI 写得又快又啰嗦。",
+          "importance": 4,
+          "primary_url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+          "items": [
+            "48e745bdfbe66242"
+          ],
+          "cover_path": "out/media/2026-12-25/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "微软开源 Agensh 1.5：16 个编码智能体胜过 1 个",
+          "summary": "微软研究院发布无主控智能体的多智能体框架，在相同 96 agent-hours 下，16 个 Claude 智能体在 5 个 ProgramBench 难题上达到 75.7%，成本却低于单个智能体。",
+          "importance": 6,
+          "primary_url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+          "items": [
+            "7605ace52f67e91b"
+          ],
+          "cover_path": "out/media/2026-12-25/opensource-00.jpg"
+        },
+        {
+          "headline": "英伟达开源桌面操作智能体 NOCA",
+          "summary": "NVIDIA Open Computer Agent 是一个计算机使用智能体与 CLI，可在隔离的目标机器上操作桌面、浏览器和终端。",
+          "importance": 5,
+          "primary_url": "https://github.com/NVIDIA/NOCA",
+          "items": [
+            "54e1c66a431d849e"
+          ],
+          "cover_path": "out/media/2026-12-25/opensource-01.jpg"
+        },
+        {
+          "headline": "谷歌开源 8 个智能体技能，教它音乐理论与浏览器音频",
+          "summary": "Google Creative Lab 开源的技能包让 AI 智能体掌握乐理知识并直接操作浏览器音频，配套 google/skills 仓库同步开放。",
+          "importance": 5,
+          "primary_url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+          "items": [
+            "2470b7f255d707b9",
+            "f8b36801b8652ba9"
+          ],
+          "cover_path": "out/media/2026-12-25/opensource-02.jpg"
+        },
+        {
+          "headline": "谷歌开源参数化人体模型 GNM",
+          "summary": "google/GNM 提供参数化人体模型与感知栈的开放生态，首个发布的是 GNM Head。",
+          "importance": 5,
+          "primary_url": "https://github.com/google/GNM",
+          "items": [
+            "39bf90e8a9847d19"
+          ],
+          "cover_path": "out/media/2026-12-25/opensource-03.jpg"
+        },
+        {
+          "headline": "DeepSeek 开源分布式文件系统 3FS",
+          "summary": "面向 AI 训练与推理负载的高性能分布式文件系统 Fire-Flyer File System 持续登上 GitHub 热榜。",
+          "importance": 4,
+          "primary_url": "https://github.com/deepseek-ai/3FS",
+          "items": [
+            "c23b9d95a8a7da8f"
+          ],
+          "cover_path": "out/media/2026-12-25/opensource-04.jpg"
+        },
+        {
+          "headline": "阿里开源代码审查工具 open-code-review",
+          "summary": "采用确定性流水线 + LLM Agent 混合架构，提供行级精确评论与内置多语言规则集（空指针、线程安全、XSS、SQL 注入等）。",
+          "importance": 4,
+          "primary_url": "https://github.com/alibaba/open-code-review",
+          "items": [
+            "fe2fbfca6cc0ad29"
+          ],
+          "cover_path": "out/media/2026-12-25/opensource-05.jpg"
+        },
+        {
+          "headline": "英伟达开源 LLM 漏洞扫描器 garak",
+          "summary": "garak 作为 LLM 漏洞扫描工具进入 GitHub 热榜，可用于检测模型在提示注入、越狱等方向的风险。",
+          "importance": 3,
+          "primary_url": "https://github.com/NVIDIA/garak",
+          "items": [
+            "e657f34d28ec7e1d"
+          ],
+          "cover_path": "out/media/2026-12-25/opensource-06.jpg"
+        },
+        {
+          "headline": "Datasette 新玩法：把 SQLite 数据库分享给别人",
+          "summary": "Datasette Advent 第 24 天介绍 Alex Garcia 的 dbshare.town，可直接在线分享 SQLite 数据库。",
+          "importance": 3,
+          "primary_url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+          "items": [
+            "94e07d4b886f6919"
+          ],
+          "cover_path": "out/media/2026-12-25/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
