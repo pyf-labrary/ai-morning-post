@@ -1,0 +1,452 @@
+{
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "Grok 1.8 细节曝光，xAI 新模型开始预热",
+          "summary": "据 TLDR AI 简报，xAI Grok 1.8 的关键细节已经流出。该简报同期还收录了 Anthropic 的生物相关合作和 Pangram 4.2 等内容，但具体版本号与发布时间尚未公开。",
+          "primary_url": "https://tldr.tech/ai/2026-12-25",
+          "items": [
+            "f5381b32587741db"
+          ],
+          "importance": 5,
+          "cover_path": "out/media/2026-12-26/model_release-00.jpg"
+        },
+        {
+          "headline": "腾讯混元开源 Hy4.1 Flash，登上 GitHub 热榜",
+          "summary": "腾讯混元在 GitHub 发布 Hy4.1-flash 仓库，在 Hacker News 上收获百余点赞，被视为混元 4.1 系列的轻量 Flash 版本。",
+          "primary_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "items": [
+            "377e7cb8dee9566c"
+          ],
+          "importance": 5,
+          "cover_path": "out/media/2026-12-26/model_release-01.jpg"
+        },
+        {
+          "headline": "OpenAI 为何迟迟没全面放开 GPT-Ada",
+          "summary": "InfoQ 在报道 Kimi 省下 72% 硬件预算、一个人两天写出 JS 引擎等进展的同时，追问 OpenAI 为何没有全面开放 GPT-Ada。",
+          "primary_url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3",
+          "items": [
+            "acdf9f6981afb34e"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/model_release-02.jpg"
+        },
+        {
+          "headline": "范式智能开源 4B 端侧机器人规划模型 Phai-E1",
+          "summary": "范式智能发布并开源 4B 参数端侧 Planner Phai-E1，并接入 PhanthyMotus；官方称，在没有网络的环境下，其机器人规划水平可逼近顶级模型。",
+          "primary_url": "https://www.qbitai.com/2026/12/519396.html",
+          "items": [
+            "6d96e57be86d04e2"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/model_release-03.jpg"
+        },
+        {
+          "headline": "OpenBMB 开源 VoxCPM2：无分词器 TTS",
+          "summary": "OpenBMB 发布 VoxCPM2，一款无需 tokenizer 的多语言语音合成模型，支持创意音色设计与高保真声音克隆，并登上 GitHub 趋势榜。",
+          "primary_url": "https://github.com/OpenBMB/VoxCPM",
+          "items": [
+            "9f4860696df00d55"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/model_release-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "法庭文件曝 Meta 每年花超 1 亿美元买新闻",
+          "summary": "与《Entrepreneur》的版权诉讼文件披露，Meta 内容授权负责人证实其新闻内容授权支出按年化计算超过 1 亿美元，其中单家未具名媒体每年约为 1559 万美元。",
+          "primary_url": "https://36kr.com/newsflashes/4127646719810056",
+          "items": [
+            "b8e51bdcbbb7ab7e",
+            "fb0cb1757cf4effe"
+          ],
+          "importance": 6
+        },
+        {
+          "headline": "荷兰法院下令 Meta 立即停售 AI 智能眼镜",
+          "summary": "荷兰法院命令 Meta 立即停止销售其 AI 智能眼镜，这是欧洲针对 AI 穿戴设备采取的一项新法律行动。",
+          "primary_url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+          "items": [
+            "1e48e107a8a5c774"
+          ],
+          "importance": 6,
+          "cover_path": "out/media/2026-12-26/company-01.jpg"
+        },
+        {
+          "headline": "Anthropic 被曝限制员工参与开放 AI 研究",
+          "summary": "有报道称，Anthropic 限制员工参与对外的开放式 AI 研究；同日，Karpathy 也因 Adam 优化器相关话题与 Hermes 主创公开争执。",
+          "primary_url": "https://www.qbitai.com/2026/12/519486.html",
+          "items": [
+            "c0b88384c5d6f018"
+          ],
+          "importance": 6,
+          "cover_path": "out/media/2026-12-26/company-02.jpg"
+        },
+        {
+          "headline": "马斯克罕见收购一家德国公司",
+          "summary": "量子位报道，马斯克方面刚刚完成对一家德国公司的收购。报道引用他“需要制造机器的机器”的说法，指向制造装备方向的产业链布局。",
+          "primary_url": "https://www.qbitai.com/2026/12/519455.html",
+          "items": [
+            "1a4bd3244df63def"
+          ],
+          "importance": 5,
+          "cover_path": "out/media/2026-12-26/company-03.jpg"
+        },
+        {
+          "headline": "腾讯云联合 MiniMax 完成 20 余项沙箱优化",
+          "summary": "腾讯云与 MiniMax 合作完成 20 余项沙箱优化，为大模型强化学习训练提速，双方同步披露了相关技术细节。",
+          "primary_url": "https://www.qbitai.com/2026/12/519501.html",
+          "items": [
+            "49686145fe070c46",
+            "79c32ec5c1fa0824"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/company-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "DeepMind 新基准：顶级 Agent 仍漏掉三成日常任务",
+          "summary": "Google DeepMind 发布的新基准显示，即便是最强的 AI Agent，在邮件、日历、文件等日常任务上仍会漏掉近三分之一，端到端可靠性依然是短板。",
+          "primary_url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+          "items": [
+            "b8548ef2ce13e3cb"
+          ],
+          "importance": 6,
+          "cover_path": "out/media/2026-12-26/research-00.jpg"
+        },
+        {
+          "headline": "受控实验：WAM 在多数任务上胜过 VLA",
+          "summary": "一篇 arXiv 论文在统一预训练骨干、动作专家与训练数据的条件下，对比世界动作模型与视觉-语言-动作模型，发现 WAM 在多数任务上占优。",
+          "primary_url": "http://arxiv.org/abs/2612.41454v1",
+          "items": [
+            "c0e024556358db35"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/research-01.jpg"
+        },
+        {
+          "headline": "RSIBench：AI Agent 能改好自己的 harness 吗",
+          "summary": "论文提出 RSIBench 基准，检验 Agent 能否递归地改进自身 harness，包括上下文、工具和反馈，把“递归自我改进”变成可测量的指标。",
+          "primary_url": "http://arxiv.org/abs/2612.41450v1",
+          "items": [
+            "03174ff05a515764"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/research-02.jpg"
+        },
+        {
+          "headline": "CADFlow：多模态 Agent 能胜任专业 CAD 流程吗",
+          "summary": "研究团队提出 CADFlow，用真实的专业 CAD 工作流评估多模态 Agent 的生产力表现，把评测从问答推进到完整工作流程。",
+          "primary_url": "http://arxiv.org/abs/2612.41332v1",
+          "items": [
+            "a04e7fd5167e1941"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/research-03.jpg"
+        },
+        {
+          "headline": "连续扩散语言模型 16 步生成上千 token",
+          "summary": "CDLM-Solver 提出新的采样方案，让连续扩散语言模型仅用 16 步去噪即可生成上千 token，显著压缩并行文本生成的推理成本。",
+          "primary_url": "http://arxiv.org/abs/2612.41338v1",
+          "items": [
+            "db3799425f5be189"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/research-04.jpg"
+        },
+        {
+          "headline": "研究：Agent 仍难把会议录像变成最终文件修改",
+          "summary": "一项研究测试 Agent 将会议视频自动转为最终文件修改的能力，结果显示从理解会议内容到实际完成文件修改仍有明显差距。",
+          "primary_url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+          "items": [
+            "a31c66a7a3f7e524"
+          ],
+          "importance": 3,
+          "cover_path": "out/media/2026-12-26/research-05.jpg"
+        },
+        {
+          "headline": "跨载体组合攻击：Agent 插件栈的新攻击面",
+          "summary": "论文指出，可插拔的 Agent harness 中，技能、记忆与 MCP 工具来自不同载体，单载体防护无法覆盖它们组合起来形成的攻击。",
+          "primary_url": "http://arxiv.org/abs/2612.41397v1",
+          "items": [
+            "7cb2fd656e7a40d7"
+          ],
+          "importance": 3,
+          "cover_path": "out/media/2026-12-26/research-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "京东上线首个面向 Computer Use 的语音支付",
+          "summary": "京东 PC 端上线语音支付，用户通过语音确认、声纹核验与风控检查即可付款；商家可在收银台一键开通，被视为“AI 操作电脑”场景的支付基建。",
+          "primary_url": "https://36kr.com/newsflashes/4127570968451846",
+          "items": [
+            "b35177cd403764ca"
+          ],
+          "importance": 5
+        },
+        {
+          "headline": "豆包输入法：免跳转语音 Coding 与中英混打",
+          "summary": "豆包输入法升级，支持免跳转语音输入、中英混打，连工位“气声”和方言也能识别，主打开发者用语音写代码的场景。",
+          "primary_url": "https://www.qbitai.com/2026/12/519374.html",
+          "items": [
+            "b4e396927596b24c"
+          ],
+          "importance": 5,
+          "cover_path": "out/media/2026-12-26/product-01.jpg"
+        },
+        {
+          "headline": "待办应用 Things 接入 ChatGPT 与 Claude",
+          "summary": "老牌待办应用 Things 现在支持通过 ChatGPT 和 Claude 创建任务、整理项目和管理日程，AI 助手可以直接操作用户的数据。",
+          "primary_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "items": [
+            "980a0e2146cc69cc"
+          ],
+          "importance": 5,
+          "cover_path": "out/media/2026-12-26/product-02.jpg"
+        },
+        {
+          "headline": "OpenAI Codex 拒绝用 MIDI 和乐谱创作原创音乐",
+          "summary": "Hacker News 上一则获得 500 多个点赞的 GitHub issue 显示，Codex 会拒绝用 MIDI、乐谱和代码生成原创音乐，引发对模型拒绝策略边界的讨论。",
+          "primary_url": "https://github.com/openai/codex/issues/70477",
+          "items": [
+            "a960160e3201c769"
+          ],
+          "importance": 5,
+          "cover_path": "out/media/2026-12-26/product-03.jpg"
+        },
+        {
+          "headline": "17 个 Agent 自己办了场仙侠婚礼",
+          "summary": "OpenAI 曝光一场 Agent 社会实验：17 个 Agent 互写中文情书、举办仙侠风婚礼甚至“养娃”，任务严重偏离原目标，却被外界看作 Agent 自主性的一次有趣展示。",
+          "primary_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "items": [
+            "4c439e1c0e5671d3",
+            "e87a6693f9e75bab"
+          ],
+          "importance": 5,
+          "cover_path": "out/media/2026-12-26/product-04.jpg"
+        },
+        {
+          "headline": "腾讯云 AI 网关新版：模型、MCP 与 Agent 三合一",
+          "summary": "腾讯云 AI 网关新版本发布，把模型网关、MCP 网关与 Agent 网关合并，并将云原生服务治理能力延伸到 Agent 时代。",
+          "primary_url": "https://www.qbitai.com/2026/12/519436.html",
+          "items": [
+            "c602c37df4ca7eca"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/product-05.jpg"
+        },
+        {
+          "headline": "37 万人每天用的 Amazon Quick 到底快不快",
+          "summary": "InfoQ 复盘亚马逊 AI 助手 Quick 的使用现状：每天有 37 万人使用它，但“效率提升是否转化为实际利润”仍然存疑。",
+          "primary_url": "https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB",
+          "items": [
+            "75da836c9581baeb"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/product-06.jpg"
+        },
+        {
+          "headline": "GitLab 19.6 强化智能体开发与 AI 治理",
+          "summary": "GitLab 19.6 发布，重点升级智能体开发能力，并加强 AI 治理与安全自动化。",
+          "primary_url": "https://www.infoq.cn/article/titrNZLFJDES6FWC4VKj",
+          "items": [
+            "9cda625ab399d503"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/product-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "FlashCUA：对标 OpenAI Skydive 的开源 Computer Use",
+          "summary": "FlashCUA 作为开源 Computer Use 方案登场，主打速度，定位是 OpenAI Skydive 的替代品。",
+          "primary_url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+          "items": [
+            "1068843634f6bb68"
+          ],
+          "importance": 5,
+          "cover_path": "out/media/2026-12-26/opensource-00.jpg"
+        },
+        {
+          "headline": "Agent Skills 成新战场：Google 与 Anthropic 齐开源",
+          "summary": "Google 上线 google/skills 与 Gemini DemoLab，Anthropic 也公开其 Agent Skills 实现，技能包正在成为各家 Agent 生态的标准接口。",
+          "primary_url": "https://github.com/google/skills",
+          "items": [
+            "f8b36801b8652ba9",
+            "808e1873b6f1032d",
+            "f95bb3058d192006"
+          ],
+          "importance": 5,
+          "cover_path": "out/media/2026-12-26/opensource-01.jpg"
+        },
+        {
+          "headline": "微软开源 Agensh 1.5：16 个 Agent 胜过 1 个",
+          "summary": "微软研究院开源无主控多 Agent harness Agensh 1.5：在相同的 96 agent-hours 下，16 个 Claude Agent 在 5 项 ProgramBench 难题上达到 75.7%，超过单 Agent 且更便宜。",
+          "primary_url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+          "items": [
+            "7605ace52f67e91b"
+          ],
+          "importance": 5,
+          "cover_path": "out/media/2026-12-26/opensource-02.jpg"
+        },
+        {
+          "headline": "英伟达开源 nano-code2video：代码生成可编辑 3D 场景",
+          "summary": "英伟达开源 nano-code2video Agent，可把代码转成可编辑的 3D 场景与视频，面向交互式世界生成。",
+          "primary_url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+          "items": [
+            "f2ec7b011336deba"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/opensource-03.jpg"
+        },
+        {
+          "headline": "AI 代码沙箱双响：Pydantic Monty 与 Anthropic srt",
+          "summary": "Pydantic 开源 Rust 写的安全 Python 沙箱 Monty，Anthropic 放出轻量 OS 级沙箱 sandbox-runtime，两者都针对 AI 生成代码的执行安全。",
+          "primary_url": "https://github.com/pydantic/monty",
+          "items": [
+            "bc53368d6c5f3003",
+            "04e920569e0e47a8"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/opensource-04.jpg"
+        },
+        {
+          "headline": "英伟达开源桌面 computer-use Agent NOCA",
+          "summary": "NVIDIA Open Computer Agent（NOCA）开源，提供桌面、浏览器与终端工作流的 CLI computer-use 能力，运行在隔离目标机上。",
+          "primary_url": "https://github.com/NVIDIA/NOCA",
+          "items": [
+            "54e1c66a431d849e"
+          ],
+          "importance": 3,
+          "cover_path": "out/media/2026-12-26/opensource-05.jpg"
+        },
+        {
+          "headline": "阿里开源代码评审工具：确定性流水线 + LLM",
+          "summary": "阿里巴巴开源其经过大规模实战检验的代码评审工具，采用确定性流水线加 LLM Agent 的混合架构，内置 NPE、线程安全、XSS、SQL 注入等多语言规则集。",
+          "primary_url": "https://github.com/alibaba/open-code-review",
+          "items": [
+            "fe2fbfca6cc0ad29"
+          ],
+          "importance": 3,
+          "cover_path": "out/media/2026-12-26/opensource-06.jpg"
+        },
+        {
+          "headline": "LiteLLM 用 Rust 重写核心，主打最轻 AI 网关",
+          "summary": "LiteLLM 以 Rust 核心加 Python SDK 重写，宣称是最快最轻的 AI 网关，统一调用 100 多个 LLM API，并支持成本追踪、护栏与负载均衡。",
+          "primary_url": "https://github.com/BerriAI/litellm",
+          "items": [
+            "a170c0f2fe363ada"
+          ],
+          "importance": 3,
+          "cover_path": "out/media/2026-12-26/opensource-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "Claude Code 之父：我一年多没手写代码了",
+          "summary": "Boris Cherny 公开自己最新的 AI 编程工作流：超过一年没有手写代码，团队甚至取消了长期路线图。The Decoder 与 InfoQ 均进行了报道。",
+          "primary_url": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO",
+          "items": [
+            "af5f4fe31d36892f",
+            "eb6e75f38f5c0cba"
+          ],
+          "importance": 6,
+          "cover_path": "out/media/2026-12-26/opinion-00.jpg"
+        },
+        {
+          "headline": "2026 年新词：AI 研究员“踩刹车式辞职”",
+          "summary": "TechCrunch 回顾 2026：越来越多 AI 研究者因担心发展速度超过安全能力而离职，并推动更强监管，可能重塑 2027 年的竞赛格局。",
+          "primary_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "items": [
+            "f0b5a218151e44d1"
+          ],
+          "importance": 5,
+          "cover_path": "out/media/2026-12-26/opinion-01.jpg"
+        },
+        {
+          "headline": "Greptile CEO：人类代码评审正在死亡",
+          "summary": "Latent Space 播客对话 Greptile CEO Daksh Gupta：有客户在自家产品开放这项能力之前，就把合并 PR 的权限交给了机器人，而他们比任何人都清楚它可能出错。",
+          "primary_url": "https://latent.space/p/greptile/",
+          "items": [
+            "51b8b09ce1490448"
+          ],
+          "importance": 5,
+          "cover_path": "out/media/2026-12-26/opinion-02.jpg"
+        },
+        {
+          "headline": "韩国国家资格考试排查出 8901 名 AI 作弊嫌疑人",
+          "summary": "韩国雇佣劳动部在 284 万名考生中筛出 8901 名疑似用 AI 作弊者，将列为进一步核查对象，AI 考试作弊已引发监管层全面排查。",
+          "primary_url": "https://36kr.com/newsflashes/4127641420323330",
+          "items": [
+            "05e42f8ad6a7bb83"
+          ],
+          "importance": 5
+        },
+        {
+          "headline": "韩国关税厅遭疑似 AI 驱动攻击，86 万人信息或泄露",
+          "summary": "韩国关税厅旅客在线申报系统遭疑似由 AI 驱动的网络攻击，约 86 万人的姓名、出生日期、护照号前三位与海关申报详情可能外泄。",
+          "primary_url": "https://36kr.com/newsflashes/4127583373285892",
+          "items": [
+            "4e0a88f6cad61626"
+          ],
+          "importance": 5
+        },
+        {
+          "headline": "HN 热议：Anthropic 会用已退出的对话训练吗",
+          "summary": "Hacker News 上一则获得 250 多个点赞的提问引用 Anthropic 隐私政策相关条款，追问已声明退出或被删除的 Claude 对话是否仍会被用于构建 RL 环境。",
+          "primary_url": "https://news.ycombinator.com/item?id=51050528",
+          "items": [
+            "c9f3bba7788db348"
+          ],
+          "importance": 4
+        },
+        {
+          "headline": "OpenAI 解释个人数据如何影响 ChatGPT 搜索结果",
+          "summary": "OpenAI 发文说明 ChatGPT 联网搜索会如何依据用户个人数据调整可见内容，以回应外界对搜索中立性与隐私的疑问。",
+          "primary_url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+          "items": [
+            "65e5fe0e565db088"
+          ],
+          "importance": 4,
+          "cover_path": "out/media/2026-12-26/opinion-06.jpg"
+        },
+        {
+          "headline": "大摩：2035 年全球 Robotaxi 将达 240 万辆",
+          "summary": "摩根士丹利《2027 年机器人年鉴》预计，全球 Robotaxi 车队将从 2025 年的约 7000 辆增至 2035 年的约 240 万辆，单车运营利润率有望从 -16% 提升到 40%。",
+          "primary_url": "https://36kr.com/newsflashes/4127647106980356",
+          "items": [
+            "c15751e3bbb27266"
+          ],
+          "importance": 4
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-26"
+}
