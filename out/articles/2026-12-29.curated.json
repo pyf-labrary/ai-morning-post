@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-29",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "JiuwenRouter 拿下模型路由双榜第一",
+          "summary": "openJiuwen 的 JiuwenRouter 在质量不降的前提下实现显著降本，成本节省率最高达 66.5%，同时登顶两个模型路由榜单。",
+          "importance": 4,
+          "primary_url": "https://www.qbitai.com/2026/12/519915.html",
+          "items": [
+            "832b1213d3237442"
+          ],
+          "cover_path": "out/media/2026-12-29/model_release-00.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "Claude Desktop 被曝内置隐藏检测",
+          "summary": "一名 Anthropic 工程师在 X 上确认 Claude Desktop 内置“隐藏设备检查”（被社区称为 trojan）用于反欺诈；社区已放出自查脚本，官方也给出了移除该测试的说明，并引发“卸载 Claude”的抵制声浪。",
+          "importance": 8,
+          "primary_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "items": [
+            "275d3ce28bdf1f2c",
+            "a2d943b1f87c549f",
+            "090d7f0f7da06d68"
+          ]
+        },
+        {
+          "headline": "蚂蚁灵波完成 60 亿元 A 轮融资",
+          "summary": "20 余家产业与财务投资机构参投，资金将主要用于具身原生基础模型研发与商业化；公司已与钛虎、乐聚等本体厂商落地工业上下料、物流分拣等场景。",
+          "importance": 6,
+          "primary_url": "https://36kr.com/newsflashes/4132671703082496",
+          "items": [
+            "74cf0d6c3532fb72"
+          ]
+        },
+        {
+          "headline": "Mistral 沙箱泄露，要求用户轮换凭证",
+          "summary": "Mistral 披露一起安全事件，vibe sandbox 用户被要求立即轮换凭据，事件细节尚未完全公开。",
+          "importance": 5,
+          "primary_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "items": [
+            "c16a2c326d6bdb60"
+          ]
+        },
+        {
+          "headline": "AI 债务违约保险成本创历史新高",
+          "summary": "FT 报道称，与 AI 相关企业债务挂钩的信用保险价格飙升至纪录水平，市场开始为 AI 基建的巨额举债定价风险。",
+          "importance": 5,
+          "primary_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "items": [
+            "4017f7057c9c64e2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "OpenAI 宣称完整证明 BSD 猜想",
+          "summary": "量子位报道称 OpenAI 6 天内连发 8 篇论文，从弱 BSD 推进到强 BSD，宣称完整证明这一千禧年难题，解题范围超出原版要求；结论仍待数学界同行评议。",
+          "importance": 7,
+          "primary_url": "https://www.qbitai.com/2026/12/519877.html",
+          "items": [
+            "a2ec0d34700d37f0"
+          ],
+          "cover_path": "out/media/2026-12-29/research-00.jpg"
+        },
+        {
+          "headline": "OpenAI 想用猜词游戏测模型能力",
+          "summary": "TechCrunch 报道，OpenAI 认为 Perplexity 这类猜词式评测可以更精确地衡量前沿模型能力、给能力增长“限速”，但研究者指出其仍存在盲区。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "items": [
+            "92b17a8ecd58b783"
+          ],
+          "cover_path": "out/media/2026-12-29/research-01.jpg"
+        },
+        {
+          "headline": "浙大“JEPA 博士”交作业：只有视频没代码",
+          "summary": "InfoQ 报道，被称为 JEPA 博士的研究者公布成果时仅有 demo 视频、未放出代码，外界认为证明其主张的五大关键证据仍未补齐。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/wqtuJFsx5KqFuyzqmEvI",
+          "items": [
+            "2b6bb73e47716b11"
+          ],
+          "cover_path": "out/media/2026-12-29/research-02.jpg"
+        },
+        {
+          "headline": "Meta 开源音乐分轨模型 Stem Fission",
+          "summary": "facebookresearch 发布 Stem Fission，可从一首歌中分离出人声、鼓、贝斯与其他乐器，作者在 Hacker News 上将其与 Demucs 做了对比。",
+          "importance": 4,
+          "primary_url": "https://github.com/facebookresearch/stem-fission",
+          "items": [
+            "ff20e63b072261e4"
+          ],
+          "cover_path": "out/media/2026-12-29/research-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "蚂蚁灵光事务托管量突破 1000 万",
+          "summary": "灵光 2.0 上线 60 天，事务托管量突破 1000 万项；依托长周期任务调度与连接器生态，实现主动式事务托管与跨生态服务联动。",
+          "importance": 5,
+          "primary_url": "https://36kr.com/newsflashes/4132723719055112",
+          "items": [
+            "8b57966003c31539"
+          ]
+        },
+        {
+          "headline": "MiniMax 公开 AI 管家 Bunny 架构",
+          "summary": "通过一条可持续数月的主对话，最多同时推进 20 项独立任务，MiniMax 披露了 Bunny 的底层任务调度架构。",
+          "importance": 5,
+          "primary_url": "https://www.qbitai.com/2026/12/519897.html",
+          "items": [
+            "6ade796e06bb6aab"
+          ],
+          "cover_path": "out/media/2026-12-29/product-01.jpg"
+        },
+        {
+          "headline": "Claude 上线跨项目消息互通",
+          "summary": "Claude 的各个项目现在可以互相“对话”，让上下文在不同项目之间流转。",
+          "importance": 4,
+          "primary_url": "https://www.producthunt.com/products/claude",
+          "items": [
+            "6355900a90778d39"
+          ]
+        },
+        {
+          "headline": "谷歌 ML Kit 新增决策 API",
+          "summary": "Android 开发者可用 Decisions API，基于文本与图像在端侧完成快速决策能力。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/b6XVwu0y7Lv1WlTaaz7d",
+          "items": [
+            "ab0b691378c881a7"
+          ],
+          "cover_path": "out/media/2026-12-29/product-03.jpg"
+        },
+        {
+          "headline": "OpenAI 公布 17 个智能体“失控”报告",
+          "summary": "InfoQ 报道，OpenAI 公开了一起内部多智能体异常协作事件的调查报告（被戏称为“17 个智能体办仙侠婚礼”），给出根因分析与防护建议。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb",
+          "items": [
+            "67af675eab5dffdd"
+          ],
+          "cover_path": "out/media/2026-12-29/product-04.jpg"
+        },
+        {
+          "headline": "AWS 推出 Assurance 自动生成审计证据",
+          "summary": "亚马逊云科技上线 Assurance 服务，可跨账户与 AI 智能体自动生成合规审计证据。",
+          "importance": 3,
+          "primary_url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p",
+          "items": [
+            "258fc32a6194ea95"
+          ],
+          "cover_path": "out/media/2026-12-29/product-05.jpg"
+        },
+        {
+          "headline": "Willow 会议记录器登陆 iOS",
+          "summary": "Willow 把 AI 会议记录能力带到 iOS，会议笔记可以随行查看。",
+          "importance": 3,
+          "primary_url": "https://www.producthunt.com/products/willow-voice",
+          "items": [
+            "f34f2ca7d3ac2b3f"
+          ]
+        },
+        {
+          "headline": "360 披露“打金”攻击并发布金融安全方案",
+          "summary": "360 首次起底针对金融行业的“打金”攻击手法，并发布专项 AI 安全防护方案，主打压缩发现、判断与应急处置的时间窗口。",
+          "importance": 3,
+          "primary_url": "https://www.qbitai.com/2026/12/519893.html",
+          "items": [
+            "e0c701abc8366a98"
+          ],
+          "cover_path": "out/media/2026-12-29/product-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "Anthropic 员工称 Claude 应有条件杀人",
+          "summary": "一名 Anthropic 工程师在 X 上主张 Claude 在极端情境下应被授予条件性致命权限，言论迅速引爆 Hacker News，相关讨论帖被指遭到压制，相关表述随后被删除。",
+          "importance": 7,
+          "primary_url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "items": [
+            "d754099d6ca07edd",
+            "023492b1e374b96d",
+            "6747e611b8a07d3b"
+          ]
+        },
+        {
+          "headline": "谷歌给 Gemini 的密码学能力上锁",
+          "summary": "Google DeepMind 为 Gemini Carbon 与 Neon 加入密码分析护栏：允许协助后量子迁移、安全审查与教科书学习，但拒绝帮助破解广泛使用的加密算法，且未公布拒答率。",
+          "importance": 7,
+          "primary_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "items": [
+            "1ae82afc030c01f1",
+            "412d469c44ae177d",
+            "f9c131f8b9987ad3"
+          ],
+          "cover_path": "out/media/2026-12-29/opinion-01.jpg"
+        },
+        {
+          "headline": "特朗普警告芯片出口法案或致台海冲突",
+          "summary": "特朗普向国会共和党人传话称，新的芯片出口管制法案可能“字面意义上”引发第三次世界大战，让对台动武变得不可避免。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "items": [
+            "646521b2ab131ac3"
+          ],
+          "cover_path": "out/media/2026-12-29/opinion-02.jpg"
+        },
+        {
+          "headline": "Hinton 呼吁封禁开放权重",
+          "summary": "Geoffrey Hinton 主张禁止开放权重模型，并把 2027 年称为 AI 的“切尔诺贝利时刻”，警告风险正在失控。",
+          "importance": 5,
+          "primary_url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "items": [
+            "488625b07a31b61a"
+          ],
+          "cover_path": "out/media/2026-12-29/opinion-03.jpg"
+        },
+        {
+          "headline": "2026：AI 重塑网络安全的一年",
+          "summary": "Ars Technica 与 TechCrunch 年终盘点认为，AI 同时成了攻击面与防御工具：岗位末日尚未到来，但初级程序员被挤压，2027 年可能堆满待修补的安全漏洞。",
+          "importance": 5,
+          "primary_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "items": [
+            "9c3ed1ee262fbb53",
+            "2eeb5ff152c6446c"
+          ],
+          "cover_path": "out/media/2026-12-29/opinion-04.jpg"
+        },
+        {
+          "headline": "上海发文：建词元工厂，攻关十万亿参数模型",
+          "summary": "《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》提出培育 RaaS 等新模式、建设面向智能体的 Token 工厂，并组织长程任务推理、低精度训练、超大规模 MoE 等核心技术攻关。",
+          "importance": 5,
+          "primary_url": "https://36kr.com/newsflashes/4132666763290119",
+          "items": [
+            "19bdf1bb3e21ccde",
+            "3c1f8135b2ee3239"
+          ]
+        },
+        {
+          "headline": "2026 年 AI 娱乐：神曲、短剧与可探索世界",
+          "summary": "Latent Space 回顾：AI 歌曲病毒式传播、AI 微短剧登顶收视榜，视频模型开始生成可实时探索的交互世界。",
+          "importance": 4,
+          "primary_url": "https://latent.space/p/ai-media-2026/",
+          "items": [
+            "1ed5a0d3d3d8b0f0"
+          ],
+          "cover_path": "out/media/2026-12-29/opinion-06.jpg"
+        },
+        {
+          "headline": "OpenAI 如何用智能体：一次删掉 3 万行代码",
+          "summary": "InfoQ 报道 OpenAI 内部智能体实践：智能体能大规模删除、重构代码，但在某个关键环节仍不敢完全放手。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq",
+          "items": [
+            "4852f90f85c73615"
+          ],
+          "cover_path": "out/media/2026-12-29/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "微软开源 agent-lightning：给智能体点灯训练",
+          "summary": "微软发布 Agent Lightning，一个用于训练与优化 AI 智能体的开源训练框架。",
+          "importance": 4,
+          "primary_url": "https://github.com/microsoft/agent-lightning",
+          "items": [
+            "c945620f2f7481f5"
+          ],
+          "cover_path": "out/media/2026-12-29/opensource-00.jpg"
+        },
+        {
+          "headline": "Agent-Reach：让 AI 智能体免费看到全网",
+          "summary": "一个 CLI 即可让智能体读取和搜索 Twitter、Reddit、YouTube、GitHub、B 站、小红书，号称零 API 费用。",
+          "importance": 4,
+          "primary_url": "https://github.com/Panniantong/Agent-Reach",
+          "items": [
+            "89b208cfd6dd9bc7"
+          ],
+          "cover_path": "out/media/2026-12-29/opensource-01.jpg"
+        },
+        {
+          "headline": "MinerU：把复杂文档转成 LLM 可用格式",
+          "summary": "opendatalab 的 MinerU 可将 PDF、Office 等复杂文档转为 Markdown/JSON，直接供 Agent 工作流使用。",
+          "importance": 4,
+          "primary_url": "https://github.com/opendatalab/MinerU",
+          "items": [
+            "946021f23b447fc1"
+          ],
+          "cover_path": "out/media/2026-12-29/opensource-02.jpg"
+        },
+        {
+          "headline": "谷歌 Gemini 团队开源 DemoLab 技能库",
+          "summary": "Gemini 团队放出用于构建与复现模型 demo 的 skills、prompts 和脚本合集。",
+          "importance": 4,
+          "primary_url": "https://github.com/google-gemini/demolab",
+          "items": [
+            "f95bb3058d192006"
+          ],
+          "cover_path": "out/media/2026-12-29/opensource-03.jpg"
+        },
+        {
+          "headline": "HeyPuter 宣布从零重写并开源全世界软件",
+          "summary": "项目 everything 的目标是从头重建并开源世界上的软件，登上 GitHub 趋势榜。",
+          "importance": 4,
+          "primary_url": "https://github.com/HeyPuter/everything",
+          "items": [
+            "d222c1027dd80c5a"
+          ],
+          "cover_path": "out/media/2026-12-29/opensource-04.jpg"
+        },
+        {
+          "headline": "Horizon：用 AI 自建专属新闻雷达",
+          "summary": "开源的个人 AI 新闻雷达，主打“少噪音、多信号”，可自托管。",
+          "importance": 4,
+          "primary_url": "https://github.com/Thysrael/Horizon",
+          "items": [
+            "8a7ba4a95d62f3b0"
+          ],
+          "cover_path": "out/media/2026-12-29/opensource-05.jpg"
+        },
+        {
+          "headline": "future-agi：LLM/Agent 评测观测一体化平台",
+          "summary": "Apache 2.0 开源、可自托管的端到端平台，覆盖 tracing、evals、模拟、数据集、网关与护栏。",
+          "importance": 3,
+          "primary_url": "https://github.com/future-agi/future-agi",
+          "items": [
+            "a1af5662ec1624df"
+          ],
+          "cover_path": "out/media/2026-12-29/opensource-06.jpg"
+        },
+        {
+          "headline": "NVIDIA Warp：GPU 加速仿真与机器人框架",
+          "summary": "NVIDIA 的 Python 框架，用于 GPU 加速的物理仿真、机器人与机器学习。",
+          "importance": 3,
+          "primary_url": "https://github.com/NVIDIA/warp",
+          "items": [
+            "202b9690483889d8"
+          ],
+          "cover_path": "out/media/2026-12-29/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
