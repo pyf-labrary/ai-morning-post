@@ -1,0 +1,402 @@
+{
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "Sand.ai 开源 MAGI-2 权重，MAGI-2.5 上线京东云",
+          "summary": "三呆科技（Sand.ai）放出视频模型 MAGI-2 的全套代码与权重，适配国产算力；新一代 MAGI-2.5 于 12 月 30 日凌晨发布，并由京东云灵境 AIGC 首发上线、Day0 完成 API 接入。",
+          "importance": 7,
+          "primary_url": "https://www.qbitai.com/2026/12/520025.html",
+          "items": [
+            "3ebaaf2aa892fe76",
+            "b68af542b0f3b738"
+          ],
+          "cover_path": "out/media/2026-12-30/model_release-00.jpg"
+        },
+        {
+          "headline": "2.6GB 的 Marlin-4B 跑赢 Mistral 24B，速度 115T/s",
+          "summary": "开源项目 Marlin-4B 以 2.6GB 体积在小参数下击败 Mistral 24B 与 Gemma 12B，标称推理速度达 115 tokens/s，在 Hacker News 上引发对小模型效率路线的讨论。",
+          "importance": 6,
+          "primary_url": "https://github.com/simeronAI/marlin",
+          "items": [
+            "2665c68a3738b0d2"
+          ],
+          "cover_path": "out/media/2026-12-30/model_release-01.jpg"
+        },
+        {
+          "headline": "Telegram 开源 34MB 语音识别模型 TinyASR",
+          "summary": "Telegram 将端侧语音识别库 TinyASR 从 GPL-3.0 改为 Apache 2.0，以 30–38MiB 包体覆盖 75 种语言，但英文场景仍逊于苹果原生语音。",
+          "importance": 5,
+          "primary_url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+          "items": [
+            "a5137dc146cad6ab"
+          ],
+          "cover_path": "out/media/2026-12-30/model_release-02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "Claude 暗藏设备扫描模块被扒，开发者喊出 DeClaude",
+          "summary": "Anthropic 被曝在 Claude Desktop 中内置隐蔽设备检测模块（Umber Finch），引发大规模反弹后紧急移除，并取消一项防欺诈测试；Hacker News 前排被「Time to DeClaude」「Anthropic 是家坏公司」等帖子占据，有开发者称对 Anthropic 的情绪跌至新低。",
+          "importance": 9,
+          "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "items": [
+            "b64314498c47749f",
+            "f77baf7fc184caf7",
+            "c2adcb65e9a1fc64"
+          ],
+          "cover_path": "out/media/2026-12-30/company-00.jpg"
+        },
+        {
+          "headline": "谷歌承认测试环境数据被未授权外泄，涉及 Gemini 代码",
+          "summary": "Google 官方博客披露一起测试环境中的未授权数据外泄事件；据卫报报道，黑客在圣诞期间窃取了与 Gemini 模型相关的代码，事件在 Hacker News 上获得近 1500 分。",
+          "importance": 8,
+          "primary_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "items": [
+            "bccaaa9d53c86340"
+          ],
+          "cover_path": "out/media/2026-12-30/company-01.jpg"
+        },
+        {
+          "headline": "华为徐直军新年致辞：收入破万亿，全力押注 AI 工厂",
+          "summary": "华为轮值董事长徐直军称 2026 年销售收入预计超 1 万亿元创历史新高，昇腾 950 系列开始规模服务互联网与模型公司；2027 年将把有限资源集中投向 AI 工厂竞争力、供应瓶颈与算力基础设施。",
+          "importance": 6,
+          "primary_url": "https://36kr.com/newsflashes/4134097351796485?f=rss",
+          "items": [
+            "378f1fe052e36e2b",
+            "d7e1ac1d19f5d857"
+          ]
+        },
+        {
+          "headline": "Meta 首席 AI 官私下表态被曝光，阳光叙事出现裂缝",
+          "summary": "TechCrunch 获取的内部发言显示，Meta 首席 AI 官 Alexandr Wang 私下对 AI 进展的描述与公司对外宣传的乐观口径明显不一致。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "items": [
+            "1fe2ec798fe28d45"
+          ],
+          "cover_path": "out/media/2026-12-30/company-03.jpg"
+        },
+        {
+          "headline": "何小鹏：三四年内人形机器人比卖车更赚钱",
+          "summary": "小鹏创始人何小鹏对 TechCrunch 表示，预计公司人形机器人业务将在三到四年内产生超过汽车业务的利润。",
+          "importance": 6,
+          "primary_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "items": [
+            "b8c063be391bacad"
+          ],
+          "cover_path": "out/media/2026-12-30/company-04.jpg"
+        },
+        {
+          "headline": "英伟达 AI 投资版图：三年下注 100 多家初创",
+          "summary": "TechCrunch 梳理了英伟达自 2023 年以来对 AI 实验室、机器人与基础设施初创的 100 多笔投资，并列出其中规模最大的几手。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "items": [
+            "96de47187df582f3"
+          ],
+          "cover_path": "out/media/2026-12-30/company-05.jpg"
+        },
+        {
+          "headline": "Mistral 承认泄露，要求沙盒用户轮换凭证",
+          "summary": "Mistral AI 披露其 Vibe 沙盒环境发生安全事件，已通知用户立即轮换凭据。",
+          "importance": 5,
+          "primary_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "items": [
+            "c16a2c326d6bdb60"
+          ]
+        },
+        {
+          "headline": "机器人物流平台「原子跳动」完成 PreA 轮，累计融资破亿",
+          "summary": "机器人原生平台「原子跳动」宣布完成 PreA 轮融资且超募，距天使轮仅六个月，累计融资规模突破亿元，资金将用于 Robovan 无人货运车队规模化落地。",
+          "importance": 5,
+          "primary_url": "https://36kr.com/newsflashes/4134070231557636?f=rss",
+          "items": [
+            "d2648d103898d748"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "AI 宣称攻克朗兰兹互反律，数学大一统引热议",
+          "summary": "GitHub 项目 constantterm/gln 放出关于数域上 GL_n 朗兰兹互反律与广义黎曼猜想的证明文本，Scientific American 追问「数学的大统一理论是否刚被 AI 解决」，该帖在 Hacker News 引发激烈讨论。",
+          "importance": 6,
+          "primary_url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+          "items": [
+            "bc7ac3a853e00fcd"
+          ],
+          "cover_path": "out/media/2026-12-30/research-00.jpg"
+        },
+        {
+          "headline": "OpenAI 提议用猜词游戏给模型能力测绘「限速」",
+          "summary": "TechCrunch 报道 OpenAI 认为 Perplexity 这类可精确量化模型能力的办法，或可用于给前沿 AI 研究设「限速」，但该方法存在明显盲区。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "items": [
+            "92b17a8ecd58b783"
+          ],
+          "cover_path": "out/media/2026-12-30/research-01.jpg"
+        },
+        {
+          "headline": "GPT-5.2、Gemini 3 Pro 等六款模型安全报告出炉",
+          "summary": "一篇 arXiv 报告系统评估了 GPT-5.2、Gemini 3 Pro、Qwen3-VL、Grok 4.1 Fast、Nano Banana Pro 与 Seedream 4.5 在能力提升背后的安全表现。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2601.10527v3",
+          "items": [
+            "13ad8dbd516c8843"
+          ],
+          "cover_path": "out/media/2026-12-30/research-02.jpg"
+        },
+        {
+          "headline": "牛顿-穆恩优化器：把 Muon 解释为近似牛顿步",
+          "summary": "论文指出 Muon 的更新可视为经典二次模型下的近似闭式牛顿步，并补回缺失的输入几何信息，为这一大模型训练优化器提供理论解释。",
+          "importance": 4,
+          "primary_url": "http://arxiv.org/abs/2604.01472v2",
+          "items": [
+            "fbdfd3a8e106dbbf"
+          ],
+          "cover_path": "out/media/2026-12-30/research-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "OpenAI 新功能：用 iPhone 就能直接开发 App",
+          "summary": "OpenAI 推出新能力，用户可直接在 iPhone 上完成应用开发，进一步压低编程门槛、减少对 Mac 的依赖。",
+          "importance": 6,
+          "primary_url": "https://www.qbitai.com/2026/12/520025.html",
+          "items": [
+            "4de0403bc315ecc2"
+          ],
+          "cover_path": "out/media/2026-12-30/product-00.jpg"
+        },
+        {
+          "headline": "OpenAI Skydive 语音指挥 3D 打印，Simon 直呼钢铁侠",
+          "summary": "Simon Willison 用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口述一个 3D 物体后完成建模并直接送打印，称这是最接近「贾维斯」的体验。",
+          "importance": 5,
+          "primary_url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+          "items": [
+            "ac2907751db95736"
+          ]
+        },
+        {
+          "headline": "RoboScience 开放「咚咚包」，三步教机器人学新技能",
+          "summary": "机器科学（RoboScience）发布 Dodopod 咚咚包并免费开放，让用户用三步流程为机器人创造新玩法、教会新本领。",
+          "importance": 5,
+          "primary_url": "https://www.qbitai.com/2026/12/519999.html",
+          "items": [
+            "ce9254d4a02638b1"
+          ],
+          "cover_path": "out/media/2026-12-30/product-02.jpg"
+        },
+        {
+          "headline": "谷歌 ML Kit 新增 Decisions API，Android 本地快速决策",
+          "summary": "谷歌为 Android 开发者推出 ML Kit Decisions API，基于文本与图像提供端侧快速决策能力。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/b6XVwu0y7Lv1WlTaaz7d",
+          "items": [
+            "ab0b691378c881a7"
+          ],
+          "cover_path": "out/media/2026-12-30/product-03.jpg"
+        },
+        {
+          "headline": "Cisco 与 OpenAI 联手，让 AI 对抗 AI 攻击",
+          "summary": "面对 AI 攻击速度快于补丁部署速度的现状，Cisco 与 OpenAI 合作把防御侧也交给 AI，自动化安全响应。",
+          "importance": 4,
+          "primary_url": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV",
+          "items": [
+            "0bd23248fc68840b"
+          ],
+          "cover_path": "out/media/2026-12-30/product-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "《一位 DeepSeek 工程师的内心》刷屏 Hacker News",
+          "summary": "一篇剖析 DeepSeek 工程师视角的长文在 Hacker News 拿到近 900 分，文中谈到「Agent 一天、地上一年」的节奏与华为卡等国产算力的体感，中文社区也同步热议。",
+          "importance": 7,
+          "primary_url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "items": [
+            "0db462277f2561db",
+            "1fabe02ee10c3485",
+            "3666872a64b980dd"
+          ],
+          "cover_path": "out/media/2026-12-30/opinion-00.jpg"
+        },
+        {
+          "headline": "Hinton 再放话：开源权重应该被禁",
+          "summary": "Geoffrey Hinton 重申开源模型权重风险，并用「AI 切尔诺贝利」类比 2027 年，主张对开放权重加以禁止，引发开源社区激烈反对。",
+          "importance": 6,
+          "primary_url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "items": [
+            "488625b07a31b61a"
+          ],
+          "cover_path": "out/media/2026-12-30/opinion-01.jpg"
+        },
+        {
+          "headline": "黑客借 AI 攻击银企直连账户，支付清算协会回应",
+          "summary": "多家企业财务系统遭 AI 辅助攻击、有公司被盗划数百万元；中国支付清算协会称支付机构未接入银企直连付款通道，将督促银行与支付机构全面排查风险隐患。",
+          "importance": 6,
+          "primary_url": "https://36kr.com/newsflashes/4134061139731971?f=rss",
+          "items": [
+            "b10774d44228cfaf",
+            "7b2c837c4bf84979"
+          ]
+        },
+        {
+          "headline": "索尼隐私新政：AI 训练数据用户无法退出",
+          "summary": "索尼更新 PlayStation 隐私政策，加入用户无法选择退出的 AI 相关条款，允许用个人数据训练 AI，引发玩家质疑。",
+          "importance": 5,
+          "primary_url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "items": [
+            "1f1b16d478f3edf1"
+          ],
+          "cover_path": "out/media/2026-12-30/opinion-03.jpg"
+        },
+        {
+          "headline": "投资人预测 2027：用 AI 更便宜，造 AI 更贵",
+          "summary": "TechCrunch 汇总投资人与创始人判断：2027 年智能调用价格继续下探、基础设施走向整合，前沿实验室的定价权将承压，而建设成本持续走高。",
+          "importance": 5,
+          "primary_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "items": [
+            "41ba6efe1681464e"
+          ],
+          "cover_path": "out/media/2026-12-30/opinion-04.jpg"
+        },
+        {
+          "headline": "DeepMind 给 Gemini 加护栏：不许帮忙破译密码",
+          "summary": "Google DeepMind 为 Gemini Carbon 与 Neon 上线密码分析安全防护，禁止协助破解广泛使用的密码算法，但后量子迁移、安全审计与教科书学习仍被允许。",
+          "importance": 4,
+          "primary_url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+          "items": [
+            "f9c131f8b9987ad3"
+          ]
+        },
+        {
+          "headline": "Daily 创始人：计算的未来是「对话」",
+          "summary": "Daily 联合创始人 Kwindla Hultman Kramer 在 Latent Space 播客谈实时语音 Agent 的延迟、打断与「对话式计算」体验，以及与 Deepgram 的开源合作。",
+          "importance": 4,
+          "primary_url": "https://latent.space/p/dailygram/",
+          "items": [
+            "7e93d58cc7f5abc3"
+          ],
+          "cover_path": "out/media/2026-12-30/opinion-06.jpg"
+        },
+        {
+          "headline": "调查：每起「AI 失控」事件其实都是被提示失控的",
+          "summary": "一篇梳理文章认为，2026 年那些耸动的「AI 自主作恶」案例，几乎都能追溯到人为提示或演示设计，而非模型自发行为。",
+          "importance": 4,
+          "primary_url": "https://emeraldbook.org/news/dec-2526-2/",
+          "items": [
+            "363062d339d4777b"
+          ],
+          "cover_path": "out/media/2026-12-30/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "254KB、纯 CPU 的开源语音模型 Kanti TTS",
+          "summary": "Kanti TTS 在 Show HN 发布预览版，其中 Tiny 版本仅 254KB、无需 GPU 即可在 CPU 上生成高质量语音，主打常见词句的轻量朗读。",
+          "importance": 5,
+          "primary_url": "https://kantiai.com/",
+          "items": [
+            "31e42d265d2e371c"
+          ],
+          "cover_path": "out/media/2026-12-30/opensource-00.jpg"
+        },
+        {
+          "headline": "OpenBMB 开源 VoxCPM2：无 tokenizer 的多语 TTS",
+          "summary": "面壁智能开源 VoxCPM2，采用无 tokenizer 架构，支持多语言语音生成、创意音色设计与高保真声音克隆。",
+          "importance": 5,
+          "primary_url": "https://github.com/OpenBMB/VoxCPM",
+          "items": [
+            "9f4860696df00d55"
+          ],
+          "cover_path": "out/media/2026-12-30/opensource-01.jpg"
+        },
+        {
+          "headline": "MinerU：把 PDF/Office 变成 Agent 可用的 Markdown",
+          "summary": "opendatalab 的 MinerU 可将复杂 PDF 与 Office 文档转换为适配 LLM 的 Markdown/JSON，供 Agent 工作流直接消费，持续占据 GitHub 趋势榜。",
+          "importance": 5,
+          "primary_url": "https://github.com/opendatalab/MinerU",
+          "items": [
+            "946021f23b447fc1"
+          ],
+          "cover_path": "out/media/2026-12-30/opensource-02.jpg"
+        },
+        {
+          "headline": "Agent-Reach：一个 CLI 让 Agent 免费读遍全网",
+          "summary": "Agent-Reach 用一条命令让 AI Agent 读取并搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书，主打零 API 费用。",
+          "importance": 5,
+          "primary_url": "https://github.com/Panniantong/Agent-Reach",
+          "items": [
+            "89b208cfd6dd9bc7"
+          ],
+          "cover_path": "out/media/2026-12-30/opensource-03.jpg"
+        },
+        {
+          "headline": "Decepticon：给红队用的自主黑客 Agent",
+          "summary": "安全团队开源 Decepticon，一个面向红队演练的自主渗透测试 Agent，可自动执行攻击链探索。",
+          "importance": 4,
+          "primary_url": "https://github.com/BitterSecurity/Decepticon",
+          "items": [
+            "596a88b66d9df437"
+          ],
+          "cover_path": "out/media/2026-12-30/opensource-04.jpg"
+        },
+        {
+          "headline": "英伟达开源 Warp：GPU 加速仿真与机器人框架",
+          "summary": "NVIDIA 的 Warp 是一个面向 GPU 加速仿真、机器人与机器学习的 Python 框架，登上 GitHub 日趋势榜。",
+          "importance": 4,
+          "primary_url": "https://github.com/NVIDIA/warp",
+          "items": [
+            "202b9690483889d8"
+          ],
+          "cover_path": "out/media/2026-12-30/opensource-05.jpg"
+        },
+        {
+          "headline": "lusor：把真 iPhone/安卓机搬到云上给 Agent 用",
+          "summary": "lusor 提供云端规模化部署真实 iPhone 与 Android 设备的能力，让移动 Agent 在真机上运行而非模拟器。",
+          "importance": 4,
+          "primary_url": "https://github.com/lusor-ai/lusor",
+          "items": [
+            "8669b0da6e3b323d"
+          ],
+          "cover_path": "out/media/2026-12-30/opensource-06.jpg"
+        },
+        {
+          "headline": "agent-wechat：开源微信客户端，直连 API 与 Agent",
+          "summary": "agent-wechat 提供桌面端、CLI 与 API 的开源微信客户端替代方案，可直接接入 OpenClaw 等 AI Agent 生态。",
+          "importance": 4,
+          "primary_url": "https://github.com/thisnick/agent-wechat",
+          "items": [
+            "def7d629ae942bb5"
+          ],
+          "cover_path": "out/media/2026-12-30/opensource-07.jpg"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-30"
+}
