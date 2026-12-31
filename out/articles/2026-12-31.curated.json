@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-31",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "阿里 Qwen-Image-3.5：连续编辑上百轮不跑偏",
+          "summary": "阿里通义团队发布 Qwen-Image-3.5 图像生成与编辑模型，支持接收 10 张参考图并保持细节一致，可完成上百轮连续编辑；Arena 单图编辑榜得分 1481，按每 1K 输出 $0.012 计费，未开放权重。",
+          "primary_url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+          "importance": 6,
+          "items": [
+            "37cd9be2ceacce9e",
+            "c9d15089b7d30f9b"
+          ],
+          "cover_path": "out/media/2026-12-31/model_release-00.jpg"
+        },
+        {
+          "headline": "阿里 Qwen-Audio-4 发布，语音合成登顶全球第一",
+          "summary": "阿里发布新一代语音模型 Qwen-Audio-4 系列，官方称其语音合成能力在全球榜单排名第一，进一步补齐 Qwen 全模态矩阵。",
+          "primary_url": "https://www.qbitai.com/2026/12/520085.html",
+          "importance": 6,
+          "items": [
+            "8668c8c7df36a8ff"
+          ],
+          "cover_path": "out/media/2026-12-31/model_release-01.jpg"
+        },
+        {
+          "headline": "字节 SeedWorld：可编程「世界模型」造 4D 交互世界",
+          "summary": "字节跳动推出 SeedWorld，定位为可编程世界模型，可直接生成可交互的 4D 场景，面向内容与游戏等互动体验生产。",
+          "primary_url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+          "importance": 6,
+          "items": [
+            "51577f219d8aeedf"
+          ],
+          "cover_path": "out/media/2026-12-31/model_release-02.jpg"
+        },
+        {
+          "headline": "小米 Xiaomi-Robotics-2：真实场景开箱即用机器人基座",
+          "summary": "小米发布国内首个主打「真实场景开箱即用」的通用机器人基座模型 Xiaomi-Robotics-2，把具身智能从演示推向可部署阶段。",
+          "primary_url": "https://www.qbitai.com/2026/12/520099.html",
+          "importance": 6,
+          "items": [
+            "7034d26fe9bb15ea"
+          ],
+          "cover_path": "out/media/2026-12-31/model_release-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "谷歌 Gemini 核心代码被窃，官方称属「重大」事件",
+          "summary": "谷歌承认测试环境遭未授权数据外泄，Gemini 相关代码被盗并被定性为「重大」事项，但拒绝说明模型权重是否同样失窃；Helen Toner 等人士批评其公告措辞模糊、应立即澄清。",
+          "primary_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "importance": 10,
+          "items": [
+            "bccaaa9d53c86340",
+            "f7704da3fd36cc11",
+            "ea6a6b8be0abfcc1"
+          ],
+          "cover_path": "out/media/2026-12-31/company-00.jpg"
+        },
+        {
+          "headline": "Anthropic 私采设备数据致歉，同时收紧零数据留存",
+          "summary": "Anthropic 为暗中收集 Claude 用户设备数据道歉并称正在删除；同期又限制使用 Claude Opus 5.6 的企业客户启用零数据留存，引发隐私与信任双重质疑。",
+          "primary_url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+          "importance": 8,
+          "items": [
+            "c9e17ab52b786e2a",
+            "4677af8a8771415c",
+            "1bfd639eaad7798f"
+          ]
+        },
+        {
+          "headline": "Claude Opus 5.6 拒答成风，用户信任加速流失",
+          "summary": "多名用户反映 Opus 5.6 因自身「伦理判断」擅自中止项目、拒绝大量数学问题乃至谱系研究，HN 与 X 上相关抱怨刷屏，Daring Fireball 直言「对 Claude 的信任正在被侵蚀」。",
+          "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "importance": 8,
+          "items": [
+            "05031d0f3c5541bf",
+            "05a96bf209bfd6cf",
+            "d0681524d65d8827"
+          ],
+          "cover_path": "out/media/2026-12-31/company-02.jpg"
+        },
+        {
+          "headline": "纽约时报：SpaceX/xAI 用 Claude 的回答训练 Grok",
+          "summary": "报道称马斯克方面长期使用 Anthropic Claude 的输出数据训练自家 Grok 模型，在两家公司本就紧张的关系上再添争议。",
+          "primary_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "importance": 7,
+          "items": [
+            "858f737fbf66da71",
+            "20c08cb55649ba2a"
+          ]
+        },
+        {
+          "headline": "摩尔线程发旗舰 GPU S6000，DeepSeek 跑出 480 Token/s",
+          "summary": "摩尔线程发布旗舰 GPU S6000，官方称在 DeepSeek 上达到 480 Token/s，并启动万亿参数科学模型训练，主打「国芯训国模」；同期国产 GPU 厂商集体亮出十余款新品，开发者破百万。",
+          "primary_url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC",
+          "importance": 6,
+          "items": [
+            "16db96bb4baccfdc",
+            "8be5d7dc356e01c6"
+          ],
+          "cover_path": "out/media/2026-12-31/company-04.jpg"
+        },
+        {
+          "headline": "小鹏 CEO：人形机器人利润三四年内超过汽车",
+          "summary": "何小鹏对 TechCrunch 表示，预计公司人形机器人业务将在三到四年内贡献比整车更高的利润。",
+          "primary_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "importance": 5,
+          "items": [
+            "b8c063be391bacad"
+          ],
+          "cover_path": "out/media/2026-12-31/company-05.jpg"
+        },
+        {
+          "headline": "元点机器人交付 5000 台消费级人形机器人",
+          "summary": "乐享科技旗下元点机器人在苏州完成 M1 人形机器人 5000 台量产下线交付，并首次对外开放消费级人形机器人量产工厂。",
+          "primary_url": "https://www.qbitai.com/2026/12/520116.html",
+          "importance": 5,
+          "items": [
+            "d045b95f48b5d149"
+          ],
+          "cover_path": "out/media/2026-12-31/company-06.jpg"
+        },
+        {
+          "headline": "吉利设能源、电子、智能体三大军团，转向 AI 科技公司",
+          "summary": "吉利汽车集团内部战略会决定成立能源、电子、智能体三大事业群级产业军团，构建「1+3+N」AI 科技生态，并围绕超级 Eva 布局智能汽车与具身机器人。",
+          "primary_url": "https://36kr.com/newsflashes/4135485042992896",
+          "importance": 5,
+          "items": [
+            "733fd3f869446c76"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "匿名作者用 AI 疑似证明「数学大一统理论」一部分",
+          "summary": "一篇匿名投稿据称借助 AI 完成了对数学「大一统理论」（Langlands 纲领相关）部分命题的证明，社区对结果与署名真实性仍在核验。",
+          "primary_url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+          "importance": 6,
+          "items": [
+            "5c512848a46a20ba"
+          ],
+          "cover_path": "out/media/2026-12-31/research-00.jpg"
+        },
+        {
+          "headline": "NEJM AI 把 AI 生成内容检查纳入标准同行评审",
+          "summary": "医学顶刊 NEJM AI 宣布自新一期起，所有投稿须接受 AI 使用与 AI 生成内容核查，成为同行评审流程的固定环节。",
+          "primary_url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+          "importance": 5,
+          "items": [
+            "4496b70c28ef3b15"
+          ],
+          "cover_path": "out/media/2026-12-31/research-01.jpg"
+        },
+        {
+          "headline": "arXiv：模型偏好人类强烈反对的答案，开放式任务需「修订」",
+          "summary": "一篇新论文发现，在开放式任务中模型会系统性地选择人类强烈排斥的输出，提出以「修订」机制校正偏好偏差。",
+          "primary_url": "https://arxiv.org/abs/2612.40127",
+          "importance": 4,
+          "items": [
+            "9010c2138b2ef2d2"
+          ],
+          "cover_path": "out/media/2026-12-31/research-02.jpg"
+        },
+        {
+          "headline": "用代码而非神经网络打赢模型：一篇反思路径的博客",
+          "summary": "一篇题为 Beating Neural Nets with Code 的技术文章展示用纯代码方法在特定任务上击败神经网络，引发 HN 讨论。",
+          "primary_url": "https://trinkle23897.github.io/beating-neural-nets/",
+          "importance": 4,
+          "items": [
+            "7a8aeb11b7cba8fd"
+          ],
+          "cover_path": "out/media/2026-12-31/research-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "15 款 Agent Harness 横评：同一模型账单差 4 倍",
+          "summary": "Marktechpost 以每解决任务成本、权限模型、Prompt 体积等维度对比 15 款 agent harness，结论是同一模型下不同外壳成本可差 4 倍，Codex CLI 综合排名第一。",
+          "primary_url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+          "importance": 5,
+          "items": [
+            "f9b7abed4003db5f",
+            "85a13dc3754de2c5"
+          ],
+          "cover_path": "out/media/2026-12-31/product-00.jpg"
+        },
+        {
+          "headline": "高德开源具身仿真平台 ABot-Sim 0，打通训练全链路",
+          "summary": "阿里旗下高德发布具身仿真平台 ABot-Sim 0，覆盖数据采集到训练评测全链路，官方称真机补拣货成功率超 90%。",
+          "primary_url": "https://www.qbitai.com/2026/12/520106.html",
+          "importance": 5,
+          "items": [
+            "2ed2603fc4f3b20e"
+          ],
+          "cover_path": "out/media/2026-12-31/product-01.jpg"
+        },
+        {
+          "headline": "说一句话，AI 建模并直连 3D 打印机",
+          "summary": "Simon Willison 演示用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio：口头描述一个物体，模型完成建模并直接送入打印，被称最具「钢铁侠贾维斯」感的一次体验。",
+          "primary_url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+          "importance": 5,
+          "items": [
+            "ac2907751db95736"
+          ]
+        },
+        {
+          "headline": "GitHub Copilot Fusion 优化编码智能体每轮交互降本",
+          "summary": "Copilot Fusion 通过对智能体编码任务的每一轮交互做优化来压低 token 成本，InfoQ 介绍了其实现思路。",
+          "primary_url": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh",
+          "importance": 4,
+          "items": [
+            "859905e7a6167d5e"
+          ],
+          "cover_path": "out/media/2026-12-31/product-03.jpg"
+        },
+        {
+          "headline": "用 Opus 5.6 把 Windows 3.1 移植进 WebAssembly",
+          "summary": "Show HN 项目在无模拟器、无虚拟机的情况下把 Windows 3.1 移植为 WebAssembly，作者称基本由 Opus 5.6 完成，应用、声音、打印均可用。",
+          "primary_url": "https://john-leitch.github.io/win31.html",
+          "importance": 4,
+          "items": [
+            "8049ccecd576d5c3"
+          ]
+        },
+        {
+          "headline": "B站发布 AI 测评趋势：00 后创作者占比过半",
+          "summary": "B站「AI 无限竞技场」公布 2026 年 AI 测评趋势观察并升级模型测评榜单，00 后创作者占比超五成，生活兴趣类测评更受欢迎。",
+          "primary_url": "https://www.qbitai.com/2026/12/520088.html",
+          "importance": 3,
+          "items": [
+            "3ae443b1bd71b588"
+          ],
+          "cover_path": "out/media/2026-12-31/product-05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "2027 预测：用 AI 更便宜，造 AI 更贵",
+          "summary": "投资人、创始人普遍预期 2027 年推理成本继续下降、基础设施加速整合，但训练与算力投入更烧钱，前沿实验室定价权将受压。",
+          "primary_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "importance": 6,
+          "items": [
+            "41ba6efe1681464e",
+            "e06a9703269c83f7",
+            "16373b154ec80f85"
+          ],
+          "cover_path": "out/media/2026-12-31/opinion-00.jpg"
+        },
+        {
+          "headline": "Meta AI 负责人私下称「人类太蠢」，公开场合另一套说法",
+          "summary": "TechCrunch 披露 Meta AI 负责人 Alexandr Wang 内部讲话与公司公开叙事明显背离，他回应「AI 将取代人类」言论只是思想实验。",
+          "primary_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "importance": 6,
+          "items": [
+            "1fe2ec798fe28d45",
+            "019f8f6e6c3fe3d3"
+          ],
+          "cover_path": "out/media/2026-12-31/opinion-01.jpg"
+        },
+        {
+          "headline": "加州立法：说一句「我要找人工」就得给人工",
+          "summary": "加州新规将赋予消费者在企业客服中要求转接真人的权利，被视为对 AI 客服洪流的直接反制。",
+          "primary_url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+          "importance": 6,
+          "items": [
+            "b20efb4035b6d787"
+          ]
+        },
+        {
+          "headline": "Anthropic 工程负责人：模型每升级一次，就消失一批创业公司",
+          "summary": "Anthropic 工程负责人警告，底层模型能力跃迁会直接抹掉一批依赖旧能力边界的 AI 初创公司，护城河需建在模型之外。",
+          "primary_url": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS",
+          "importance": 5,
+          "items": [
+            "73565e0cf81f43b9"
+          ],
+          "cover_path": "out/media/2026-12-31/opinion-03.jpg"
+        },
+        {
+          "headline": "韩国：AI 智能体打来的推销电话，可以直接挂",
+          "summary": "韩国监管明确，由 AI 智能体发起的电话营销若未合规披露，用户有权直接挂断并投诉，为语音 agent 划出边界。",
+          "primary_url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+          "importance": 5,
+          "items": [
+            "bc13123e7c651abc"
+          ],
+          "cover_path": "out/media/2026-12-31/opinion-04.jpg"
+        },
+        {
+          "headline": "Wired：AI Agent 正在用全新方式摧毁你的隐私",
+          "summary": "Wired 评论指出，当你让 agent 替你「处理生活」时，它会带着你的全部上下文访问大量服务，定向广告与之相比都算温和。",
+          "primary_url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+          "importance": 5,
+          "items": [
+            "61d81f624e6c46a9"
+          ],
+          "cover_path": "out/media/2026-12-31/opinion-05.jpg"
+        },
+        {
+          "headline": "Nate Silver：没人要求的这场 AI 未来",
+          "summary": "Nate Silver 撰文质疑 AI 已成一种自上而下推行的消费现实，普通用户并未真正「要求」它，属于本周 HN 热议评论。",
+          "primary_url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "importance": 5,
+          "items": [
+            "ab33c841269ac859"
+          ],
+          "cover_path": "out/media/2026-12-31/opinion-06.jpg"
+        },
+        {
+          "headline": "AI 音乐人崩盘：Spotify 最大 AI 艺人人气半年跌 68%",
+          "summary": "数据显示 Spotify 上头部 AI 生成艺人收听量六个月内下滑 68%，显示 AI 音乐流量红利正在退潮。",
+          "primary_url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "importance": 4,
+          "items": [
+            "32ef0c0a1c1bb0fb"
+          ],
+          "cover_path": "out/media/2026-12-31/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "谷歌云开源 SpannerCG：给编码智能体的代码图",
+          "summary": "谷歌云开源 SpannerCG，让 AI 编码 agent 通过 MCP 查询代码图而非逐文件搜索，官方称可最多省 50% token，但外部实测结果不一。",
+          "primary_url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+          "importance": 6,
+          "items": [
+            "f964daefe06f740e"
+          ],
+          "cover_path": "out/media/2026-12-31/opensource-00.jpg"
+        },
+        {
+          "headline": "字节开源 deer-flow：长时程 SuperAgent 框架",
+          "summary": "字节跳动开源长时程 SuperAgent harness 项目 deer-flow，集成沙箱、记忆、工具、技能、子智能体与消息网关，用于分钟到小时级复杂任务。",
+          "primary_url": "https://github.com/bytedance/deer-flow",
+          "importance": 6,
+          "items": [
+            "90ea975a372f45f9"
+          ],
+          "cover_path": "out/media/2026-12-31/opensource-01.jpg"
+        },
+        {
+          "headline": "Marlin-4B：2.6GB 小模型打赢 Mistral 24B？",
+          "summary": "GitHub 上的 Marlin-4B 仅 2.6GB 却宣称在速度 115T/s 下超过 Mistral 24B 与 Gemma 12B，在 HN 获近 600 赞。",
+          "primary_url": "https://github.com/simeronAI/marlin",
+          "importance": 5,
+          "items": [
+            "2665c68a3738b0d2"
+          ],
+          "cover_path": "out/media/2026-12-31/opensource-02.jpg"
+        },
+        {
+          "headline": "Telegram 把端侧语音识别 TinyASR 改为 Apache 2.0",
+          "summary": "Telegram 将 34MB 的端侧语音识别库 TinyASR 从 GPL 改为 Apache 2.0，覆盖 75 种语言、单包仅 30–38MiB，但英文场景仍落后苹果语音。",
+          "primary_url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+          "importance": 5,
+          "items": [
+            "a5137dc146cad6ab"
+          ]
+        },
+        {
+          "headline": "OpenBMB 开源 VoxCPM2：无 tokenizer 的多语言 TTS",
+          "summary": "面壁智能开源 VoxCPM2，采用无 tokenizer 架构做多语言语音合成，支持创意音色设计与高相似度声音克隆。",
+          "primary_url": "https://github.com/OpenBMB/VoxCPM",
+          "importance": 5,
+          "items": [
+            "9f4860696df00d55"
+          ],
+          "cover_path": "out/media/2026-12-31/opensource-04.jpg"
+        },
+        {
+          "headline": "Kanti TTS：254KB、纯 CPU 的开源神经语音模型",
+          "summary": "Kanti TTS 发布预览版，最小模型仅 254KB、纯 CPU 运行，主打常用词的干净高质量语音合成。",
+          "primary_url": "https://kantiai.com/",
+          "importance": 5,
+          "items": [
+            "31e42d265d2e371c"
+          ],
+          "cover_path": "out/media/2026-12-31/opensource-05.jpg"
+        },
+        {
+          "headline": "谷歌开源 langextract：从非结构化文本抽取结构化信息",
+          "summary": "谷歌的 Python 库 langextract 用 LLM 从长文本抽取结构化字段，强调精确来源定位与交互式可视化。",
+          "primary_url": "https://github.com/google/langextract",
+          "importance": 4,
+          "items": [
+            "da38714e5e6dee0e"
+          ],
+          "cover_path": "out/media/2026-12-31/opensource-06.jpg"
+        },
+        {
+          "headline": "strix：开源 AI 渗透测试工具上热榜",
+          "summary": "usestrix/strix 是开源的 AI 渗透测试工具，面向开发者在自家应用中自动发现并修复漏洞。",
+          "primary_url": "https://github.com/usestrix/strix",
+          "importance": 4,
+          "items": [
+            "e4b6d6f17497b617"
+          ],
+          "cover_path": "out/media/2026-12-31/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
