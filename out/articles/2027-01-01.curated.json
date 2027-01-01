@@ -1,0 +1,476 @@
+{
+  "date": "2027-01-01",
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "Grok 5 登顶 FrontierRSI，SpaceXSI 重回前沿",
+          "summary": "SpaceX Super Intelligence 在 2026 年最后一天放出 Grok 5，FrontierRSI 总分第 3、知识工作与 AI 研究两项第 1。评测方同时追问：如果剔除 Claude 拒答的 4 项任务，Grok 5 是否还能领先。",
+          "importance": 9,
+          "section": "model_release",
+          "primary_url": "https://latent.space/p/ainews-grok-5/",
+          "items": [
+            "68236d7c5f6d95fe",
+            "25de821af682579d",
+            "3a56704cac029377"
+          ],
+          "cover_path": "out/media/2027-01-01/model_release-00.jpg"
+        },
+        {
+          "headline": "Qwen 图像 3.5 与音频 4 发布，但不再开源",
+          "summary": "阿里通义发布 Qwen-Image-3.5 与 Qwen-Audio-4 系列，后者含全双工实时对话、153 语种 ASR 与 138 语种 TTS，并在多榜位列前三。但这一代转为托管 API 收费，权重不再开放。",
+          "importance": 8,
+          "section": "model_release",
+          "primary_url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+          "items": [
+            "21f1efa0f696e1bf",
+            "3f588f33a439cc94",
+            "3a56704cac029377"
+          ],
+          "cover_path": "out/media/2027-01-01/model_release-01.jpg"
+        },
+        {
+          "headline": "River-1-Base：2.66 万亿参数开源权重模型",
+          "summary": "River 在年终发布 2.66T 参数的开源权重模型 River-1-Base，与 Grok 5 同日抢跑。该模型在 HN 获得约 600 赞，被视为开源阵营年底最大一枪。",
+          "importance": 7,
+          "section": "model_release",
+          "primary_url": "https://river.ai/river-1-base",
+          "items": [
+            "dcca8b2d8a8833fb",
+            "25de821af682579d"
+          ],
+          "cover_path": "out/media/2027-01-01/model_release-02.jpg"
+        },
+        {
+          "headline": "字节 SeedWorld：可编程 4D 交互世界模型",
+          "summary": "字节发布 SeedWorld，定位为“可编程世界模型”，可生成可交互的 4D 世界与场景，面向内容与游戏创作。",
+          "importance": 6,
+          "section": "model_release",
+          "primary_url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+          "items": [
+            "51577f219d8aeedf"
+          ],
+          "cover_path": "out/media/2027-01-01/model_release-03.jpg"
+        },
+        {
+          "headline": "Sand.ai MAGI-2 支持本地部署做视频创作",
+          "summary": "威云创达在 Day 0 支持 Sand.ai 新一代视频模型 MAGI-2 的本地部署，主打把前沿视频生成落到生产环境。",
+          "importance": 3,
+          "section": "model_release",
+          "primary_url": "https://www.qbitai.com/2026/12/520260.html",
+          "items": [
+            "d3e77500295d7fd0"
+          ],
+          "cover_path": "out/media/2027-01-01/model_release-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "Anthropic 遭黑客攻击，Amodei 承诺安全为最高优先",
+          "summary": "Anthropic 岁末披露正在抵御黑客入侵，CEO Dario Amodei 发表年终宣言，承诺把安全列为“最高优先事项”。中文社区对这份宣言的评价两极，开发者抱怨声未平。",
+          "importance": 7,
+          "section": "company",
+          "primary_url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+          "items": [
+            "9ca64af4986071ec",
+            "046a5dd952e91725"
+          ],
+          "cover_path": "out/media/2027-01-01/company-00.jpg"
+        },
+        {
+          "headline": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入",
+          "summary": "两款 Gemini 4 模型代码遭窃，FBI 已就事件展开调查，成为年末最受关注的 AI 知识产权失窃案。",
+          "importance": 7,
+          "section": "company",
+          "primary_url": "https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4",
+          "items": [
+            "62e08cd8f164f716"
+          ],
+          "cover_path": "out/media/2027-01-01/company-01.jpg"
+        },
+        {
+          "headline": "SpaceXSI 被曝用 Claude 的回答训练 Grok",
+          "summary": "纽约时报报道称 SpaceXSI 长期用 Anthropic Claude 的输出做训练数据，可能违反服务条款，也让 Grok 5 的成绩单大打折扣。",
+          "importance": 6,
+          "section": "company",
+          "primary_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "items": [
+            "20c08cb55649ba2a",
+            "858f737fbf66da71"
+          ]
+        },
+        {
+          "headline": "CoreWeave 信贷利差收窄，融资压力缓解",
+          "summary": "AI 云服务商 CoreWeave 的债券利差从逾 1200 基点回落至 928 基点，30 亿美元股票发行与 Meta 支持的 43.5 亿美元项目贷款缓解了流动性担忧。",
+          "importance": 3,
+          "section": "company",
+          "primary_url": "https://36kr.com/newsflashes/4136086714115843?f=rss",
+          "items": [
+            "f25782c1656d4f13"
+          ]
+        },
+        {
+          "headline": "Anthropic 年末交易日单日跌超 5%",
+          "summary": "12 月 31 日美股收跌，Anthropic 跌幅超过 5%，成为大型科技股中回撤最明显的标的。",
+          "importance": 3,
+          "section": "company",
+          "primary_url": "https://36kr.com/newsflashes/4136827565614848?f=rss",
+          "items": [
+            "3c42589d5c2ac17d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "AI 自己想出的数学，连专家都觉得陌生",
+          "summary": "TechCrunch 报道称 AI 正在产出一种令人费解的新数学，专家能验证其形式却不完全理解其意义，引发对“AI 自主发现”含金量的讨论。",
+          "importance": 5,
+          "section": "research",
+          "primary_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "items": [
+            "d53ef4d7febdb3cb"
+          ],
+          "cover_path": "out/media/2027-01-01/research-00.jpg"
+        },
+        {
+          "headline": "CMU 潜空间编程让 MiniMax-H3 物理推理大涨",
+          "summary": "CMU 提出免训练的 Latent Space Programming，让 LLM 直接编辑冻结生成模型的潜变量，MiniMax-H3 的 Physics-IQ Verified 从 39.8% 升至 64.9%。",
+          "importance": 5,
+          "section": "research",
+          "primary_url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+          "items": [
+            "457460faa6cf6251"
+          ],
+          "cover_path": "out/media/2027-01-01/research-01.jpg"
+        },
+        {
+          "headline": "具身模型零样本泛化 200+ 任务，效率提升 89 倍",
+          "summary": "一项具身智能工作宣称可在 200 多个任务上零样本泛化，训练与推理效率相比 GPT-Ada 提升 89 倍。",
+          "importance": 4,
+          "section": "research",
+          "primary_url": "https://www.qbitai.com/2026/12/520277.html",
+          "items": [
+            "c233667421703db9"
+          ],
+          "cover_path": "out/media/2027-01-01/research-02.jpg"
+        },
+        {
+          "headline": "NEJM AI 把 AI 使用检查纳入同行评审",
+          "summary": "医学期刊 NEJM AI 宣布自新一年起将 AI 使用核查作为同行评审的标准环节，要求作者披露并接受验证。",
+          "importance": 4,
+          "section": "research",
+          "primary_url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+          "items": [
+            "4496b70c28ef3b15"
+          ],
+          "cover_path": "out/media/2027-01-01/research-03.jpg"
+        },
+        {
+          "headline": "Claude 解生物学难题，被指把问题复杂化",
+          "summary": "批评者称 Claude 对一个生物学问题的解答并未简化问题，反而引入不必要的复杂结构，质疑其“科研突破”成色。",
+          "importance": 4,
+          "section": "research",
+          "primary_url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+          "items": [
+            "7fb59cb94a4448a4"
+          ],
+          "cover_path": "out/media/2027-01-01/research-04.jpg"
+        },
+        {
+          "headline": "LLaDA3.0-Live：开源全双工语音对话模型",
+          "summary": "arXiv 新论文提出开源全双工语音到语音模型，包含流式音频编码器、7.9B MoE 语言主干（1.3B 激活）与流式语音解码器。",
+          "importance": 4,
+          "section": "research",
+          "primary_url": "http://arxiv.org/abs/2612.44721v4",
+          "items": [
+            "75c6452e8cef2ae6"
+          ],
+          "cover_path": "out/media/2027-01-01/research-05.jpg"
+        },
+        {
+          "headline": "Zero2Repo：从零交付软件的 vibe coding 基准",
+          "summary": "新基准 Zero2Repo 收录 64 个源自真实开源项目的任务，考察 Coding Agent 仅凭需求与接口规范能否从零交付可用软件。",
+          "importance": 3,
+          "section": "research",
+          "primary_url": "http://arxiv.org/abs/2609.38269v6",
+          "items": [
+            "1fe8add12bdef297"
+          ],
+          "cover_path": "out/media/2027-01-01/research-06.jpg"
+        },
+        {
+          "headline": "Newtonometry：用真实科学任务考 Agent",
+          "summary": "该基准包含 41 个由在职科学家与工程师编写的应用科学任务，覆盖工程、化学到经济学，每项都附带数据、图纸或代码。",
+          "importance": 3,
+          "section": "research",
+          "primary_url": "http://arxiv.org/abs/2612.49532v1",
+          "items": [
+            "e06c619519351aef"
+          ],
+          "cover_path": "out/media/2027-01-01/research-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "ChatGPT 桌面版关掉训练开关仍上传本地代码",
+          "summary": "开发者发现即使关闭训练与分析开关，ChatGPT 桌面版仍会把本地代码上传，Hacker News 讨论热度冲到 1300 分以上。",
+          "importance": 6,
+          "section": "product",
+          "primary_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "items": [
+            "f64409aaa7eab0c7"
+          ],
+          "cover_path": "out/media/2027-01-01/product-00.jpg"
+        },
+        {
+          "headline": "微软 Win11 新应用一周 vibe 出来，推给 10 亿人",
+          "summary": "微软用 Claude 花一周 vibe coding 出的 Windows 11 内置应用开始向约 10 亿用户推送，工程质量与流程争议随之而来。",
+          "importance": 6,
+          "section": "product",
+          "primary_url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X",
+          "items": [
+            "f4803fbc9fc96927"
+          ],
+          "cover_path": "out/media/2027-01-01/product-01.jpg"
+        },
+        {
+          "headline": "15 款 Agent Harness 横评：同一模型成本差 4 倍",
+          "summary": "横向对比 15 款 Agent 运行框架的成本、权限、模型自由度与提示词体积，发现同一模型下最贵与最省的框架成本相差 4 倍，Codex CLI 排第一。",
+          "importance": 4,
+          "section": "product",
+          "primary_url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+          "items": [
+            "f9b7abed4003db5f"
+          ],
+          "cover_path": "out/media/2027-01-01/product-02.jpg"
+        },
+        {
+          "headline": "Anthropic 结果导向代码审核，回滚减少三分之二",
+          "summary": "Anthropic 分享其基于结果的代码审核策略，把上线后的回滚次数压低了约三分之二。",
+          "importance": 4,
+          "section": "product",
+          "primary_url": "https://www.infoq.cn/article/FC5OgZvht6phZr84pN7y",
+          "items": [
+            "9d602538315fb4c7"
+          ],
+          "cover_path": "out/media/2027-01-01/product-03.jpg"
+        },
+        {
+          "headline": "Canvas 能跑 HTML 了，Web 开发者担心隐私",
+          "summary": "Canvas 获得 HTML 交互能力，扩展了 AI 生成页面的可用范围，但也引发新的隐私与安全争议。",
+          "importance": 3,
+          "section": "product",
+          "primary_url": "https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq",
+          "items": [
+            "3ab8d432e1a59eae"
+          ],
+          "cover_path": "out/media/2027-01-01/product-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "Claude Code 之父说软件奇点已到，实测却翻车",
+          "summary": "Claude Code 之父宣称“软件奇点”已至、Anthropic 可靠自我改代码起飞；同期 Jira 创始人亲测无人软件工厂，烧掉十万美元 Token 却全盘搞砸，两篇报道形成鲜明对照。",
+          "importance": 5,
+          "section": "opinion",
+          "primary_url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4",
+          "items": [
+            "293c62a12eb9f890",
+            "1cfbf938021799b9",
+            "8690a565278b84fe"
+          ],
+          "cover_path": "out/media/2027-01-01/opinion-00.jpg"
+        },
+        {
+          "headline": "改一个词，AI 检测器把 100% AI 判成人类",
+          "summary": "有人仅替换文中的一个词，就让 AI 检测工具 Pangram 的判定从“100% AI”翻转为“完全人类写作”，凸显检测器的脆弱。",
+          "importance": 5,
+          "section": "opinion",
+          "primary_url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+          "items": [
+            "6398c9d0590201aa"
+          ],
+          "cover_path": "out/media/2027-01-01/opinion-01.jpg"
+        },
+        {
+          "headline": "2026 盘点：AI 墓园与 2027 年七条预测",
+          "summary": "TechCrunch 更新 AI 项目“墓园”名单（从苹果 Siri 到 OpenAI 超级应用），分析文章则预测 2027 年 Agent 会更持久、更便宜但更需要人工核查。",
+          "importance": 5,
+          "section": "opinion",
+          "primary_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "items": [
+            "c6513973f41af0ad",
+            "694baad0573468d6",
+            "29d0835199cfc526"
+          ],
+          "cover_path": "out/media/2027-01-01/opinion-02.jpg"
+        },
+        {
+          "headline": "韩国定调：AI 智能体来电，用户可以挂断",
+          "summary": "韩国监管明确，接到 AI 智能体外呼时用户有权直接挂断，为自动化营销与语音 Agent 划定边界。",
+          "importance": 4,
+          "section": "opinion",
+          "primary_url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+          "items": [
+            "bc13123e7c651abc"
+          ],
+          "cover_path": "out/media/2027-01-01/opinion-03.jpg"
+        },
+        {
+          "headline": "一口气看懂 LLM：可视化直觉指南",
+          "summary": "一篇面向非专业读者的 LLM 原理图解在 Hacker News 获得 1100+ 赞，用直观图形讲清 token、注意力与生成过程。",
+          "importance": 4,
+          "section": "opinion",
+          "primary_url": "https://www.jonathanlhuang.com/llms/",
+          "items": [
+            "76abaad7362475ad"
+          ]
+        },
+        {
+          "headline": "swyx 访谈：如何亲手创造自己的运气",
+          "summary": "Latent Space 主理人 swyx 与 Pragmatic Engineer 对谈，回顾 30 岁转行、公开学习，以及早期押注 AI 工程、放弃 Anthropic 与 Vercel 机会的取舍。",
+          "importance": 4,
+          "section": "opinion",
+          "primary_url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+          "items": [
+            "6a355eb185380b84"
+          ],
+          "cover_path": "out/media/2027-01-01/opinion-05.jpg"
+        },
+        {
+          "headline": "斯里兰卡“学院”培训数百人用 AI 散播仇恨",
+          "summary": "调查报道称斯里兰卡一处“学院”持续培训数百人，批量生产 AI 生成的种族主义内容投向英国社交平台。",
+          "importance": 3,
+          "section": "opinion",
+          "primary_url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+          "items": [
+            "879b406a93d5c71d"
+          ]
+        },
+        {
+          "headline": "Anthropic 员工成了新晋众议员的竞选金主",
+          "summary": "一份众包数据梳理显示，美国众议院每一位新当选的民主党议员都拿到了来自 Anthropic 相关人士的竞选捐款。",
+          "importance": 3,
+          "section": "opinion",
+          "primary_url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+          "items": [
+            "46c5b223569669fb"
+          ],
+          "cover_path": "out/media/2027-01-01/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "谷歌云开源 SpannerCG，给 Coding Agent 代码图谱",
+          "summary": "SpannerCG 让 AI 编程 Agent 通过 MCP 查询代码图谱而非翻文件，谷歌称可省最多 50% Token，但外部测试结果褒贬不一。",
+          "importance": 6,
+          "section": "opensource",
+          "primary_url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+          "items": [
+            "f964daefe06f740e"
+          ],
+          "cover_path": "out/media/2027-01-01/opensource-00.jpg"
+        },
+        {
+          "headline": "Cursor 开放官方插件规范与插件库",
+          "summary": "Cursor 上线插件规范并开源官方插件仓库，为开发者工具、框架与 SaaS 产品提供统一的 Cursor 接入方式。",
+          "importance": 5,
+          "section": "opensource",
+          "primary_url": "https://github.com/cursor/plugins",
+          "items": [
+            "3630b98f6b83df5d"
+          ],
+          "cover_path": "out/media/2027-01-01/opensource-01.jpg"
+        },
+        {
+          "headline": "Tiiny 连训练流水线都开源：4B 编程 Agent",
+          "summary": "在多数厂商只放权重的当下，Tiiny 把 4B 编程 Agent 的完整训练流水线一并公开，复现成本大幅降低。",
+          "importance": 5,
+          "section": "opensource",
+          "primary_url": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg",
+          "items": [
+            "cfcb3357509afca7"
+          ],
+          "cover_path": "out/media/2027-01-01/opensource-02.jpg"
+        },
+        {
+          "headline": "OpenBMB 开源 VoxCPM2：无分词器语音克隆",
+          "summary": "VoxCPM2 走无分词器（tokenizer-free）路线，支持多语种语音生成、创意音色设计与拟真克隆。",
+          "importance": 5,
+          "section": "opensource",
+          "primary_url": "https://github.com/OpenBMB/VoxCPM",
+          "items": [
+            "9f4860696df00d55"
+          ],
+          "cover_path": "out/media/2027-01-01/opensource-03.jpg"
+        },
+        {
+          "headline": "英伟达 SkillSpector：装 skill 前先查安全",
+          "summary": "NVIDIA 开源 SkillSpector，扫描 Claude Code、Codex 与 MCP skill 中的漏洞、恶意模式、提示注入与数据外泄风险。",
+          "importance": 5,
+          "section": "opensource",
+          "primary_url": "https://github.com/NVIDIA/SkillSpector",
+          "items": [
+            "10f8ffca613c804a"
+          ],
+          "cover_path": "out/media/2027-01-01/opensource-04.jpg"
+        },
+        {
+          "headline": "字节开源 deer-flow：长时程 SuperAgent 框架",
+          "summary": "deer-flow 用沙箱、记忆、工具、技能与子 Agent 加消息网关，支撑分钟到小时级的长时程任务。",
+          "importance": 4,
+          "section": "opensource",
+          "primary_url": "https://github.com/bytedance/deer-flow",
+          "items": [
+            "90ea975a372f45f9"
+          ],
+          "cover_path": "out/media/2027-01-01/opensource-05.jpg"
+        },
+        {
+          "headline": "RAGFlow 转型 agent 原生数据库",
+          "summary": "老牌 RAG 引擎 RAGFlow 重新定位为 agent-native 数据库与上下文基础设施，继续占据 GitHub 趋势榜。",
+          "importance": 4,
+          "section": "opensource",
+          "primary_url": "https://github.com/infiniflow/ragflow",
+          "items": [
+            "81a7003cd60885bc"
+          ],
+          "cover_path": "out/media/2027-01-01/opensource-06.jpg"
+        },
+        {
+          "headline": "Unsloth 支持 Qwen4 / DeepSeek-V4.1 本地训练",
+          "summary": "unsloth 更新支持 Qwen4、DeepSeek-V4.1、Gemma 4 与 FLUX 等模型的本地训练与 GGUF/MLX 推理。",
+          "importance": 4,
+          "section": "opensource",
+          "primary_url": "https://github.com/unslothai/unsloth",
+          "items": [
+            "5f1af9f4b9cdedce"
+          ],
+          "cover_path": "out/media/2027-01-01/opensource-07.jpg"
+        }
+      ]
+    }
+  ]
+}
