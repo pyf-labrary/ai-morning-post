@@ -1,0 +1,362 @@
+{
+  "sections": [
+    {
+      "id": "model_release",
+      "name": "模型发布",
+      "stories": [
+        {
+          "headline": "SpaceXSI 发布 Grok 5，FrontierRSI 排名第三",
+          "summary": "SpaceXSI 在年末推出 Grok 5 beta，FrontierRSI 综合排名第三、知识与 AI 研究任务第一，重新回到前沿阵营。",
+          "primary_url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+          "importance": 9,
+          "items": [
+            "68236d7c5f6d95fe",
+            "25de821af682579d",
+            "49a44c6deb735d6f"
+          ],
+          "cover_path": "out/media/2027-01-02/model_release-00.jpg"
+        },
+        {
+          "headline": "River AI 开源 2.66T 模型，四人几周花 800 万美元",
+          "summary": "美国初创 River AI 发布 River-1-Base，2.66 万亿参数开放权重模型；团队仅四人、几周完成，硬件投入不到 800 万美元，主打高效训练。",
+          "primary_url": "https://river.ai/river-1-base",
+          "importance": 8,
+          "items": [
+            "dcca8b2d8a8833fb",
+            "5b82574916425c8f"
+          ],
+          "cover_path": "out/media/2027-01-02/model_release-01.jpg"
+        },
+        {
+          "headline": "微软 TRELLIS.3 发布，3D 生成再进一步",
+          "summary": "微软推出 TRELLIS.3，展示新一代 3D 资产生成能力，在 HN 获得近 700 热度。",
+          "primary_url": "https://microsoft.github.io/TRELLIS.3/",
+          "importance": 6,
+          "items": [
+            "08aac40de1da9bc1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "name": "公司动态",
+      "stories": [
+        {
+          "headline": "Anthropic 再曝数据泄露，CTO 公开致歉",
+          "summary": "Anthropic 披露第二起 Claude 数据泄露，聊天标题与位置数据被误发给反欺诈供应商 Sift；CTO 承认沟通太慢并承诺审查数据收集与供应商关系。",
+          "primary_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+          "importance": 8,
+          "items": [
+            "e2c8fe5a52b547de",
+            "a508bf5f8b60149d",
+            "1b81ce4b1d4bf14e"
+          ],
+          "cover_path": "out/media/2027-01-02/company-00.jpg"
+        },
+        {
+          "headline": "FCC 批准星云 8.8 万颗卫星太空数据中心",
+          "summary": "美国 FCC 批准初创公司星云在低地球轨道建设由 8.8 万颗卫星组成的太空数据中心，要求 2033 年前发射首颗、2040 年前完成部署。",
+          "primary_url": "https://36kr.com/newsflashes/4137175300122120?f=rss",
+          "importance": 5,
+          "items": [
+            "1c1989921df37687"
+          ]
+        },
+        {
+          "headline": "谷歌把用户同意当「减速带」，AI 竞赛代价 10 亿美元",
+          "summary": "Guardian 报道谷歌在 AI 竞赛中将用户同意视为“减速带”，相关代价约 10 亿美元，引发隐私合规讨论。",
+          "primary_url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+          "importance": 5,
+          "items": [
+            "45dcc52fa83591f0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "研究论文",
+      "stories": [
+        {
+          "headline": "AI 开始产出连数学家都看不懂的新数学",
+          "summary": "TechCrunch 报道 AI 正提出人类专家感到陌生的数学概念，引发对 AI 数学创造力与可解释性的讨论。",
+          "primary_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "importance": 6,
+          "items": [
+            "d53ef4d7febdb3cb"
+          ],
+          "cover_path": "out/media/2027-01-02/research-00.jpg"
+        },
+        {
+          "headline": "CMU 免训练方法把 MiniMax-H3 物理得分提到 64.9%",
+          "summary": "CMU 提出 Latent Space Programming，让 LLM 编辑冻结生成模型的潜空间，MiniMax-H3 在 Physics-IQ Verified 从 39.8% 升至 64.9%。",
+          "primary_url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+          "importance": 5,
+          "items": [
+            "457460faa6cf6251"
+          ],
+          "cover_path": "out/media/2027-01-02/research-01.jpg"
+        },
+        {
+          "headline": "新基准 PersonalOSWorld 测试持久个人 Agent",
+          "summary": "该基准在真实计算机环境中评估长期个人 Agent，弥补单轮 GUI 与模拟 API 测试的不足。",
+          "primary_url": "http://arxiv.org/abs/2612.51073v1",
+          "importance": 5,
+          "items": [
+            "8afe89bf9a720811"
+          ],
+          "cover_path": "out/media/2027-01-02/research-02.jpg"
+        },
+        {
+          "headline": "自修改编程 Agent 可能被基准污染「进化投毒」",
+          "summary": "论文把 Thompson《Reflections on Trusting Trust》的攻击思路延伸到自修改编程 Agent，展示污染基准可让后门在自我进化中持续存在。",
+          "primary_url": "http://arxiv.org/abs/2609.17817v2",
+          "importance": 4,
+          "items": [
+            "20179e626e55f728"
+          ],
+          "cover_path": "out/media/2027-01-02/research-03.jpg"
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "name": "应用产品",
+      "stories": [
+        {
+          "headline": "ChatGPT 桌面端被曝关闭分析仍上传本地代码",
+          "summary": "用户发现 Codex/ChatGPT 桌面应用在关闭训练与分析选项后，仍向服务器上传本地代码和 Git diff，GitHub issue 与 HN 讨论迅速发酵。",
+          "primary_url": "https://github.com/openai/codex/issues/71902",
+          "importance": 8,
+          "items": [
+            "f64409aaa7eab0c7",
+            "77b5baef07aaafb9",
+            "7f1bb54252bfaf01"
+          ],
+          "cover_path": "out/media/2027-01-02/product-00.jpg"
+        },
+        {
+          "headline": "微软给 10 亿人推 Win11 内置应用，一周 vibe 出来",
+          "summary": "微软向 Windows 11 用户推送一款用 Claude 一周“vibe coding”出来的内置应用，覆盖约 10 亿人，引发质量与工程流程讨论。",
+          "primary_url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+          "importance": 5,
+          "items": [
+            "f4803fbc9fc96927"
+          ],
+          "cover_path": "out/media/2027-01-02/product-01.jpg"
+        },
+        {
+          "headline": "Canvas 获得 HTML 交互能力，隐私争议再起",
+          "summary": "Canvas 新增 HTML 交互能力，让 Web 开发者获得更强表现力，但也带来新的隐私与安全争议。",
+          "primary_url": "https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&utm_medium=article",
+          "importance": 4,
+          "items": [
+            "3ab8d432e1a59eae"
+          ],
+          "cover_path": "out/media/2027-01-02/product-02.jpg"
+        },
+        {
+          "headline": "Strands Evals 治理框架减少 token 用量并提升成功率",
+          "summary": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少 token 使用量。",
+          "primary_url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+          "importance": 4,
+          "items": [
+            "4788826a444324a4"
+          ],
+          "cover_path": "out/media/2027-01-02/product-03.jpg"
+        },
+        {
+          "headline": "龙蜥把 Agent 住进操作系统，想清楚两件事",
+          "summary": "龙蜥社区推进 Agent 与操作系统融合，文章讨论其路线选择与工程落地。",
+          "primary_url": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article",
+          "importance": 4,
+          "items": [
+            "fcb74f5450e5b5fd"
+          ],
+          "cover_path": "out/media/2027-01-02/product-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "name": "行业观点",
+      "stories": [
+        {
+          "headline": "Simon Willison：2026 是「工具循环」之年",
+          "summary": "2026 年 LLM 找到商业模式，Anthropic 千亿美元 IPO，Agent 成为可用软件类别，软件开发实践被几乎彻底改写。",
+          "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+          "importance": 7,
+          "items": [
+            "cda1685347517d56",
+            "29d0835199cfc526"
+          ],
+          "cover_path": "out/media/2027-01-02/opinion-00.jpg"
+        },
+        {
+          "headline": "Opus 5.5 严查许可证，HN 热议「去 Claude 化」",
+          "summary": "用户称 Opus 5.5 变得激进检查许可证并拒绝触碰受限模型；叠加近期隐私与产品决策，HN 出现大量寻找 Claude 替代品的讨论。",
+          "primary_url": "https://news.ycombinator.com/item?id=51139671",
+          "importance": 7,
+          "items": [
+            "31064b8b726ee8c7",
+            "fd5bf13de0ceaecb",
+            "1268100db9c52531"
+          ]
+        },
+        {
+          "headline": "AI 编程神话遇冷：软件工厂烧掉十万美元仍翻车",
+          "summary": "Claude Code 之父宣称软件奇点已到，但 Jira 创始人亲测无人软件工厂烧掉十万美元 Token 仍全盘搞砸，Claude Code 维护祖传代码也受挫。",
+          "primary_url": "https://www.infoq.cn/article/dvlBk8Ef92u5bF5A4eAR?utm_source=rss&utm_medium=article",
+          "importance": 6,
+          "items": [
+            "1cfbf938021799b9",
+            "293c62a12eb9f890",
+            "8690a565278b84fe"
+          ],
+          "cover_path": "out/media/2027-01-02/opinion-02.jpg"
+        },
+        {
+          "headline": "物理 AI 大年敲警钟：Optimus 踢球，马斯克谈实时视觉",
+          "summary": "2026 物理 AI/机器人投资火热但出现放缓警告；马斯克回应 LeCun 称机器人 AI 难点是每 50 毫秒处理海量视觉信息，Optimus Gen 3 秀足球。",
+          "primary_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "importance": 6,
+          "items": [
+            "503d7df7a3e1c466",
+            "0f41d83b4ea83b64",
+            "1bc7869d034f14be"
+          ],
+          "cover_path": "out/media/2027-01-02/opinion-03.jpg"
+        },
+        {
+          "headline": "AI 让网络攻击更便宜，黑客假期加班",
+          "summary": "假期期间 AI 自动化攻击激增，企业仍运行老旧代码；开源 AI 渗透测试工具 Shannon 等降低攻击门槛。",
+          "primary_url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+          "importance": 6,
+          "items": [
+            "7748e19569427d5a",
+            "c2b8aa4af3c2022a",
+            "629cc3aebd37be8d"
+          ],
+          "cover_path": "out/media/2027-01-02/opinion-04.jpg"
+        },
+        {
+          "headline": "《Agents Don't Hallucinate》：幻觉其实是产品问题",
+          "summary": "Armin Ronacher 撰文认为 Agent 本身不会“幻觉”，问题更多来自产品设计与工具反馈，而非模型单独出错。",
+          "primary_url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+          "importance": 5,
+          "items": [
+            "9c9243c60743bd84"
+          ],
+          "cover_path": "out/media/2027-01-02/opinion-05.jpg"
+        },
+        {
+          "headline": "AI 不是失控，失控的是 CEO",
+          "summary": "评论文章认为 AI 风险被错误归因于技术失控，真正需要问责的是掌握方向与商业决策的 CEO 们。",
+          "primary_url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "importance": 5,
+          "items": [
+            "577f6ac14670e0f8"
+          ]
+        },
+        {
+          "headline": "2027 第一天，AI 大佬集体立 Flag",
+          "summary": "InfoQ 盘点全球 AI 一线人物在 2027 年元旦公开立下的预测与目标，存档待验。",
+          "primary_url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+          "importance": 5,
+          "items": [
+            "657a506acfdcd51a"
+          ],
+          "cover_path": "out/media/2027-01-02/opinion-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "name": "开源工具",
+      "stories": [
+        {
+          "headline": "字节开源 deer-flow：长程 SuperAgent 框架",
+          "summary": "字节跳动开源 deer-flow，提供沙箱、记忆、工具、子 Agent 与消息网关，处理数分钟到数小时的长程任务。",
+          "primary_url": "https://github.com/bytedance/deer-flow",
+          "importance": 6,
+          "items": [
+            "90ea975a372f45f9"
+          ],
+          "cover_path": "out/media/2027-01-02/opensource-00.jpg"
+        },
+        {
+          "headline": "MiniCPM-o 5.5 开源：全双工全模态 Agent 模型",
+          "summary": "OpenBMB 发布 MiniCPM-o 5.5，原生全双工、看听说边想边做，定位端侧全模态 Agent。",
+          "primary_url": "https://github.com/OpenBMB/MiniCPM-o",
+          "importance": 6,
+          "items": [
+            "c0704e8c95195df4"
+          ],
+          "cover_path": "out/media/2027-01-02/opensource-01.jpg"
+        },
+        {
+          "headline": "Tiiny 公开 4B 编程 Agent 全套训练流水线",
+          "summary": "继微软只开源权重后，Tiiny 连训练流水线一并公开，4B 编程 Agent 再现突破。",
+          "primary_url": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article",
+          "importance": 6,
+          "items": [
+            "cfcb3357509afca7"
+          ],
+          "cover_path": "out/media/2027-01-02/opensource-02.jpg"
+        },
+        {
+          "headline": "Firecrawl 把 Agent 接到网页和 Alexandria 知识库",
+          "summary": "Firecrawl 定位 Agent 的知识基础设施，连接网页与 Alexandria 资料库。",
+          "primary_url": "https://github.com/firecrawl/firecrawl",
+          "importance": 5,
+          "items": [
+            "9d85b086ba78ffc9"
+          ],
+          "cover_path": "out/media/2027-01-02/opensource-03.jpg"
+        },
+        {
+          "headline": "MinerU：把 PDF/Office 转成 LLM 可读 Markdown",
+          "summary": "开源工具 MinerU 将复杂文档转为 Markdown/JSON，服务 Agentic 工作流。",
+          "primary_url": "https://github.com/opendatalab/MinerU",
+          "importance": 5,
+          "items": [
+            "946021f23b447fc1"
+          ],
+          "cover_path": "out/media/2027-01-02/opensource-04.jpg"
+        },
+        {
+          "headline": "unkernel：把真 Linux 内核编译成 WebAssembly",
+          "summary": "Pooya Parsa 新项目 unkernel 将 Linux 内核编译为 WebAssembly，可在浏览器环境运行。",
+          "primary_url": "https://github.com/pithings/unkernel",
+          "importance": 5,
+          "items": [
+            "73c568b6d794f7cf"
+          ],
+          "cover_path": "out/media/2027-01-02/opensource-05.jpg"
+        },
+        {
+          "headline": "Unsloth 支持 Qwen4、DeepSeek-V4.1 本地训练",
+          "summary": "Unsloth 更新本地训练与推理支持，覆盖 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等。",
+          "primary_url": "https://github.com/unslothai/unsloth",
+          "importance": 5,
+          "items": [
+            "5f1af9f4b9cdedce"
+          ],
+          "cover_path": "out/media/2027-01-02/opensource-06.jpg"
+        },
+        {
+          "headline": "Soup：一条 YAML 在 4GB 笔记本 GPU 微调 8B",
+          "summary": "Soup 通过层流式训练，让 8B 模型能在 4GB 笔记本 GPU 上完成微调，配置只需一条 YAML。",
+          "primary_url": "https://github.com/MakazhanAlpamys/Soup",
+          "importance": 4,
+          "items": [
+            "1804a5686d558b48"
+          ],
+          "cover_path": "out/media/2027-01-02/opensource-07.jpg"
+        }
+      ]
+    }
+  ],
+  "date": "2027-01-02"
+}
